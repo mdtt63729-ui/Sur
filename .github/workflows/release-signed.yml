@@ -117,7 +117,8 @@ jobs:
           APKSIGNER=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)/apksigner
           mkdir -p out
           found=0
-          for apk in $(find app/build/outputs/apk/foss/release -name '*.apk' | sort); do
+          # flavour dimensions nest the output as apk/<abi>/foss/release, so search the whole tree
+          for apk in $(find app/build/outputs/apk -name '*-foss-release.apk' | sort); do
             name=$(basename "$apk")
             echo "== $name"
             "$APKSIGNER" verify --print-certs "$apk" | grep -i 'certificate SHA-256 digest' | head -n 1
