@@ -1,9 +1,9 @@
 name: Build signed release
 
-# Builds every ABI variant the app ships (universal, arm64, armeabi, x86, x86_64),
-# signs them with the repository's signing secrets and publishes them as a release.
+# Builds every ABI variant the app ships, signs each with the repository's
+# signing secrets, and publishes them together as one release.
 #
-# Secrets used (repository -> Actions -> Secrets and variables):
+# Secrets used (Settings -> Secrets and variables -> Actions):
 #   SIGNING_KEY        base64 of the release keystore (base64 -w0 release.jks)
 #   ALIAS              key alias inside that keystore
 #   KEY_STORE_PASSWORD keystore password
@@ -17,7 +17,7 @@ on:
         required: true
         default: '1.0.0'
       publish:
-        description: 'Create a GitHub release (off = only keep the APKs as a build artifact)'
+        description: 'Create a GitHub release (off = only keep the APKs as build artifacts)'
         type: boolean
         default: true
   push:
@@ -26,28 +26,21 @@ on:
 permissions:
   contents: write
 
+env:
+  VERSION: ${{ github.event.inputs.version || '' }}
+  TAG: ${{ github.ref_type == 'tag' && github.ref_name || '' }}
+  PUBLISH: ${{ github.event_name == 'push' && 'true' || github.event.inputs.publish }}
+
 jobs:
-  release:
-    name: Build and sign
+  build:
+    name: Build ${{ matrix.abi }}
     runs-on: ubuntu-latest
-    env:
-      VERSION: ${{ github.event.inputs.version || '' }}
-      TAG: ${{ github.ref_type == 'tag' && github.ref_name || '' }}
-      PUBLISH: ${{ github.event_name == 'push' && 'true' || github.event.inputs.publish }}
+    strategy:
+      fail-fast: false
+      matrix:
+        abi: [ universal, arm64, armeabi, x86, x86_64 ]
     steps:
       - uses: actions/checkout@v4
-
-      - name: Work out the tag
-        run: |
-          set -euo pipefail
-          if [ -z "$VERSION" ]; then
-            VERSION=$(grep -m1 'versionName =' app/build.gradle.kts | sed 's/.*versionName = "\(.*\)".*/\1/')
-            echo "VERSION=$VERSION" >> "$GITHUB_ENV"
-          fi
-          if [ -z "$TAG" ]; then
-            echo "TAG=sur-$VERSION" >> "$GITHUB_ENV"
-          fi
-          echo "releasing $VERSION as $TAG (publish=$PUBLISH)"
 
       - name: Set up JDK 21
         uses: actions/setup-java@v4
@@ -64,7 +57,6 @@ jobs:
           SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
           [ -x "$SDKMANAGER" ] || SDKMANAGER="$ANDROID_HOME/cmdline-tools/bin/sdkmanager"
           yes | "$SDKMANAGER" --install "ndk;27.0.12077973" "cmake;3.22.1" "platforms;android-37" > /dev/null || true
-          ls "$ANDROID_HOME/ndk" || true
 
       - name: Put the signing key in place
         env:
@@ -83,78 +75,76 @@ jobs:
           mkdir -p app/keystore
           echo "$SIGNING_KEY" | base64 -d > app/keystore/release.keystore
           test -s app/keystore/release.keystore
-          echo "keystore in place: $(wc -c < app/keystore/release.keystore) bytes"
 
-      - name: Find every ABI release task
-        run: |
-          set -euo pipefail
-          chmod +x gradlew
-          ./gradlew :app:tasks --all --console=plain -q > /tmp/tasks.txt || true
-          grep -oE 'assemble[A-Za-z0-9_]+FossRelease' /tmp/tasks.txt | sort -u | sed 's/^/:app:/' > /tmp/release-tasks.txt
-          echo "release tasks found:"
-          cat /tmp/release-tasks.txt
-          test -s /tmp/release-tasks.txt
-
-      - name: Build the release APKs
+      - name: Build the ${{ matrix.abi }} release APK
         env:
           STORE_PASSWORD: ${{ secrets.KEY_STORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.ALIAS }}
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
           set -euo pipefail
-          # one ABI at a time: five variants in one invocation runs the kotlin compiler out of memory
-          while read -r task; do
-            [ -z "$task" ] && continue
-            echo "=== $task"
-            ./gradlew "$task" --no-configuration-cache --console=plain --warning-mode summary \
-              -Dorg.gradle.jvmargs="-Xmx8g -XX:+UseParallelGC" \
-              -Dkotlin.daemon.jvm.options="-Xmx8g"
-          done < /tmp/release-tasks.txt
+          abi="${{ matrix.abi }}"
+          # flavour name -> gradle task name: universal -> Universal, x86_64 -> X86_64
+          cap="$(echo "${abi:0:1}" | tr '[:lower:]' '[:upper:]')${abi:1}"
+          chmod +x gradlew
+          ./gradlew ":app:assemble${cap}FossRelease" --no-configuration-cache --console=plain \
+            -Dorg.gradle.jvmargs="-Xmx6g -XX:+UseParallelGC" \
+            -Dkotlin.daemon.jvm.options="-Xmx6g"
 
-      - name: Collect and verify every APK
+      - name: Verify the APK is signed with the release key
         run: |
           set -euo pipefail
           APKSIGNER=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -n 1)/apksigner
           mkdir -p out
-          found=0
-          # flavour dimensions nest the output as apk/<abi>/foss/release, so search the whole tree
-          for apk in $(find app/build/outputs/apk -name '*-foss-release.apk' | sort); do
-            name=$(basename "$apk")
-            echo "== $name"
-            "$APKSIGNER" verify --print-certs "$apk" | grep -i 'certificate SHA-256 digest' | head -n 1
-            cp "$apk" "out/$name"
-            found=$((found + 1))
-          done
-          if [ "$found" -eq 0 ]; then
-            echo "::error::no release APK was produced"
+          apk=$(find app/build/outputs/apk -name "*-${{ matrix.abi }}-foss-release.apk" | head -n 1)
+          if [ -z "$apk" ]; then
+            echo "::error::no ${{ matrix.abi }} release APK was produced"
+            find app/build/outputs/apk -name '*.apk' || true
             exit 1
           fi
-          echo "APKs: $found"
+          "$APKSIGNER" verify --print-certs "$apk" | grep -i 'certificate SHA-256 digest' | head -n 1
+          cp "$apk" "out/$(basename "$apk")"
           ls -lh out
 
-      - name: Keep the APKs on the run
-        uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v4
         with:
-          name: sur-${{ env.VERSION }}-apks
+          name: apk-${{ matrix.abi }}
           path: out/*.apk
           if-no-files-found: error
           retention-days: 14
 
-      - name: Publish the release
-        if: env.PUBLISH == 'true'
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          if gh release view "$TAG" > /dev/null 2>&1; then
-            gh release upload "$TAG" out/*.apk --clobber
-          else
-            gh release create "$TAG" out/*.apk \
-              --title "Sur $VERSION" \
-              --notes "Sur $VERSION" \
-              --latest
-          fi
-
       - name: Remove the key from the runner
         if: always()
         run: rm -f app/keystore/release.keystore
+
+  publish:
+    name: Publish the release
+    needs: build
+    if: env.PUBLISH == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: apk-*
+          path: out
+          merge-multiple: true
+
+      - name: Show what will be released
+        run: ls -lh out
+
+      - name: Create or update the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          version="${VERSION:-1.0.0}"
+          tag="${TAG:-sur-$version}"
+          if gh release view "$tag" > /dev/null 2>&1; then
+            gh release upload "$tag" out/*.apk --clobber
+          else
+            gh release create "$tag" out/*.apk \
+              --title "Sur $version" \
+              --notes "Sur $version" \
+              --latest
+          fi
