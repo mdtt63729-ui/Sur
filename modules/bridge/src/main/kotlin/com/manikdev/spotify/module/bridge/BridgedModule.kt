@@ -710,7 +710,7 @@ open class BridgedModule private constructor(private val bridge: ModuleBridge, a
 }
 
 /** parent of a module or .surpck class loader: only java/android boot classes and the bridge shared package cross */
-class BridgeOnlyParent(private val Sur: ClassLoader) : ClassLoader(String::class.java.classLoader) {
+class BridgeOnlyParent(private val sur: ClassLoader) : ClassLoader(String::class.java.classLoader) {
     override fun loadClass(name: String, resolve: Boolean): Class<*> =
         if (name.startsWith(SharedPackage)) sur.loadClass(name) else super.loadClass(name, resolve)
 
