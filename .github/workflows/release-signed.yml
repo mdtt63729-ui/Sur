@@ -124,6 +124,8 @@ jobs:
     if: github.event_name == 'push' || inputs.publish
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - uses: actions/download-artifact@v4
         with:
           pattern: apk-*
@@ -139,7 +141,8 @@ jobs:
           GH_REPO: ${{ github.repository }}
         run: |
           set -euo pipefail
-          version="${VERSION:-1.0.0}"
+          # a tag push carries no inputs, so read the version the build actually used
+          version="${VERSION:-$(grep -m1 'versionName =' app/build.gradle.kts | sed 's/.*versionName = "\(.*\)".*/\1/')}"
           tag="${TAG:-sur-$version}"
           if gh release view "$tag" > /dev/null 2>&1; then
             gh release upload "$tag" out/*.apk --clobber
