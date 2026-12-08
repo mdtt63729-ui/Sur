@@ -667,17 +667,6 @@ private fun GithubAvatar(
 }
 
 @Composable
-private fun SectionHeader(title: String) {
-    Text(
-        text = title,
-        fontSize = 15.sp,
-        fontWeight = FontWeight.SemiBold,
-        letterSpacing = (-0.3).sp,
-        color = Color.White.copy(alpha = 0.55f),
-    )
-}
-
-@Composable
 private fun AboutPillRow(
     text: String,
     onClick: () -> Unit,
