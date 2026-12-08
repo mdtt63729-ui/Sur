@@ -244,6 +244,9 @@ private val Licenses =
         ),
     )
 
+// github redirects username.png straight to the user's current avatar without counting against the api rate limit
+private fun githubAvatarUrl(githubUser: String): String = "https://github.com/$githubUser.png?size=160"
+
 fun PopupSheetState.showAboutSheet() {
     val popup = this
     show(buttonBar = { SheetPrimaryButton(text = stringResource(R.string.done), onClick = popup::dismiss) }) {
@@ -267,6 +270,147 @@ private fun PopupSheetState.showLicenseTextSheet(
     val popup = this
     show(buttonBar = { SheetPrimaryButton(text = stringResource(R.string.done), onClick = popup::dismiss) }) {
         LicenseTextSheetContent(tag = tag, title = title, assetPath = assetPath, url = url)
+    }
+}
+
+@Composable
+private fun ColumnScope.AboutSheetContent(
+    popup: PopupSheetState,
+) {
+    val context = LocalContext.current
+    val installed = shortVersion(BuildConfig.VERSION_NAME)
+    val scrollState = rememberScrollState()
+    val ringScrollRangePx = with(LocalDensity.current) { 180.dp.toPx() }
+    // the page starts under the sheet's handle now, so the ring and the first row sit that much lower
+    val room = sheetHandleRoom()
+    Box(Modifier.fillMaxWidth()) {
+        // zero-size layout places the spinning ring behind the top icon without pushing the column down
+        VersionRing(
+            text = "MOCHY $installed",
+            scrollProgress = { scrollState.value / ringScrollRangePx },
+            modifier =
+                Modifier
+                    .align(Alignment.TopCenter)
+                    .layout { measurable, constraints ->
+                        val placeable =
+                            measurable.measure(
+                                constraints.copy(
+                                    minWidth = 0,
+                                    minHeight = 0,
+                                    maxWidth = Constraints.Infinity,
+                                    maxHeight = Constraints.Infinity,
+                                ),
+                            )
+                        layout(0, 0) {
+                            placeable.place(x = -placeable.width / 2, y = (room - 166.dp).roundToPx())
+                        }
+                    },
+        )
+
+        Column(
+            modifier =
+                Modifier
+                    .fillMaxWidth()
+                    .verticalScroll(scrollState)
+                    .padding(top = room),
+        ) {
+            Spacer(Modifier.height(18.dp))
+            Column(
+                horizontalAlignment = Alignment.CenterHorizontally,
+                modifier = Modifier.fillMaxWidth(),
+            ) {
+                Box(
+                    modifier =
+                        Modifier
+                            .size(76.dp)
+                            .clip(RoundedCornerShape(22.dp))
+                            .background(MenuRowSurface),
+                    contentAlignment = Alignment.Center,
+                ) {
+                    Icon(
+                        painter = painterResource(R.drawable.ic_sur_mark),
+                        contentDescription = null,
+                        tint = Color.White,
+                        modifier = Modifier.size(38.dp),
+                    )
+                }
+                Spacer(Modifier.height(14.dp))
+                Text(
+                    text = stringResource(R.string.about_app),
+                    fontSize = 36.sp,
+                    lineHeight = 38.sp,
+                    fontWeight = FontWeight.Bold,
+                    letterSpacing = (-1.4).sp,
+                )
+                Spacer(Modifier.height(4.dp))
+                Text(
+                    text = stringResource(R.string.about_sur_music_version, installed),
+                    fontSize = 15.sp,
+                    fontWeight = FontWeight.Bold,
+                    letterSpacing = (-0.4).sp,
+                    color = Color.White.copy(alpha = 0.9f),
+                )
+            }
+
+            Spacer(Modifier.height(18.dp))
+            Box(
+                modifier =
+                    Modifier
+                        .fillMaxWidth()
+                        .clip(RoundedCornerShape(20.dp))
+                        .background(MenuRowSurface)
+                        .padding(horizontal = 18.dp, vertical = 16.dp),
+            ) {
+                Text(
+                    text = stringResource(R.string.about_app_description),
+                    fontSize = 15.sp,
+                    lineHeight = 19.sp,
+                    fontWeight = FontWeight.Bold,
+                    letterSpacing = (-0.4).sp,
+                )
+            }
+
+            Spacer(Modifier.height(18.dp))
+            SectionHeader(stringResource(R.string.about_actions))
+            Spacer(Modifier.height(8.dp))
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                AboutPillRow(
+                    text = stringResource(R.string.about_github),
+                    onClick = { context.openUrl(GithubRepoUrl) },
+                )
+            }
+
+            Spacer(Modifier.height(18.dp))
+            SectionHeader(stringResource(R.string.about_license))
+            Spacer(Modifier.height(8.dp))
+            val offlineGplTitle = stringResource(R.string.about_license_offline_title)
+            val offlineGplEntry =
+                LicenseEntry(
+                    tag = "GPL-3.0",
+                    title = offlineGplTitle,
+                    subtitle = stringResource(R.string.about_license_offline_subtitle),
+                    url = "$GithubRepoUrl/blob/main/LICENSE",
+                    assetPath = Gpl3Asset,
+                )
+            Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
+                LicenseCard(
+                    entry = offlineGplEntry,
+                    onClick = {
+                        popup.showLicenseTextSheet(
+                            tag = offlineGplEntry.tag,
+                            title = offlineGplTitle,
+                            assetPath = Gpl3Asset,
+                            url = offlineGplEntry.url,
+                        )
+                    },
+                )
+                AboutCardButton(
+                    text = stringResource(R.string.about_more_license),
+                    onClick = { popup.showLicenseSheet() },
+                )
+            }
+
+        }
     }
 }
 

@@ -49,9 +49,9 @@ data class DriveUsage(
     val total: Long,
     val free: Long,
     /** what Sur has on this drive */
-    val Sur: Long,
+    val sur: Long,
 ) {
-    val othersUsed: Long get() = (total - free - Sur).coerceAtLeast(0L)
+    val othersUsed: Long get() = (total - free - sur).coerceAtLeast(0L)
 }
 
 /** How much room Sur takes, in the four parts the Storage page shows, and every drive it sits on. */
@@ -68,7 +68,7 @@ data class StorageUsage(
     /** the app itself and its settings, everything not counted above */
     val appData: Long,
 ) {
-    val Sur: Long get() = cache + downloads + database + localCovers + appData
+    val sur: Long get() = cache + downloads + database + localCovers + appData
     val phone: DriveUsage get() = drives.first()
 }
 

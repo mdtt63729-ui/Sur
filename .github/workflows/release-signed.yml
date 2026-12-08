@@ -102,8 +102,14 @@ jobs:
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
           set -euo pipefail
-          mapfile -t TASKS < /tmp/release-tasks.txt
-          ./gradlew "${TASKS[@]}" --no-configuration-cache --console=plain --warning-mode summary
+          # one ABI at a time: five variants in one invocation runs the kotlin compiler out of memory
+          while read -r task; do
+            [ -z "$task" ] && continue
+            echo "=== $task"
+            ./gradlew "$task" --no-configuration-cache --console=plain --warning-mode summary \
+              -Dorg.gradle.jvmargs="-Xmx8g -XX:+UseParallelGC" \
+              -Dkotlin.daemon.jvm.options="-Xmx8g"
+          done < /tmp/release-tasks.txt
 
       - name: Collect and verify every APK
         run: |
