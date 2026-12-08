@@ -344,7 +344,7 @@ private fun ColumnScope.AboutSheetContent(
                 )
                 Spacer(Modifier.height(4.dp))
                 Text(
-                    text = stringResource(R.string.about_sur_music_version, installed),
+                    text = stringResource(R.string.about_sur_version, installed),
                     fontSize = 15.sp,
                     fontWeight = FontWeight.Bold,
                     letterSpacing = (-0.4).sp,
@@ -662,6 +662,75 @@ private fun GithubAvatar(
             error = fallback,
             contentScale = ContentScale.Crop,
             modifier = Modifier.fillMaxSize(),
+        )
+    }
+}
+
+@Composable
+private fun SectionHeader(title: String) {
+    Text(
+        text = title,
+        fontSize = 15.sp,
+        fontWeight = FontWeight.SemiBold,
+        letterSpacing = (-0.3).sp,
+        color = Color.White.copy(alpha = 0.55f),
+    )
+}
+
+@Composable
+private fun AboutPillRow(
+    text: String,
+    onClick: () -> Unit,
+) {
+    val interaction = remember { MutableInteractionSource() }
+    Box(
+        contentAlignment = Alignment.CenterStart,
+        modifier =
+            Modifier
+                .pressBounce(interaction, pressedScale = 0.97f)
+                .fillMaxWidth()
+                .height(44.dp)
+                .clip(RoundedCornerShape(16.dp))
+                .background(MenuRowSurface)
+                .clickable(interactionSource = interaction, indication = RemoteFocus, onClick = onClick)
+                .padding(horizontal = 18.dp),
+    ) {
+        Text(
+            text = text,
+            fontSize = 15.sp,
+            fontWeight = FontWeight.Bold,
+            letterSpacing = (-0.4).sp,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
+        )
+    }
+}
+
+@Composable
+private fun AboutCardButton(
+    text: String,
+    onClick: () -> Unit,
+) {
+    val interaction = remember { MutableInteractionSource() }
+    Box(
+        contentAlignment = Alignment.CenterStart,
+        modifier =
+            Modifier
+                .pressBounce(interaction, pressedScale = 0.97f)
+                .fillMaxWidth()
+                .height(54.dp)
+                .clip(RoundedCornerShape(20.dp))
+                .background(MenuRowSurface)
+                .clickable(interactionSource = interaction, indication = RemoteFocus, onClick = onClick)
+                .padding(horizontal = 18.dp),
+    ) {
+        Text(
+            text = text,
+            fontSize = 15.sp,
+            fontWeight = FontWeight.Bold,
+            letterSpacing = (-0.4).sp,
+            maxLines = 1,
+            overflow = TextOverflow.Ellipsis,
         )
     }
 }

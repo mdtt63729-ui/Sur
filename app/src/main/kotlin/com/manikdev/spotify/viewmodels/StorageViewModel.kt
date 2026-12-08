@@ -221,7 +221,7 @@ class StorageViewModel @Inject constructor(
             isPhone = true,
             total = stat.totalBytes,
             free = stat.availableBytes,
-            Sur = total - onCards.sumOf { it.second },
+            sur = total - onCards.sumOf { it.second },
         )
         // a card holding both downloads and the cache gets one card on the page, not two
         val cards = StoredKind.entries
@@ -234,7 +234,7 @@ class StorageViewModel @Inject constructor(
                     isPhone = false,
                     total = place.total,
                     free = place.free,
-                    Sur = onCards.filter { (dir, _) -> dir.parentFile == place.root }.sumOf { it.second },
+                    sur = onCards.filter { (dir, _) -> dir.parentFile == place.root }.sumOf { it.second },
                 )
             }
         return StorageUsage(
