@@ -85,6 +85,16 @@ jobs:
           test -s app/keystore/release.keystore
           echo "keystore in place: $(wc -c < app/keystore/release.keystore) bytes"
 
+      - name: Find every ABI release task
+        run: |
+          set -euo pipefail
+          chmod +x gradlew
+          ./gradlew :app:tasks --all --console=plain -q > /tmp/tasks.txt || true
+          grep -oE 'assemble[A-Za-z0-9_]+FossRelease' /tmp/tasks.txt | sort -u | sed 's/^/:app:/' > /tmp/release-tasks.txt
+          echo "release tasks found:"
+          cat /tmp/release-tasks.txt
+          test -s /tmp/release-tasks.txt
+
       - name: Build the release APKs
         env:
           STORE_PASSWORD: ${{ secrets.KEY_STORE_PASSWORD }}
@@ -92,8 +102,8 @@ jobs:
           KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
         run: |
           set -euo pipefail
-          chmod +x gradlew
-          ./gradlew :app:assembleFossRelease --no-configuration-cache --console=plain --warning-mode summary
+          mapfile -t TASKS < /tmp/release-tasks.txt
+          ./gradlew "${TASKS[@]}" --no-configuration-cache --console=plain --warning-mode summary
 
       - name: Collect and verify every APK
         run: |
