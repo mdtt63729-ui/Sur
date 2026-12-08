@@ -120,7 +120,8 @@ jobs:
   publish:
     name: Publish the release
     needs: build
-    if: env.PUBLISH == 'true'
+    # a job-level if can't read env, so this asks the trigger directly
+    if: github.event_name == 'push' || inputs.publish
     runs-on: ubuntu-latest
     steps:
       - uses: actions/download-artifact@v4
