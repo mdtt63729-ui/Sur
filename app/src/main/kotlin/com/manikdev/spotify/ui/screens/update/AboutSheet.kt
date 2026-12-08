@@ -1,0 +1,523 @@
+// about app, upstream credits and license sheets pushed from the version sheet or the Sur page
+
+package com.manikdev.spotify.ui.screens.update
+
+import androidx.annotation.DrawableRes
+import androidx.compose.foundation.background
+import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.ColumnScope
+import androidx.compose.foundation.layout.PaddingValues
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.offset
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.lazy.LazyColumn
+import androidx.compose.foundation.lazy.itemsIndexed
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.Icon
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.Immutable
+import androidx.compose.runtime.LaunchedEffect
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.layout.layout
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.platform.LocalDensity
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Constraints
+import androidx.compose.ui.unit.Dp
+import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import coil3.compose.AsyncImage
+import coil3.request.ImageRequest
+import coil3.request.crossfade
+import com.manikdev.spotify.BuildConfig
+import com.manikdev.spotify.R
+import com.manikdev.spotify.core.updater.GithubOwner
+import com.manikdev.spotify.core.updater.GithubRepo
+import com.manikdev.spotify.core.updater.GithubRepoUrl
+import com.manikdev.spotify.ui.component.PopupSheetState
+import com.manikdev.spotify.ui.component.RemoteFocus
+import com.manikdev.spotify.ui.component.pressBounce
+import com.manikdev.spotify.ui.player.menu.MenuRowSurface
+import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.withContext
+import org.json.JSONArray
+import java.net.HttpURLConnection
+import java.net.URL
+import com.manikdev.spotify.ui.component.sheetHandleRoom
+import com.manikdev.spotify.ui.theme.CircleShape
+import com.manikdev.spotify.ui.theme.RoundedCornerShape
+
+@Immutable
+private data class LicenseEntry(
+    val tag: String,
+    val title: String,
+    val subtitle: String,
+    val url: String,
+    val assetPath: String? = null,
+)
+
+private const val Gpl3Asset = "licenses/gpl-3.0.txt"
+private const val Gpl2Asset = "licenses/gpl-2.0.txt"
+private const val Lgpl21Asset = "licenses/lgpl-2.1.txt"
+private const val Ofl11Asset = "licenses/ofl-1.1.txt"
+private const val ThirdPartyNoticesAsset = "licenses/third_party_notices.txt"
+private val LicenseParagraphSplit = Regex("\\r?\\n\\r?\\n")
+
+private val Licenses =
+    listOf(
+        LicenseEntry(
+            tag = "GPL-3.0 · Offline",
+            title = "Sur · GNU General Public License v3.0",
+            subtitle = "Free and open source software, full license bundled offline",
+            url = "$GithubRepoUrl/blob/main/LICENSE",
+            assetPath = Gpl3Asset,
+        ),
+        LicenseEntry(
+            tag = "Offline",
+            title = "Third-party notices & source links",
+            subtitle = "Bundled copyrights, MIT/ISC/BSD notices and upstream repos",
+            url = "$GithubRepoUrl/blob/main/app/src/main/assets/licenses/third_party_notices.txt",
+            assetPath = ThirdPartyNoticesAsset,
+        ),
+        LicenseEntry(
+            tag = "GPL-3.0",
+            title = "ViviMusic · GNU General Public License v3.0",
+            subtitle = "by vivizzz007 · base project this app was forked from",
+            url = "https://github.com/vivizzz007/vivi-music/blob/main/LICENSE",
+            assetPath = Gpl3Asset,
+        ),
+        LicenseEntry(
+            tag = "GPL-3.0",
+            title = "Metrolist · GNU General Public License v3.0",
+            subtitle = "by Mostafa Alagamy · base framework",
+            url = "https://github.com/mostafaalagamy/Metrolist/blob/main/LICENSE",
+            assetPath = Gpl3Asset,
+        ),
+        LicenseEntry(
+            tag = "GPL-3.0",
+            title = "SimpMusic · GNU General Public License v3.0",
+            subtitle = "by maxrave-dev · lyrics provider integration",
+            url = "https://github.com/maxrave-dev/SimpMusic/blob/dev/LICENSE",
+            assetPath = Gpl3Asset,
+        ),
+        LicenseEntry(
+            tag = "GPL-3.0",
+            title = "ArchiveTune · GNU General Public License v3.0",
+            subtitle = "by Rukamori · design and architectural inspiration",
+            url = "https://github.com/rukamori/ArchiveTune/blob/main/LICENSE",
+            assetPath = Gpl3Asset,
+        ),
+        LicenseEntry(
+            tag = "GPL-3.0",
+            title = "RiMusic · GNU General Public License v3.0",
+            subtitle = "by fast4x · InnerTube API wrapper",
+            url = "https://github.com/fast4x/RiMusic/blob/master/LICENSE",
+            assetPath = Gpl3Asset,
+        ),
+        LicenseEntry(
+            tag = "GPL-3.0+",
+            title = "NewPipeExtractor · GNU General Public License v3.0",
+            subtitle = "by TeamNewPipe · stream extraction library",
+            url = "https://github.com/TeamNewPipe/NewPipeExtractor/blob/dev/LICENSE",
+            assetPath = Gpl3Asset,
+        ),
+        LicenseEntry(
+            tag = "GPL-3.0",
+            title = "InnertubeX · GNU General Public License v3.0",
+            subtitle = "by MetrolistGroup · YouTube stream extraction library",
+            url = "https://github.com/MetrolistGroup/innertubex",
+            assetPath = Gpl3Asset,
+        ),
+        LicenseEntry(
+            tag = "GPL-3.0",
+            title = "Jellyfin Media3 FFmpeg · GNU General Public License v3.0",
+            subtitle = "by Jellyfin · prebuilt FFmpeg audio decoder and source scripts",
+            url = "https://github.com/jellyfin/jellyfin-androidx-media",
+            assetPath = Gpl3Asset,
+        ),
+        LicenseEntry(
+            tag = "GPL-3.0",
+            title = "JDSP4Linux · GNU General Public License v3.0",
+            subtitle = "by Tim Schneeberger · the libjamesdsp Liveprog runs from",
+            url = "https://github.com/Audio4Linux/JDSP4Linux/blob/master/LICENSE",
+            assetPath = Gpl3Asset,
+        ),
+        LicenseEntry(
+            tag = "GPL-2.0",
+            title = "libjamesdsp · GNU General Public License v2.0",
+            subtitle = "by James Fung · EEL2 extensions from JDSP4Linux subtree",
+            url = "https://github.com/james34602/JamesDSPManager",
+            assetPath = Gpl2Asset,
+        ),
+        LicenseEntry(
+            tag = "zlib",
+            title = "EEL2 · zlib-style license",
+            subtitle = "by Cockos & Nullsoft · the script language Liveprog runs",
+            url = "https://github.com/justinfrankel/WDL",
+            assetPath = ThirdPartyNoticesAsset,
+        ),
+        LicenseEntry(
+            tag = "MIT",
+            title = "sndfilter · MIT License",
+            subtitle = "by Sean Connelly · Progenitor 2 reverb",
+            url = "https://github.com/voidqk/sndfilter/blob/master/LICENSE",
+            assetPath = ThirdPartyNoticesAsset,
+        ),
+        LicenseEntry(
+            tag = "MIT",
+            title = "LRCLIB · MIT License",
+            subtitle = "by tranxuanthang · synchronized lyrics database",
+            url = "https://github.com/tranxuanthang/lrclib/blob/main/LICENSE",
+        ),
+        LicenseEntry(
+            tag = "GPL-3.0",
+            title = "Tryptify · GNU General Public License v3.0",
+            subtitle = "by tryptz · mixer, FX chain, decay graph & USB DAC inspiration",
+            url = "https://github.com/tryptz/Tryptify/blob/main/LICENSE",
+            assetPath = Gpl3Asset,
+        ),
+        LicenseEntry(
+            tag = "LGPL-2.1+",
+            title = "libusb · GNU Lesser General Public License v2.1",
+            subtitle = "by libusb · optional USB DAC transport (conveyed under GPL-3.0)",
+            url = "https://github.com/libusb/libusb/blob/master/COPYING",
+            assetPath = Lgpl21Asset,
+        ),
+        LicenseEntry(
+            tag = "BSD-3-Clause",
+            title = "libFLAC · BSD 3-Clause License",
+            subtitle = "by Josh Coalson & the Xiph.Org Foundation · Audio Pass native FLAC decoder",
+            url = "https://github.com/xiph/flac/blob/master/COPYING.Xiph",
+            assetPath = ThirdPartyNoticesAsset,
+        ),
+        LicenseEntry(
+            tag = "Unlicense / MIT / ISC",
+            title = "yt-dlp/ejs, astring & meriyah",
+            subtitle = "bundled YouTube JS challenge solver libraries",
+            url = "https://github.com/yt-dlp/ejs",
+            assetPath = ThirdPartyNoticesAsset,
+        ),
+        LicenseEntry(
+            tag = "OFL-1.1",
+            title = "Inter & BBH Bartle · SIL Open Font License 1.1",
+            subtitle = "bundled app fonts by The Inter Project & Studio DRAMA",
+            url = "https://openfontlicense.org",
+            assetPath = Ofl11Asset,
+        ),
+        LicenseEntry(
+            tag = "Attribution",
+            title = "MIT KEMAR HRTF · MIT Media Laboratory",
+            subtitle = "by Bill Gardner & Keith Martin · 3D Sims ear measurements",
+            url = "https://sound.media.mit.edu/resources/KEMAR.html",
+            assetPath = ThirdPartyNoticesAsset,
+        ),
+        LicenseEntry(
+            tag = "MIT",
+            title = "AutoEq · MIT License",
+            subtitle = "by Jaakko Pasanen · headphone correction profiles",
+            url = "https://github.com/jaakkopasanen/AutoEq/blob/master/LICENSE",
+        ),
+    )
+
+fun PopupSheetState.showAboutSheet() {
+    val popup = this
+    show(buttonBar = { SheetPrimaryButton(text = stringResource(R.string.done), onClick = popup::dismiss) }) {
+        AboutSheetContent(popup = popup)
+    }
+}
+
+private fun PopupSheetState.showLicenseSheet() {
+    val popup = this
+    show(buttonBar = { SheetPrimaryButton(text = stringResource(R.string.done), onClick = popup::dismiss) }) {
+        LicenseSheetContent(popup = popup)
+    }
+}
+
+private fun PopupSheetState.showLicenseTextSheet(
+    tag: String,
+    title: String,
+    assetPath: String,
+    url: String? = null,
+) {
+    val popup = this
+    show(buttonBar = { SheetPrimaryButton(text = stringResource(R.string.done), onClick = popup::dismiss) }) {
+        LicenseTextSheetContent(tag = tag, title = title, assetPath = assetPath, url = url)
+    }
+}
+
+@Composable
+private fun ColumnScope.LicenseSheetContent(popup: PopupSheetState) {
+    val context = LocalContext.current
+    Column(
+        modifier =
+            Modifier
+                .fillMaxWidth()
+                .verticalScroll(rememberScrollState())
+                .padding(top = sheetHandleRoom()),
+    ) {
+        Spacer(Modifier.height(8.dp))
+        Text(
+            text = stringResource(R.string.about_license),
+            fontSize = 36.sp,
+            lineHeight = 38.sp,
+            fontWeight = FontWeight.Bold,
+            letterSpacing = (-1.4).sp,
+        )
+        Spacer(Modifier.height(16.dp))
+        Column(verticalArrangement = Arrangement.spacedBy(10.dp)) {
+            Licenses.forEach { entry ->
+                LicenseCard(
+                    entry = entry,
+                    onClick = {
+                        val asset = entry.assetPath
+                        if (asset != null) {
+                            popup.showLicenseTextSheet(
+                                tag = entry.tag,
+                                title = entry.title,
+                                assetPath = asset,
+                                url = entry.url,
+                            )
+                        } else {
+                            context.openUrl(entry.url)
+                        }
+                    },
+                )
+            }
+        }
+        Spacer(Modifier.height(8.dp))
+    }
+}
+
+// reads a bundled license from assets off the main thread and splits paragraphs so long texts scroll smoothly
+@Composable
+private fun ColumnScope.LicenseTextSheetContent(
+    tag: String,
+    title: String,
+    assetPath: String,
+    url: String?,
+) {
+    val context = LocalContext.current
+    var paragraphs by remember(assetPath) { mutableStateOf<List<String>?>(null) }
+    var failed by remember(assetPath) { mutableStateOf(false) }
+
+    LaunchedEffect(assetPath) {
+        failed = false
+        val loaded =
+            withContext(Dispatchers.IO) {
+                runCatching {
+                    context.assets.open(assetPath).bufferedReader().use { it.readText() }
+                        .trim()
+                        .split(LicenseParagraphSplit)
+                        .filter { it.isNotBlank() }
+                }.getOrNull()
+            }
+        if (loaded != null) {
+            paragraphs = loaded
+        } else {
+            failed = true
+        }
+    }
+
+    LazyColumn(
+        modifier = Modifier.fillMaxWidth().weight(1f, fill = false),
+        contentPadding = PaddingValues(top = sheetHandleRoom(), bottom = 12.dp),
+        verticalArrangement = Arrangement.spacedBy(10.dp),
+    ) {
+        item(key = "header") {
+            Column(modifier = Modifier.fillMaxWidth()) {
+                Spacer(Modifier.height(8.dp))
+                Text(
+                    text = tag,
+                    fontSize = 12.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    letterSpacing = (-0.2).sp,
+                    color = Color.White.copy(alpha = 0.55f),
+                )
+                Spacer(Modifier.height(4.dp))
+                Text(
+                    text = title,
+                    fontSize = 24.sp,
+                    lineHeight = 28.sp,
+                    fontWeight = FontWeight.Bold,
+                    letterSpacing = (-0.8).sp,
+                )
+                if (!url.isNullOrBlank()) {
+                    Spacer(Modifier.height(14.dp))
+                    AboutPillRow(
+                        text = stringResource(R.string.about_license_open_online),
+                        onClick = { context.openUrl(url) },
+                    )
+                }
+                Spacer(Modifier.height(8.dp))
+            }
+        }
+        val itemsList = paragraphs
+        when {
+            failed -> {
+                item(key = "failed") {
+                    Text(
+                        text = stringResource(R.string.about_license_failed),
+                        fontSize = 13.sp,
+                        color = Color.White.copy(alpha = 0.65f),
+                    )
+                }
+            }
+            itemsList == null -> {
+                item(key = "loading") {
+                    Text(
+                        text = stringResource(R.string.about_license_loading),
+                        fontSize = 13.sp,
+                        color = Color.White.copy(alpha = 0.65f),
+                    )
+                }
+            }
+            else -> {
+                itemsIndexed(itemsList, key = { index, _ -> index }) { _, paragraph ->
+                    Text(
+                        text = paragraph,
+                        fontFamily = FontFamily.Monospace,
+                        fontSize = 11.5.sp,
+                        lineHeight = 16.sp,
+                        color = Color.White.copy(alpha = 0.85f),
+                    )
+                }
+            }
+        }
+    }
+}
+
+@Composable
+private fun SectionHeader(title: String) {
+    Text(
+        text = title,
+        fontSize = 15.sp,
+        fontWeight = FontWeight.SemiBold,
+        letterSpacing = (-0.3).sp,
+        color = Color.White.copy(alpha = 0.55f),
+    )
+}
+
+@Composable
+private fun LicenseCard(
+    entry: LicenseEntry,
+    onClick: () -> Unit,
+) {
+    val interaction = remember { MutableInteractionSource() }
+    Row(
+        verticalAlignment = Alignment.CenterVertically,
+        modifier =
+            Modifier
+                .pressBounce(interaction, pressedScale = 0.98f)
+                .fillMaxWidth()
+                .clip(RoundedCornerShape(22.dp))
+                .background(MenuRowSurface)
+                .clickable(interactionSource = interaction, indication = RemoteFocus, onClick = onClick)
+                .padding(horizontal = 18.dp, vertical = 16.dp),
+    ) {
+        Column(modifier = Modifier.weight(1f)) {
+            Text(
+                text = entry.tag,
+                fontSize = 11.sp,
+                fontWeight = FontWeight.SemiBold,
+                letterSpacing = (-0.2).sp,
+                color = Color.White.copy(alpha = 0.55f),
+            )
+            Spacer(Modifier.height(2.dp))
+            Text(
+                text = entry.title,
+                fontSize = 15.sp,
+                fontWeight = FontWeight.Bold,
+                letterSpacing = (-0.4).sp,
+            )
+            Spacer(Modifier.height(2.dp))
+            Text(
+                text = entry.subtitle,
+                fontSize = 11.5.sp,
+                fontWeight = FontWeight.Medium,
+                letterSpacing = (-0.2).sp,
+                color = Color.White.copy(alpha = 0.55f),
+            )
+        }
+        Spacer(Modifier.width(12.dp))
+        ArrowBadge()
+    }
+}
+
+@Composable
+private fun ArrowBadge() {
+    Box(
+        contentAlignment = Alignment.Center,
+        modifier =
+            Modifier
+                .size(20.dp)
+                .clip(CircleShape)
+                .background(Color.White.copy(alpha = 0.16f)),
+    ) {
+        Icon(
+            painter = painterResource(R.drawable.arrow_forward),
+            contentDescription = null,
+            tint = Color.White.copy(alpha = 0.85f),
+            modifier = Modifier.size(12.dp),
+        )
+    }
+}
+
+@Composable
+private fun GithubAvatar(
+    url: String,
+    size: Dp,
+    modifier: Modifier = Modifier,
+    @DrawableRes fallbackRes: Int? = null,
+) {
+    val context = LocalContext.current
+    val request =
+        remember(url) {
+            ImageRequest
+                .Builder(context)
+                .data(url)
+                .crossfade(true)
+                .build()
+        }
+    val fallback = fallbackRes?.let { painterResource(it) }
+    Box(
+        modifier =
+            modifier
+                .size(size)
+                .clip(CircleShape)
+                .background(Color(0xFFD9D9D9)),
+    ) {
+        AsyncImage(
+            model = request,
+            contentDescription = null,
+            placeholder = fallback,
+            error = fallback,
+            contentScale = ContentScale.Crop,
+            modifier = Modifier.fillMaxSize(),
+        )
+    }
+}
