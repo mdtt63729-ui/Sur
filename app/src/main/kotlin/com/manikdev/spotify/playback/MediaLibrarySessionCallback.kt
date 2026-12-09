@@ -30,10 +30,10 @@ import com.google.common.util.concurrent.Futures
 import com.google.common.util.concurrent.ListenableFuture
 import com.google.common.util.concurrent.SettableFuture
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.PlaylistItem
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.filterExplicit
-import com.manikdev.spotify.module.catalog.filterVideoSongs
+import com.mochyy.mochymusic.module.catalog.PlaylistItem
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.filterExplicit
+import com.mochyy.mochymusic.module.catalog.filterVideoSongs
 import com.manikdev.spotify.R
 import com.manikdev.spotify.car.CarLyricsSource
 import com.manikdev.spotify.constants.HideExplicitKey
@@ -434,7 +434,7 @@ constructor(
                 }
 
                 try {
-                    val onlineResults = CatalogBackend.search(query, com.manikdev.spotify.module.catalog.SearchFilter.FILTER_SONG)
+                    val onlineResults = CatalogBackend.search(query, com.mochyy.mochymusic.module.catalog.SearchFilter.FILTER_SONG)
                         .getOrNull()
                         ?.items
                         ?.filterIsInstance<SongItem>()
@@ -625,7 +625,7 @@ constructor(
                     searchResults.addAll(allLocalSongs)
 
                     try {
-                        val onlineResults = CatalogBackend.search(searchQuery, com.manikdev.spotify.module.catalog.SearchFilter.FILTER_SONG)
+                        val onlineResults = CatalogBackend.search(searchQuery, com.mochyy.mochymusic.module.catalog.SearchFilter.FILTER_SONG)
                             .getOrNull()
                             ?.items
                             ?.filterIsInstance<SongItem>()

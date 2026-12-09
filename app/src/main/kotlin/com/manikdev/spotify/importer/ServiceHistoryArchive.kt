@@ -3,8 +3,8 @@
 package com.manikdev.spotify.importer
 
 import android.content.Context
-import com.manikdev.spotify.module.IntegrationHistoryEntry
-import com.manikdev.spotify.module.IntegrationTrack
+import com.mochyy.mochymusic.module.IntegrationHistoryEntry
+import com.mochyy.mochymusic.module.IntegrationTrack
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.encodeToString
 import kotlinx.serialization.json.Json

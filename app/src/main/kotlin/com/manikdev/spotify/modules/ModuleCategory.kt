@@ -1,13 +1,13 @@
 // which shelf a module sits on in the module manager, the store and the app graph: what it says it is, else what it adds
 
-package com.manikdev.spotify.modules
+package com.mochyy.mochymusic.modules
 
-import com.manikdev.spotify.module.SurModule
-import com.manikdev.spotify.module.ModuleFeature
-import com.manikdev.spotify.module.ModuleIdentity
-import com.manikdev.spotify.module.ServiceIntegrationModule
-import com.manikdev.spotify.module.bridge.BridgedModule
-import com.manikdev.spotify.modules.code.CodeSkinModule
+import com.mochyy.mochymusic.module.SurModule
+import com.mochyy.mochymusic.module.ModuleFeature
+import com.mochyy.mochymusic.module.ModuleIdentity
+import com.mochyy.mochymusic.module.ServiceIntegrationModule
+import com.mochyy.mochymusic.module.bridge.BridgedModule
+import com.mochyy.mochymusic.modules.code.CodeSkinModule
 
 enum class ModuleCategory(val wire: String) {
     Looks("looks"),
@@ -132,9 +132,9 @@ object ModuleCategories {
 
     // reads the look's own parts, which parses it, so callers do this off the main thread
     private fun lookRow(module: SurModule): ModuleSubcategory? {
-        val skin = (module as? com.manikdev.spotify.modules.skin.SkinSource)?.skin
+        val skin = (module as? com.mochyy.mochymusic.modules.skin.SkinSource)?.skin
             // a look with no parts of its own only sets Sur's own options, a player style among them
-            ?: return if (runCatching { (module as? com.manikdev.spotify.module.LookModule)?.look?.containsKey(com.manikdev.spotify.module.LookSetting.PLAYER_STYLE) }.getOrNull() == true) {
+            ?: return if (runCatching { (module as? com.mochyy.mochymusic.module.LookModule)?.look?.containsKey(com.mochyy.mochymusic.module.LookSetting.PLAYER_STYLE) }.getOrNull() == true) {
                 ModuleSubcategory.Player
             } else {
                 ModuleSubcategory.Theme

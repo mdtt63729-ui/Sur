@@ -6,11 +6,11 @@ import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.WatchEndpoint
-import com.manikdev.spotify.module.catalog.CatalogItem
-import com.manikdev.spotify.module.catalog.filterExplicit
-import com.manikdev.spotify.module.catalog.filterVideoSongs
-import com.manikdev.spotify.module.catalog.MediaUrlParser
+import com.mochyy.mochymusic.module.catalog.WatchEndpoint
+import com.mochyy.mochymusic.module.catalog.CatalogItem
+import com.mochyy.mochymusic.module.catalog.filterExplicit
+import com.mochyy.mochymusic.module.catalog.filterVideoSongs
+import com.mochyy.mochymusic.module.catalog.MediaUrlParser
 import com.manikdev.spotify.constants.HideExplicitKey
 import com.manikdev.spotify.constants.HideVideoSongsKey
 import com.manikdev.spotify.db.MusicDatabase
@@ -18,7 +18,7 @@ import com.manikdev.spotify.db.entities.SearchHistory
 import com.manikdev.spotify.importer.ImportMatches
 import com.manikdev.spotify.importer.ImportSource
 import com.manikdev.spotify.importer.TrackMatcher
-import com.manikdev.spotify.module.ServiceIds
+import com.mochyy.mochymusic.module.ServiceIds
 import com.manikdev.spotify.utils.dataStore
 import com.manikdev.spotify.utils.get
 import dagger.hilt.android.lifecycle.HiltViewModel
@@ -103,7 +103,7 @@ constructor(
                                         isFromLink = false,
                                     )
                                 }
-                        } else if (com.manikdev.spotify.utils.OfflineMode.isOn || !CatalogBackend.isAvailable.value || com.manikdev.spotify.modules.graph.AppRoutes.searchSources().isEmpty()) {
+                        } else if (com.manikdev.spotify.utils.OfflineMode.isOn || !CatalogBackend.isAvailable.value || com.mochyy.mochymusic.modules.graph.AppRoutes.searchSources().isEmpty()) {
                             // local-only mode: search only the device library with zero network requests
                             combine(
                                 database.searchHistory(query).map { it.take(3) },

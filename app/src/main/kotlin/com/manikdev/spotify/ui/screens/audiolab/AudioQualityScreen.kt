@@ -44,12 +44,12 @@ import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.compose.runtime.collectAsState
-import com.manikdev.spotify.module.AccountState
-import com.manikdev.spotify.module.ModuleFeature
-import com.manikdev.spotify.module.jiosaavn.JioSaavnModule
-import com.manikdev.spotify.module.ServiceIds
-import com.manikdev.spotify.module.monochrome.MonochromeModule
-import com.manikdev.spotify.modules.SourceModules
+import com.mochyy.mochymusic.module.AccountState
+import com.mochyy.mochymusic.module.ModuleFeature
+import com.mochyy.mochymusic.module.jiosaavn.JioSaavnModule
+import com.mochyy.mochymusic.module.ServiceIds
+import com.mochyy.mochymusic.module.monochrome.MonochromeModule
+import com.mochyy.mochymusic.modules.SourceModules
 import com.manikdev.spotify.ui.theme.RoundedCornerShape
 import com.manikdev.spotify.viewmodels.ModulesViewModel
 import com.manikdev.spotify.R
@@ -100,7 +100,7 @@ fun AudioQualityScreen(
     val statusSignInAgain = stringResource(R.string.aq_status_sign_in_again)
     val statusOn = stringResource(R.string.aq_status_on)
     val statusOffTap = stringResource(R.string.aq_status_off_tap)
-    val moduleStatus = { entry: com.manikdev.spotify.modules.ModuleEntry ->
+    val moduleStatus = { entry: com.mochyy.mochymusic.modules.ModuleEntry ->
         when {
             entry.account is AccountState.SignedOut -> statusSignIn
             entry.account is AccountState.Expired -> statusSignInAgain
@@ -222,10 +222,10 @@ fun AudioQualityScreen(
         Spacer(Modifier.height(24.dp))
         LabSheetTitle(stringResource(R.string.aq_section_provider))
         com.manikdev.spotify.ui.screens.settings.appmanager.StackList(
-            rows = slots[com.manikdev.spotify.modules.graph.Slot.Stream]?.rows.orEmpty(),
+            rows = slots[com.mochyy.mochymusic.modules.graph.Slot.Stream]?.rows.orEmpty(),
             ordered = true,
             onReorder = modules::setVisibleOrder,
-            onPause = { row, paused -> appManager.setPaused(com.manikdev.spotify.modules.graph.Slot.Stream, row.id, paused) },
+            onPause = { row, paused -> appManager.setPaused(com.mochyy.mochymusic.modules.graph.Slot.Stream, row.id, paused) },
             // youtube switches right here; a module's switch is on its own page, switching it off here would make it vanish under the finger
             onTap = { row -> if (row.id == SourceModules.YouTubeId) modules.setEnabled(row.id, !youTubeOn) else openModule(row.id) },
         )
@@ -234,16 +234,16 @@ fun AudioQualityScreen(
         Spacer(Modifier.height(24.dp))
         LabSheetTitle(stringResource(R.string.quality_download_order))
         com.manikdev.spotify.ui.screens.settings.appmanager.StackList(
-            rows = slots[com.manikdev.spotify.modules.graph.Slot.Download]?.rows.orEmpty(),
+            rows = slots[com.mochyy.mochymusic.modules.graph.Slot.Download]?.rows.orEmpty(),
             ordered = true,
             onReorder = modules::setVisibleDownloadOrder,
-            onPause = { row, paused -> appManager.setPaused(com.manikdev.spotify.modules.graph.Slot.Download, row.id, paused) },
+            onPause = { row, paused -> appManager.setPaused(com.mochyy.mochymusic.modules.graph.Slot.Download, row.id, paused) },
             // youtube is always there for downloads, so only a module's row has somewhere to go
             onTap = { row -> if (row.id != SourceModules.YouTubeId) openModule(row.id) },
         )
         Footnote(stringResource(R.string.quality_download_order_footnote))
         LabTextAction(stringResource(R.string.slot_open_graph), R.drawable.navigate_next) {
-            navController.navigate(com.manikdev.spotify.ui.screens.settings.appmanager.appManagerRoute(com.manikdev.spotify.modules.graph.Slot.Stream))
+            navController.navigate(com.manikdev.spotify.ui.screens.settings.appmanager.appManagerRoute(com.mochyy.mochymusic.modules.graph.Slot.Stream))
         }
     }
 }

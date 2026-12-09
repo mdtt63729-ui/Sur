@@ -12,10 +12,10 @@ import androidx.room.Transaction
 import androidx.room.Update
 import androidx.room.Upsert
 import androidx.sqlite.db.SupportSQLiteQuery
-import com.manikdev.spotify.module.catalog.PlaylistItem
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.AlbumPage
-import com.manikdev.spotify.module.catalog.ArtistPage
+import com.mochyy.mochymusic.module.catalog.PlaylistItem
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.AlbumPage
+import com.mochyy.mochymusic.module.catalog.ArtistPage
 import com.manikdev.spotify.constants.AlbumSortType
 import com.manikdev.spotify.constants.ArtistSongSortType
 import com.manikdev.spotify.constants.ArtistSortType

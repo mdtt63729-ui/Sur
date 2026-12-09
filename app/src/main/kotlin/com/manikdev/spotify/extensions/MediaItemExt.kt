@@ -5,7 +5,7 @@ package com.manikdev.spotify.extensions
 import android.os.Bundle
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MediaMetadata.MEDIA_TYPE_MUSIC
-import com.manikdev.spotify.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.SongItem
 import com.manikdev.spotify.db.entities.Song
 import com.manikdev.spotify.importer.LocalArtwork
 import com.manikdev.spotify.models.MediaMetadata

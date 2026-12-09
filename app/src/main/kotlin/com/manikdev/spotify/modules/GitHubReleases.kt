@@ -1,8 +1,8 @@
 // a github project's link turned into the module zip on its newest release, the one with surmodule in its file name
 
-package com.manikdev.spotify.modules
+package com.mochyy.mochymusic.modules
 
-import com.manikdev.spotify.modules.security.ModuleUrlGuard
+import com.mochyy.mochymusic.modules.security.ModuleUrlGuard
 import okhttp3.OkHttpClient
 import okhttp3.Request
 import org.json.JSONObject

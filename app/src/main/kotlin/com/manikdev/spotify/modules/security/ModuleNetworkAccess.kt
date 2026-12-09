@@ -1,4 +1,4 @@
-package com.manikdev.spotify.modules.security
+package com.mochyy.mochymusic.modules.security
 
 import java.util.concurrent.ConcurrentHashMap
 

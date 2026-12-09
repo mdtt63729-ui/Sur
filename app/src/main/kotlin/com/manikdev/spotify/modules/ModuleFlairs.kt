@@ -1,9 +1,9 @@
 // the small tags under a module's name: what it says about itself plus what Sur knows (update waiting, who signed it, account), three at most
 
-package com.manikdev.spotify.modules
+package com.mochyy.mochymusic.modules
 
-import com.manikdev.spotify.module.AccountState
-import com.manikdev.spotify.module.ModuleIdentity
+import com.mochyy.mochymusic.module.AccountState
+import com.mochyy.mochymusic.module.ModuleIdentity
 
 enum class FlairTone { Green, Amber, Red, Blue, Pink, Neutral }
 

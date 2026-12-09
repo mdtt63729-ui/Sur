@@ -1,10 +1,10 @@
-package com.manikdev.spotify.modules.web
+package com.mochyy.mochymusic.modules.web
 
-import com.manikdev.spotify.module.FieldKind
-import com.manikdev.spotify.modules.skin.ActionTarget
-import com.manikdev.spotify.modules.skin.PageBlock
-import com.manikdev.spotify.modules.skin.SkinParser
-import com.manikdev.spotify.modules.skin.appliedLook
+import com.mochyy.mochymusic.module.FieldKind
+import com.mochyy.mochymusic.modules.skin.ActionTarget
+import com.mochyy.mochymusic.modules.skin.PageBlock
+import com.mochyy.mochymusic.modules.skin.SkinParser
+import com.mochyy.mochymusic.modules.skin.appliedLook
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull

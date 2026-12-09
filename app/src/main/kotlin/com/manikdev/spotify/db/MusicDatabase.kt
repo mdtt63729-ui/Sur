@@ -46,7 +46,7 @@ import com.manikdev.spotify.db.entities.SpeedDialItem
 import com.manikdev.spotify.db.entities.SortedSongAlbumMap
 import com.manikdev.spotify.db.entities.SortedSongArtistMap
 import com.manikdev.spotify.extensions.toSQLiteQuery
-import com.manikdev.spotify.module.catalog.CatalogItem
+import com.mochyy.mochymusic.module.catalog.CatalogItem
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.combine
 import timber.log.Timber

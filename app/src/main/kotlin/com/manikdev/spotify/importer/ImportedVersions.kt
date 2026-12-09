@@ -5,7 +5,7 @@ package com.manikdev.spotify.importer
 import android.content.Context
 import com.manikdev.spotify.db.MusicDatabase
 import com.manikdev.spotify.models.toMediaMetadata
-import com.manikdev.spotify.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.SongItem
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.SupervisorJob

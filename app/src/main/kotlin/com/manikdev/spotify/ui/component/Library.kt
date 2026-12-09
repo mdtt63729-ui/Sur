@@ -11,8 +11,8 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.painterResource
 import androidx.navigation.NavController
-import com.manikdev.spotify.module.catalog.PlaylistItem
-import com.manikdev.spotify.module.catalog.WatchEndpoint
+import com.mochyy.mochymusic.module.catalog.PlaylistItem
+import com.mochyy.mochymusic.module.catalog.WatchEndpoint
 import com.manikdev.spotify.R
 import com.manikdev.spotify.db.entities.Album
 import com.manikdev.spotify.db.entities.Artist

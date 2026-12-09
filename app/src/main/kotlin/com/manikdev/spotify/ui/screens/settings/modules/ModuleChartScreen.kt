@@ -43,9 +43,9 @@ import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.NavController
 import com.manikdev.spotify.R
-import com.manikdev.spotify.modules.browser.FeedModule
-import com.manikdev.spotify.modules.browser.FeedResult
-import com.manikdev.spotify.modules.browser.StoreChart
+import com.mochyy.mochymusic.modules.browser.FeedModule
+import com.mochyy.mochymusic.modules.browser.FeedResult
+import com.mochyy.mochymusic.modules.browser.StoreChart
 import com.manikdev.spotify.ui.theme.CircleShape
 import com.manikdev.spotify.ui.theme.InterFontFamily
 import com.manikdev.spotify.ui.utils.stableStatusBars

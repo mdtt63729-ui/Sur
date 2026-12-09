@@ -1,7 +1,7 @@
 package com.manikdev.spotify.importer
 
-import com.manikdev.spotify.module.IntegrationHistoryEntry
-import com.manikdev.spotify.module.IntegrationTrack
+import com.mochyy.mochymusic.module.IntegrationHistoryEntry
+import com.mochyy.mochymusic.module.IntegrationTrack
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

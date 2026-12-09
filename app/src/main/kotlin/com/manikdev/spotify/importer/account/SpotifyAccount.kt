@@ -9,7 +9,7 @@ import com.manikdev.spotify.importer.long
 import com.manikdev.spotify.importer.obj
 import com.manikdev.spotify.importer.path
 import com.manikdev.spotify.importer.string
-import com.manikdev.spotify.module.ServiceIds
+import com.mochyy.mochymusic.module.ServiceIds
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.delay
 import kotlinx.serialization.json.JsonArray

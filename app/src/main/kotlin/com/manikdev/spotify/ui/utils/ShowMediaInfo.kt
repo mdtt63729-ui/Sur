@@ -46,7 +46,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.MediaInfo
+import com.mochyy.mochymusic.module.catalog.MediaInfo
 import com.manikdev.spotify.LocalDatabase
 import com.manikdev.spotify.LocalPlayerConnection
 import com.manikdev.spotify.R

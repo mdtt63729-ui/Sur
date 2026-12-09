@@ -96,7 +96,7 @@ import com.manikdev.spotify.ui.utils.backToMain
 import com.manikdev.spotify.utils.makeTimeString
 import com.manikdev.spotify.utils.rememberPreference
 import com.manikdev.spotify.viewmodels.AlbumViewModel
-import com.manikdev.spotify.module.catalog.AlbumItem
+import com.mochyy.mochymusic.module.catalog.AlbumItem
 
 @OptIn(ExperimentalFoundationApi::class, ExperimentalMaterial3Api::class)
 @Composable

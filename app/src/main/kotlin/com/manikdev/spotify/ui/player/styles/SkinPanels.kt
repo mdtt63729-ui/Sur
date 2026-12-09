@@ -34,10 +34,10 @@ import androidx.compose.ui.graphics.drawscope.scale
 import androidx.compose.ui.graphics.vector.PathParser
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.dp
-import com.manikdev.spotify.modules.skin.GradientKind
-import com.manikdev.spotify.modules.skin.SkinBlock
-import com.manikdev.spotify.modules.skin.SkinBlurDirection
-import com.manikdev.spotify.modules.skin.SkinGlassConfig
+import com.mochyy.mochymusic.modules.skin.GradientKind
+import com.mochyy.mochymusic.modules.skin.SkinBlock
+import com.mochyy.mochymusic.modules.skin.SkinBlurDirection
+import com.mochyy.mochymusic.modules.skin.SkinGlassConfig
 import com.manikdev.spotify.ui.component.BlurDirection
 import com.manikdev.spotify.ui.component.GlassPillBackground
 import com.manikdev.spotify.ui.component.ProgressiveGlassBackground

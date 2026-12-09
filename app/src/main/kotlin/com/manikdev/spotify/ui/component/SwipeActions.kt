@@ -92,7 +92,7 @@ import com.manikdev.spotify.ui.theme.InterFontFamily
 import com.manikdev.spotify.ui.theme.RoundedCornerShape
 import com.manikdev.spotify.ui.utils.ShowMediaInfo
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.SongItem
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job

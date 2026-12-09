@@ -58,8 +58,8 @@ import androidx.media3.common.Player
 import coil3.compose.AsyncImage
 import com.manikdev.spotify.LocalPlayerConnection
 import com.manikdev.spotify.R
-import com.manikdev.spotify.modules.skin.SkinMenuLayout
-import com.manikdev.spotify.modules.skin.SkinMenuStyle
+import com.mochyy.mochymusic.modules.skin.SkinMenuLayout
+import com.mochyy.mochymusic.modules.skin.SkinMenuStyle
 import com.manikdev.spotify.ui.component.GlassPillBackground
 import com.manikdev.spotify.ui.player.chevronMenuLabelStyle
 import com.manikdev.spotify.ui.theme.LookShapes

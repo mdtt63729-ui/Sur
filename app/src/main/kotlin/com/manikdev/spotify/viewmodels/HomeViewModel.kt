@@ -8,22 +8,22 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.manikdev.spotify.backend.CatalogBackend
 import com.manikdev.spotify.backend.ServiceIntegrationBackend
-import com.manikdev.spotify.module.catalog.AlbumItem
-import com.manikdev.spotify.module.catalog.CatalogArtistRef as Artist
-import com.manikdev.spotify.module.catalog.ArtistItem
-import com.manikdev.spotify.module.catalog.PlaylistItem
-import com.manikdev.spotify.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.AlbumItem
+import com.mochyy.mochymusic.module.catalog.CatalogArtistRef as Artist
+import com.mochyy.mochymusic.module.catalog.ArtistItem
+import com.mochyy.mochymusic.module.catalog.PlaylistItem
+import com.mochyy.mochymusic.module.catalog.SongItem
 import kotlinx.coroutines.flow.combine
-import com.manikdev.spotify.module.catalog.WatchEndpoint
-import com.manikdev.spotify.module.catalog.BrowseEndpoint
-import com.manikdev.spotify.module.catalog.CatalogItem
-import com.manikdev.spotify.module.catalog.filterExplicit
-import com.manikdev.spotify.module.catalog.filterVideoSongs
-import com.manikdev.spotify.module.catalog.filterYoutubeShorts
-import com.manikdev.spotify.module.catalog.ChartsPage
-import com.manikdev.spotify.module.catalog.ExplorePage
-import com.manikdev.spotify.module.catalog.HomePage
-import com.manikdev.spotify.module.catalog.ArtistPage
+import com.mochyy.mochymusic.module.catalog.WatchEndpoint
+import com.mochyy.mochymusic.module.catalog.BrowseEndpoint
+import com.mochyy.mochymusic.module.catalog.CatalogItem
+import com.mochyy.mochymusic.module.catalog.filterExplicit
+import com.mochyy.mochymusic.module.catalog.filterVideoSongs
+import com.mochyy.mochymusic.module.catalog.filterYoutubeShorts
+import com.mochyy.mochymusic.module.catalog.ChartsPage
+import com.mochyy.mochymusic.module.catalog.ExplorePage
+import com.mochyy.mochymusic.module.catalog.HomePage
+import com.mochyy.mochymusic.module.catalog.ArtistPage
 import com.manikdev.spotify.backend.completed
 import com.manikdev.spotify.constants.HideExplicitKey
 import com.manikdev.spotify.constants.HideVideoSongsKey
@@ -261,7 +261,7 @@ class HomeViewModel @Inject constructor(
                                 year = item.album.year,
                                 thumbnail = item.thumbnailUrl ?: ""
                             )
-                            is com.manikdev.spotify.db.entities.Playlist -> com.manikdev.spotify.module.catalog.PlaylistItem(
+                            is com.manikdev.spotify.db.entities.Playlist -> com.mochyy.mochymusic.module.catalog.PlaylistItem(
                                 id = item.id,
                                 title = item.title,
                                 author = Artist(name = "Local Playlist", id = null),
@@ -293,7 +293,7 @@ class HomeViewModel @Inject constructor(
                                 thumbnail = item.thumbnailUrl ?: "",
                                 explicit = false
                             )
-                            is com.manikdev.spotify.db.entities.Playlist -> com.manikdev.spotify.module.catalog.PlaylistItem(
+                            is com.manikdev.spotify.db.entities.Playlist -> com.mochyy.mochymusic.module.catalog.PlaylistItem(
                                 id = item.id,
                                 title = item.title,
                                 author = Artist(name = "Local Playlist", id = null),
@@ -662,7 +662,7 @@ class HomeViewModel @Inject constructor(
     private suspend fun loadLocalDataPhase() {
         val hideVideoSongs = context.dataStore.get(HideVideoSongsKey, false)
         // your picks hang off home in app manager; unplugged, the rows picked from your listening stay empty
-        val picksOn = com.manikdev.spotify.modules.graph.AppRoutes.isLive(com.manikdev.spotify.modules.graph.Slot.Picks)
+        val picksOn = com.mochyy.mochymusic.modules.graph.AppRoutes.isLive(com.mochyy.mochymusic.modules.graph.Slot.Picks)
 
         if (picksOn) getQuickPicks() else quickPicks.value = emptyList()
         loadRecentlyPlayed()
@@ -994,7 +994,7 @@ class HomeViewModel @Inject constructor(
                 loadNetworkDataPhase()
             } else {
                 // home unplugged or without the catalog in its stack: an earlier feed shown from the cache goes too
-                if (!offlineMode && com.manikdev.spotify.modules.graph.AppRoutes.plan.value.compiled) clearOnlineHomeForProviderSwitch()
+                if (!offlineMode && com.mochyy.mochymusic.modules.graph.AppRoutes.plan.value.compiled) clearOnlineHomeForProviderSwitch()
                 if (starterSongs.value == null) starterSongs.value = emptyList()
             }
             if (!offlineMode) loadExtraServiceShelves()
@@ -1007,12 +1007,12 @@ class HomeViewModel @Inject constructor(
 
     // the catalog's own home only loads while it's in the app graph's home stack; unplugged, home keeps to your library
     private fun homeUsesCatalog(): Boolean =
-        com.manikdev.spotify.modules.graph.AppRoutes.sources(com.manikdev.spotify.modules.graph.Slot.Home)
-            .contains(com.manikdev.spotify.modules.graph.SlotItems.Catalog)
+        com.mochyy.mochymusic.modules.graph.AppRoutes.sources(com.mochyy.mochymusic.modules.graph.Slot.Home)
+            .contains(com.mochyy.mochymusic.modules.graph.SlotItems.Catalog)
 
     // services further down the home stack add their shelves under the main feed, each row labelled with the service
     private suspend fun loadExtraServiceShelves() {
-        val extras = com.manikdev.spotify.modules.graph.AppRoutes.extraHomeServices()
+        val extras = com.mochyy.mochymusic.modules.graph.AppRoutes.extraHomeServices()
         if (extras.isEmpty()) return
         val hideExplicit = context.dataStore.get(HideExplicitKey, false)
         val hideAi = hidesAi()
@@ -1365,11 +1365,11 @@ class HomeViewModel @Inject constructor(
             // the home stack in app manager changed, or a service signed in or out: home swaps at once, no restart
             var seenInitial = false
             var lastStack: List<String> = emptyList()
-            combine(com.manikdev.spotify.modules.graph.AppRoutes.plan, ServiceIntegrationBackend.stateVersion) { _, ver -> ver }.collect { _ ->
+            combine(com.mochyy.mochymusic.modules.graph.AppRoutes.plan, ServiceIntegrationBackend.stateVersion) { _, ver -> ver }.collect { _ ->
                 val nextName = ServiceHomeProvider.activeHomeModule()?.info?.name
                 // your picks being plugged in or out counts as a change to home's stack
-                val picks = if (com.manikdev.spotify.modules.graph.AppRoutes.isLive(com.manikdev.spotify.modules.graph.Slot.Picks)) listOf("picks") else emptyList()
-                val stack = com.manikdev.spotify.modules.graph.AppRoutes.sources(com.manikdev.spotify.modules.graph.Slot.Home) + picks
+                val picks = if (com.mochyy.mochymusic.modules.graph.AppRoutes.isLive(com.mochyy.mochymusic.modules.graph.Slot.Picks)) listOf("picks") else emptyList()
+                val stack = com.mochyy.mochymusic.modules.graph.AppRoutes.sources(com.mochyy.mochymusic.modules.graph.Slot.Home) + picks
                 if (!seenInitial) {
                     seenInitial = true
                     activeHomeServiceName.value = nextName

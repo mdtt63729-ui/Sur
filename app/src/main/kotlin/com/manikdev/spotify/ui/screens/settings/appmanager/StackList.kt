@@ -63,8 +63,8 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.zIndex
 import com.manikdev.spotify.R
-import com.manikdev.spotify.modules.graph.StackIcon
-import com.manikdev.spotify.modules.graph.StackRow
+import com.mochyy.mochymusic.modules.graph.StackIcon
+import com.mochyy.mochymusic.modules.graph.StackRow
 import com.manikdev.spotify.ui.component.AppSwitch
 import com.manikdev.spotify.ui.component.rememberLogoPainter
 import com.manikdev.spotify.ui.screens.audiolab.LabColors

@@ -78,11 +78,11 @@ import androidx.media3.exoplayer.offline.Download.STATE_DOWNLOADING
 import androidx.media3.exoplayer.offline.Download.STATE_QUEUED
 import coil3.compose.AsyncImage
 import coil3.request.ImageRequest
-import com.manikdev.spotify.module.catalog.AlbumItem
-import com.manikdev.spotify.module.catalog.ArtistItem
-import com.manikdev.spotify.module.catalog.PlaylistItem
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.CatalogItem
+import com.mochyy.mochymusic.module.catalog.AlbumItem
+import com.mochyy.mochymusic.module.catalog.ArtistItem
+import com.mochyy.mochymusic.module.catalog.PlaylistItem
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.CatalogItem
 import com.manikdev.spotify.LocalDatabase
 import com.manikdev.spotify.LocalDownloadUtil
 import com.manikdev.spotify.LocalPlayerConnection

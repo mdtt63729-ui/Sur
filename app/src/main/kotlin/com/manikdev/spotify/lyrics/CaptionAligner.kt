@@ -2,7 +2,7 @@
 
 package com.manikdev.spotify.lyrics
 
-import com.manikdev.spotify.module.catalog.CaptionCue
+import com.mochyy.mochymusic.module.catalog.CaptionCue
 import java.text.Normalizer
 import kotlin.math.abs
 import kotlin.math.min

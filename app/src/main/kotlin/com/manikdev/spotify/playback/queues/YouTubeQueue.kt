@@ -4,9 +4,9 @@ package com.manikdev.spotify.playback.queues
 
 import androidx.media3.common.MediaItem
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.WatchEndpoint
-import com.manikdev.spotify.module.catalog.NextResult
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.WatchEndpoint
+import com.mochyy.mochymusic.module.catalog.NextResult
 import com.manikdev.spotify.extensions.toMediaItem
 import com.manikdev.spotify.models.MediaMetadata
 import com.manikdev.spotify.utils.AiMusicFilter
@@ -128,7 +128,7 @@ class YouTubeQueue(
 
     private suspend fun fallbackSimilarItems(
         seedId: String,
-        relatedEndpoint: com.manikdev.spotify.module.catalog.BrowseEndpoint?,
+        relatedEndpoint: com.mochyy.mochymusic.module.catalog.BrowseEndpoint?,
     ): List<MediaItem> {
         val resolvedRelated = relatedEndpoint
             ?: runCatching { CatalogBackend.next(WatchEndpoint(videoId = seedId)).getOrNull()?.relatedEndpoint }.getOrNull()

@@ -53,10 +53,10 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.navigation.NavController
-import com.manikdev.spotify.module.catalog.AlbumItem
-import com.manikdev.spotify.module.catalog.ArtistItem
-import com.manikdev.spotify.module.catalog.PlaylistItem
-import com.manikdev.spotify.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.AlbumItem
+import com.mochyy.mochymusic.module.catalog.ArtistItem
+import com.mochyy.mochymusic.module.catalog.PlaylistItem
+import com.mochyy.mochymusic.module.catalog.SongItem
 import com.manikdev.spotify.LocalDatabase
 import com.manikdev.spotify.LocalPlayerAwareWindowInsets
 import com.manikdev.spotify.LocalPlayerConnection
@@ -71,7 +71,7 @@ import com.manikdev.spotify.utils.getGroupedShape
 import androidx.compose.material3.Surface
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Shape
-import com.manikdev.spotify.module.catalog.MediaUrlParser
+import com.mochyy.mochymusic.module.catalog.MediaUrlParser
 import com.manikdev.spotify.ui.menu.YouTubeAlbumMenu
 import com.manikdev.spotify.ui.menu.YouTubeArtistMenu
 import com.manikdev.spotify.ui.menu.YouTubePlaylistMenu

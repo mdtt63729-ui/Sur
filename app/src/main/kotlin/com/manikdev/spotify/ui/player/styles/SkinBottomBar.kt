@@ -39,10 +39,10 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import com.manikdev.spotify.R
-import com.manikdev.spotify.modules.skin.BottomBarKind
-import com.manikdev.spotify.modules.skin.SkinBlock
-import com.manikdev.spotify.modules.skin.SkinBlurDirection
-import com.manikdev.spotify.modules.skin.SkinGlassConfig
+import com.mochyy.mochymusic.modules.skin.BottomBarKind
+import com.mochyy.mochymusic.modules.skin.SkinBlock
+import com.mochyy.mochymusic.modules.skin.SkinBlurDirection
+import com.mochyy.mochymusic.modules.skin.SkinGlassConfig
 import com.manikdev.spotify.ui.component.BlurDirection
 import com.manikdev.spotify.ui.component.GlassPillBackground
 import com.manikdev.spotify.ui.player.PlayerVolumeBar

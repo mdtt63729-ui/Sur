@@ -73,11 +73,11 @@ import com.manikdev.spotify.ui.utils.resize
 import com.manikdev.spotify.ui.utils.stableStatusBars
 import com.manikdev.spotify.viewmodels.CommunityPlaylistItem
 import com.manikdev.spotify.viewmodels.GenreViewModel
-import com.manikdev.spotify.module.catalog.AlbumItem
-import com.manikdev.spotify.module.catalog.ArtistItem
-import com.manikdev.spotify.module.catalog.PlaylistItem
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.CatalogItem
+import com.mochyy.mochymusic.module.catalog.AlbumItem
+import com.mochyy.mochymusic.module.catalog.ArtistItem
+import com.mochyy.mochymusic.module.catalog.PlaylistItem
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.CatalogItem
 
 private val HeaderHeight = 300.dp
 

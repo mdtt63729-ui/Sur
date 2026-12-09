@@ -1,17 +1,17 @@
 // the locked room community packs run in: an isolated process with no files, no keys and no network, holding only what Sur hands across the binder
 
-package com.manikdev.spotify.modules.pack.sandbox
+package com.mochyy.mochymusic.modules.pack.sandbox
 
 import android.app.Service
 import android.content.Intent
 import android.os.Build
 import android.os.IBinder
-import com.manikdev.spotify.module.bridge.BridgeOnlyParent
-import com.manikdev.spotify.module.bridge.BridgedModule
-import com.manikdev.spotify.module.bridge.shared.BridgeReply
-import com.manikdev.spotify.module.bridge.shared.BridgeResponse
-import com.manikdev.spotify.module.bridge.shared.HostBridge
-import com.manikdev.spotify.module.bridge.shared.ModuleBridge
+import com.mochyy.mochymusic.module.bridge.BridgeOnlyParent
+import com.mochyy.mochymusic.module.bridge.BridgedModule
+import com.mochyy.mochymusic.module.bridge.shared.BridgeReply
+import com.mochyy.mochymusic.module.bridge.shared.BridgeResponse
+import com.mochyy.mochymusic.module.bridge.shared.HostBridge
+import com.mochyy.mochymusic.module.bridge.shared.ModuleBridge
 import dalvik.system.InMemoryDexClassLoader
 import java.io.IOException
 import java.nio.ByteBuffer

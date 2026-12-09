@@ -1,9 +1,9 @@
-package com.manikdev.spotify.modules.skin
+package com.mochyy.mochymusic.modules.skin
 
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import com.manikdev.spotify.constants.PlayerBackgroundStyle
-import com.manikdev.spotify.modules.web.WebModuleManifest
+import com.mochyy.mochymusic.modules.web.WebModuleManifest
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNull
@@ -422,7 +422,7 @@ class SkinParserTest {
     fun `a slider setting keeps its ends`() {
         val m = manifest("""{ "id": "p", "name": "P", "settings": [ { "key": "size", "type": "slider", "min": 0.8, "max": 1.4, "step": 0.1 }, { "key": "x", "type": "slider", "min": 3, "max": 1 } ] }""")
         val size = m.setting("size")!!
-        assertEquals(com.manikdev.spotify.modules.web.FieldRange(0.8f, 1.4f, 0.1f), size.range)
+        assertEquals(com.mochyy.mochymusic.modules.web.FieldRange(0.8f, 1.4f, 0.1f), size.range)
         assertEquals("0.8", size.toField().default)
         // ends the wrong way round get a sensible top
         assertEquals(4f, m.setting("x")!!.range!!.end)

@@ -32,8 +32,8 @@ import androidx.compose.ui.unit.sp
 import com.manikdev.spotify.R
 import com.manikdev.spotify.ui.theme.CircleShape
 import com.manikdev.spotify.ui.theme.InterFontFamily
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.CatalogItem
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.CatalogItem
 import com.manikdev.spotify.ui.theme.RoundedCornerShape
 import com.manikdev.spotify.ui.theme.squarable
 

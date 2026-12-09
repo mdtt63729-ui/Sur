@@ -2,17 +2,17 @@
 
 package com.manikdev.spotify.backend
 
-import com.manikdev.spotify.module.CanvasModule
-import com.manikdev.spotify.module.CoverModule
-import com.manikdev.spotify.module.ExtendedMetadataModule
-import com.manikdev.spotify.module.TrackQuery
-import com.manikdev.spotify.modules.graph.AppRoutes
-import com.manikdev.spotify.modules.graph.ProviderStats
-import com.manikdev.spotify.modules.graph.Slot
-import com.manikdev.spotify.module.catalog.ArtistEditorial
-import com.manikdev.spotify.module.catalog.CanvasArtwork
-import com.manikdev.spotify.module.catalog.CoverCandidate
-import com.manikdev.spotify.module.catalog.SongDetailBundle
+import com.mochyy.mochymusic.module.CanvasModule
+import com.mochyy.mochymusic.module.CoverModule
+import com.mochyy.mochymusic.module.ExtendedMetadataModule
+import com.mochyy.mochymusic.module.TrackQuery
+import com.mochyy.mochymusic.modules.graph.AppRoutes
+import com.mochyy.mochymusic.modules.graph.ProviderStats
+import com.mochyy.mochymusic.modules.graph.Slot
+import com.mochyy.mochymusic.module.catalog.ArtistEditorial
+import com.mochyy.mochymusic.module.catalog.CanvasArtwork
+import com.mochyy.mochymusic.module.catalog.CoverCandidate
+import com.mochyy.mochymusic.module.catalog.SongDetailBundle
 import com.manikdev.spotify.utils.OfflineMode
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers

@@ -2,7 +2,7 @@
 
 package com.manikdev.spotify.ui.screens.settings
 
-import com.manikdev.spotify.modules.browser.ModuleFeed
+import com.mochyy.mochymusic.modules.browser.ModuleFeed
 import com.manikdev.spotify.ui.screens.settings.modules.ModuleBrowserRoute
 import com.manikdev.spotify.ui.component.navigateToTab
 import androidx.activity.compose.BackHandler
@@ -53,7 +53,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.navigation.NavController
 import com.manikdev.spotify.R
-import com.manikdev.spotify.modules.skin.ActiveSkin
+import com.mochyy.mochymusic.modules.skin.ActiveSkin
 import com.manikdev.spotify.ui.screens.devices.showDeviceIntegration
 import com.manikdev.spotify.ui.screens.settings.integrations.IntegrationsRoute
 import com.manikdev.spotify.constants.ProfilePicUriKey

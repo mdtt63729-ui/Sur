@@ -141,7 +141,7 @@ import com.manikdev.spotify.ui.player.BackdropBlurTransformation
 import com.manikdev.spotify.ui.theme.CircleShape
 import com.manikdev.spotify.ui.theme.InterFontFamily
 import com.manikdev.spotify.ui.theme.RoundedCornerShape
-import com.manikdev.spotify.modules.skin.ThemeDetailLayout
+import com.mochyy.mochymusic.modules.skin.ThemeDetailLayout
 import com.manikdev.spotify.ui.component.LookDropdownMenu
 import com.manikdev.spotify.ui.theme.LookTheme
 import com.manikdev.spotify.ui.theme.lookFill

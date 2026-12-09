@@ -46,8 +46,8 @@ import com.manikdev.spotify.ui.component.navigateToTab
 import com.manikdev.spotify.ui.screens.Screens
 import com.manikdev.spotify.utils.rememberPreference
 import com.manikdev.spotify.viewmodels.OnlineSearchSuggestionViewModel
-import com.manikdev.spotify.module.catalog.WatchEndpoint
-import com.manikdev.spotify.module.catalog.MediaUrlParser
+import com.mochyy.mochymusic.module.catalog.WatchEndpoint
+import com.mochyy.mochymusic.module.catalog.MediaUrlParser
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 

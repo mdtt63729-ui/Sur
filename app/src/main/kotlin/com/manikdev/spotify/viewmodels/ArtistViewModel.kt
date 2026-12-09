@@ -8,16 +8,16 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.manikdev.spotify.backend.CanvasBackend
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.TrackQuery
-import com.manikdev.spotify.module.catalog.AlbumItem
-import com.manikdev.spotify.module.catalog.ArtistEditorial
-import com.manikdev.spotify.modules.graph.AppRoutes
-import com.manikdev.spotify.modules.graph.Slot
-import com.manikdev.spotify.module.catalog.ArtistPage
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.filterExplicit
-import com.manikdev.spotify.module.catalog.filterVideoSongs
-import com.manikdev.spotify.module.catalog.filterYoutubeShorts
+import com.mochyy.mochymusic.module.TrackQuery
+import com.mochyy.mochymusic.module.catalog.AlbumItem
+import com.mochyy.mochymusic.module.catalog.ArtistEditorial
+import com.mochyy.mochymusic.modules.graph.AppRoutes
+import com.mochyy.mochymusic.modules.graph.Slot
+import com.mochyy.mochymusic.module.catalog.ArtistPage
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.filterExplicit
+import com.mochyy.mochymusic.module.catalog.filterVideoSongs
+import com.mochyy.mochymusic.module.catalog.filterYoutubeShorts
 import com.manikdev.spotify.ui.player.appleArtworkUrl
 import com.manikdev.spotify.constants.HideExplicitKey
 import com.manikdev.spotify.constants.HideVideoSongsKey
@@ -197,8 +197,8 @@ class ArtistViewModel @Inject constructor(
             val onlineId = if (ArtistEntity.isGeneratedId(artistId)) {
                 val name = database.artist(artistId).first()?.artist?.name
                 // shortcut: takes the source's top artist match for the name, like search suggestions do; a common name can land on someone else
-                name?.let { CatalogBackend.search(it, com.manikdev.spotify.module.catalog.SearchFilter.FILTER_ARTIST).getOrNull() }
-                    ?.items?.filterIsInstance<com.manikdev.spotify.module.catalog.ArtistItem>()?.firstOrNull()?.id
+                name?.let { CatalogBackend.search(it, com.mochyy.mochymusic.module.catalog.SearchFilter.FILTER_ARTIST).getOrNull() }
+                    ?.items?.filterIsInstance<com.mochyy.mochymusic.module.catalog.ArtistItem>()?.firstOrNull()?.id
             } else artistId
             if (onlineId == null) {
                 if (_page.value == null) _loadFailed.value = true

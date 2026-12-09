@@ -6,8 +6,8 @@ import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.AlbumItem
-import com.manikdev.spotify.module.catalog.filterExplicit
+import com.mochyy.mochymusic.module.catalog.AlbumItem
+import com.mochyy.mochymusic.module.catalog.filterExplicit
 import com.manikdev.spotify.constants.HideExplicitKey
 import com.manikdev.spotify.db.MusicDatabase
 import com.manikdev.spotify.utils.dataStore

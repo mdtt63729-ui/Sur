@@ -3,8 +3,8 @@
 package com.manikdev.spotify.importer
 
 import android.content.Context
-import com.manikdev.spotify.module.catalog.CatalogArtistRef as Artist
-import com.manikdev.spotify.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.CatalogArtistRef as Artist
+import com.mochyy.mochymusic.module.catalog.SongItem
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.decodeFromString
 import kotlinx.serialization.encodeToString

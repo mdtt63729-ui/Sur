@@ -5,9 +5,9 @@ package com.manikdev.spotify.viewmodels
 import android.content.Context
 import androidx.core.content.edit
 import com.manikdev.spotify.utils.HomeVideo
-import com.manikdev.spotify.module.catalog.CatalogItem
-import com.manikdev.spotify.module.catalog.ExplorePage
-import com.manikdev.spotify.module.catalog.HomePage
+import com.mochyy.mochymusic.module.catalog.CatalogItem
+import com.mochyy.mochymusic.module.catalog.ExplorePage
+import com.mochyy.mochymusic.module.catalog.HomePage
 import kotlinx.serialization.json.Json
 import java.io.File
 

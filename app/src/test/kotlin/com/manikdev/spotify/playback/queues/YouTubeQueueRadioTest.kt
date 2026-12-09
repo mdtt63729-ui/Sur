@@ -1,6 +1,6 @@
 package com.manikdev.spotify.playback.queues
 
-import com.manikdev.spotify.module.catalog.WatchEndpoint
+import com.mochyy.mochymusic.module.catalog.WatchEndpoint
 import com.manikdev.spotify.models.MediaMetadata
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

@@ -36,12 +36,12 @@ import com.manikdev.spotify.ui.screens.search.SearchGlassTopBar
 import com.manikdev.spotify.ui.screens.search.SearchHorizontalPadding
 import com.manikdev.spotify.ui.screens.search.searchTopBarHeight
 import com.manikdev.spotify.viewmodels.ShelfAlbum
-import com.manikdev.spotify.module.catalog.AlbumItem
-import com.manikdev.spotify.module.catalog.CatalogArtistRef as InnertubeArtist
-import com.manikdev.spotify.module.catalog.ArtistItem
-import com.manikdev.spotify.module.catalog.PlaylistItem
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.CatalogItem
+import com.mochyy.mochymusic.module.catalog.AlbumItem
+import com.mochyy.mochymusic.module.catalog.CatalogArtistRef as InnertubeArtist
+import com.mochyy.mochymusic.module.catalog.ArtistItem
+import com.mochyy.mochymusic.module.catalog.PlaylistItem
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.CatalogItem
 
 // shared page frame for every library screen with a collapsing title and subtitle, a pinned search pill and the caller's content below, each screen's search only covers its own contents so the field lives in the scaffold
 @Composable

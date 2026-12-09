@@ -60,7 +60,7 @@ private fun upNextItems(navController: NavController): List<SettingsItem> {
     val appManager: com.manikdev.spotify.viewmodels.AppManagerViewModel = androidx.hilt.navigation.compose.hiltViewModel()
     val slots by appManager.slots.collectAsState()
     val overlay = com.manikdev.spotify.ui.component.LocalZoomOutOverlayState.current
-    val queue = slots[com.manikdev.spotify.modules.graph.Slot.Queue]
+    val queue = slots[com.mochyy.mochymusic.modules.graph.Slot.Queue]
     return listOf(
         linkItem(
             key = "Up next from",
@@ -69,10 +69,10 @@ private fun upNextItems(navController: NavController): List<SettingsItem> {
             icon = painterResource(R.drawable.queue_music),
             onClick = {
                 overlay.showSlotSheet(
-                    com.manikdev.spotify.modules.graph.Slot.Queue,
+                    com.mochyy.mochymusic.modules.graph.Slot.Queue,
                     appManager,
                     onOpenModule = { id -> navController.navigate(com.manikdev.spotify.ui.screens.settings.modules.moduleRoute(id)) },
-                    onOpenGraph = { navController.navigate(com.manikdev.spotify.ui.screens.settings.appmanager.appManagerRoute(com.manikdev.spotify.modules.graph.Slot.Queue)) },
+                    onOpenGraph = { navController.navigate(com.manikdev.spotify.ui.screens.settings.appmanager.appManagerRoute(com.mochyy.mochymusic.modules.graph.Slot.Queue)) },
                 )
             },
         ),

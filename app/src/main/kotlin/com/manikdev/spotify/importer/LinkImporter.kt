@@ -5,8 +5,8 @@ package com.manikdev.spotify.importer
 import com.manikdev.spotify.backend.CatalogBackend
 import com.manikdev.spotify.backend.ServiceIntegrationBackend
 import com.manikdev.spotify.backend.completed
-import com.manikdev.spotify.module.ServiceIds
-import com.manikdev.spotify.module.catalog.CatalogArtistRef as Artist
+import com.mochyy.mochymusic.module.ServiceIds
+import com.mochyy.mochymusic.module.catalog.CatalogArtistRef as Artist
 import io.ktor.client.HttpClient
 import io.ktor.client.engine.okhttp.OkHttp
 import io.ktor.client.plugins.HttpTimeout

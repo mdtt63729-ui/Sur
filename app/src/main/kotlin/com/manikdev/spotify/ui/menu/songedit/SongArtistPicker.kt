@@ -44,7 +44,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.ArtistItem
+import com.mochyy.mochymusic.module.catalog.ArtistItem
 import com.manikdev.spotify.R
 import com.manikdev.spotify.db.entities.ArtistEntity
 import com.manikdev.spotify.db.entities.EditedArtist
@@ -77,7 +77,7 @@ internal fun SongArtistPicker(state: SongEditState, sidePadding: Dp) {
         }
         delay(SearchSettleMs)
         val found = withContext(Dispatchers.IO) {
-            CatalogBackend.search(text, com.manikdev.spotify.module.catalog.SearchFilter.FILTER_ARTIST).getOrNull()?.items.orEmpty()
+            CatalogBackend.search(text, com.mochyy.mochymusic.module.catalog.SearchFilter.FILTER_ARTIST).getOrNull()?.items.orEmpty()
                 .filterIsInstance<ArtistItem>()
                 .map { EditedArtist(it.id, it.title, it.thumbnail?.resize(240, 240)) }
         }

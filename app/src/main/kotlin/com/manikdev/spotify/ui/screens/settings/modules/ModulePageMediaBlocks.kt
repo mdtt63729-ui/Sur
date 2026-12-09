@@ -79,12 +79,12 @@ import com.manikdev.spotify.extensions.toMediaItem
 import com.manikdev.spotify.lyrics.LyricsUtils
 import com.manikdev.spotify.models.MediaMetadata
 import com.manikdev.spotify.models.toMediaMetadata
-import com.manikdev.spotify.modules.skin.MediaListLayout
-import com.manikdev.spotify.modules.skin.MediaSource
-import com.manikdev.spotify.modules.skin.PageBlock
-import com.manikdev.spotify.modules.skin.PlaylistSource
-import com.manikdev.spotify.modules.skin.SkinBlurDirection
-import com.manikdev.spotify.modules.skin.SongSource
+import com.mochyy.mochymusic.modules.skin.MediaListLayout
+import com.mochyy.mochymusic.modules.skin.MediaSource
+import com.mochyy.mochymusic.modules.skin.PageBlock
+import com.mochyy.mochymusic.modules.skin.PlaylistSource
+import com.mochyy.mochymusic.modules.skin.SkinBlurDirection
+import com.mochyy.mochymusic.modules.skin.SongSource
 import com.manikdev.spotify.playback.queues.ListQueue
 import com.manikdev.spotify.playback.queues.YouTubeQueue
 import com.manikdev.spotify.ui.component.BlurDirection
@@ -118,11 +118,11 @@ import com.manikdev.spotify.utils.ArtistHeader
 import com.manikdev.spotify.utils.makeTimeString
 import com.manikdev.spotify.utils.rememberPreference
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.AlbumItem
-import com.manikdev.spotify.module.catalog.ArtistItem
-import com.manikdev.spotify.module.catalog.PlaylistItem
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.WatchEndpoint
+import com.mochyy.mochymusic.module.catalog.AlbumItem
+import com.mochyy.mochymusic.module.catalog.ArtistItem
+import com.mochyy.mochymusic.module.catalog.PlaylistItem
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.WatchEndpoint
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -604,8 +604,8 @@ internal fun openSongMenuSheet(
                 val ytItem = SongItem(
                     id = song.id,
                     title = song.title,
-                    artists = song.artists.map { com.manikdev.spotify.module.catalog.CatalogArtistRef(name = it.name, id = it.id) },
-                    album = song.album?.let { com.manikdev.spotify.module.catalog.CatalogAlbumRef(name = it.title, id = it.id) },
+                    artists = song.artists.map { com.mochyy.mochymusic.module.catalog.CatalogArtistRef(name = it.name, id = it.id) },
+                    album = song.album?.let { com.mochyy.mochymusic.module.catalog.CatalogAlbumRef(name = it.title, id = it.id) },
                     duration = song.duration.takeIf { it > 0 },
                     thumbnail = song.thumbnailUrl.orEmpty(),
                     explicit = song.explicit,

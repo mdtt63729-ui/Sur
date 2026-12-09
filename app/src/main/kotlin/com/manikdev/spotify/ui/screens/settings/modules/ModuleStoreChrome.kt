@@ -55,7 +55,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.util.lerp
 import com.manikdev.spotify.R
-import com.manikdev.spotify.modules.browser.FeedPerson
+import com.mochyy.mochymusic.modules.browser.FeedPerson
 import com.manikdev.spotify.ui.component.BlurDirection
 import com.manikdev.spotify.ui.component.GlassState
 import com.manikdev.spotify.ui.component.ProgressiveGlassBackground

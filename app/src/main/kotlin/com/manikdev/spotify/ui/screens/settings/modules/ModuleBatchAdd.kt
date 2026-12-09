@@ -29,8 +29,8 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.manikdev.spotify.R
-import com.manikdev.spotify.modules.ModuleRegistry.LinkCheck
-import com.manikdev.spotify.modules.pack.PreparedPack
+import com.mochyy.mochymusic.modules.ModuleRegistry.LinkCheck
+import com.mochyy.mochymusic.modules.pack.PreparedPack
 import com.manikdev.spotify.ui.component.SheetPillButton
 import com.manikdev.spotify.ui.screens.audiolab.LabColors
 import com.manikdev.spotify.ui.screens.search.SearchColors

@@ -28,8 +28,8 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.manikdev.spotify.R
-import com.manikdev.spotify.modules.security.ScriptFinding
-import com.manikdev.spotify.modules.security.ScriptScanResult
+import com.mochyy.mochymusic.modules.security.ScriptFinding
+import com.mochyy.mochymusic.modules.security.ScriptScanResult
 import com.manikdev.spotify.ui.component.PopupSheetHandle
 import com.manikdev.spotify.ui.component.PopupSheetState
 import com.manikdev.spotify.ui.component.SheetPillButton

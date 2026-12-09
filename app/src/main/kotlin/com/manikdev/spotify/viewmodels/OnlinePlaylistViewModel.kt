@@ -7,10 +7,10 @@ import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.PlaylistItem
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.CatalogItem
-import com.manikdev.spotify.module.catalog.filterVideoSongs
+import com.mochyy.mochymusic.module.catalog.PlaylistItem
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.CatalogItem
+import com.mochyy.mochymusic.module.catalog.filterVideoSongs
 import com.manikdev.spotify.constants.HideVideoSongsKey
 import com.manikdev.spotify.db.MusicDatabase
 import com.manikdev.spotify.utils.dataStore

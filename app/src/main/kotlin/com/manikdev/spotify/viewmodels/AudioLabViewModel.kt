@@ -54,7 +54,7 @@ class AudioLabViewModel @Inject constructor(
     /** what the effects are doing right now, for the pictures' meters */
     val fx: com.manikdev.spotify.eq.AudioFxService,
     /** the providers and their order, for the hub's quality tile */
-    val sources: com.manikdev.spotify.modules.SourceModules,
+    val sources: com.mochyy.mochymusic.modules.SourceModules,
 ) : ViewModel() {
 
     val eq = store.eq

@@ -3,9 +3,9 @@
 package com.manikdev.spotify.lyrics
 
 import android.content.Context
-import com.manikdev.spotify.module.MultiLyricsModule
-import com.manikdev.spotify.module.TrackQuery
-import com.manikdev.spotify.module.catalog.LyricsProviderDescriptor
+import com.mochyy.mochymusic.module.MultiLyricsModule
+import com.mochyy.mochymusic.module.TrackQuery
+import com.mochyy.mochymusic.module.catalog.LyricsProviderDescriptor
 import com.manikdev.spotify.utils.youtubeIdOrNull
 
 class PackLyricsProvider(

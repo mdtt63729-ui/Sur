@@ -5,7 +5,7 @@ package com.manikdev.spotify.extensions
 import android.content.Context
 import android.net.ConnectivityManager
 import android.net.NetworkCapabilities
-import com.manikdev.spotify.module.catalog.parseCookieString
+import com.mochyy.mochymusic.module.catalog.parseCookieString
 import com.manikdev.spotify.constants.InnerTubeCookieKey
 import com.manikdev.spotify.constants.YtmSyncKey
 import com.manikdev.spotify.utils.dataStore

@@ -22,7 +22,7 @@ import androidx.media3.transformer.ExportResult
 import androidx.media3.transformer.Transformer
 import com.manikdev.spotify.R
 import com.manikdev.spotify.backend.CanvasBackend
-import com.manikdev.spotify.module.TrackQuery
+import com.mochyy.mochymusic.module.TrackQuery
 import com.manikdev.spotify.discord.CanvasGifProgress.Stage
 import com.manikdev.spotify.ui.player.normalizeCanvasArtistName
 import com.manikdev.spotify.ui.player.normalizeCanvasSongTitle

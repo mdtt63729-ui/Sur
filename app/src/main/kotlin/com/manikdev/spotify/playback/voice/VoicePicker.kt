@@ -5,14 +5,14 @@ package com.manikdev.spotify.playback.voice
 import android.content.Context
 import androidx.media3.common.MediaItem
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.AlbumItem
-import com.manikdev.spotify.module.catalog.ArtistItem
-import com.manikdev.spotify.module.catalog.PlaylistItem
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.WatchEndpoint
-import com.manikdev.spotify.module.catalog.filterExplicit
-import com.manikdev.spotify.module.catalog.filterVideoSongs
-import com.manikdev.spotify.module.catalog.ArtistPage
+import com.mochyy.mochymusic.module.catalog.AlbumItem
+import com.mochyy.mochymusic.module.catalog.ArtistItem
+import com.mochyy.mochymusic.module.catalog.PlaylistItem
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.WatchEndpoint
+import com.mochyy.mochymusic.module.catalog.filterExplicit
+import com.mochyy.mochymusic.module.catalog.filterVideoSongs
+import com.mochyy.mochymusic.module.catalog.ArtistPage
 import com.manikdev.spotify.R
 import com.manikdev.spotify.constants.HideExplicitKey
 import com.manikdev.spotify.constants.HideVideoSongsKey
@@ -127,7 +127,7 @@ class VoicePicker(
     }
 
     private suspend fun artist(name: String, shuffle: Boolean): Queue? {
-        val found = CatalogBackend.search(name, com.manikdev.spotify.module.catalog.SearchFilter.FILTER_ARTIST).getOrThrow().items.filterIsInstance<ArtistItem>()
+        val found = CatalogBackend.search(name, com.mochyy.mochymusic.module.catalog.SearchFilter.FILTER_ARTIST).getOrThrow().items.filterIsInstance<ArtistItem>()
         val best = found.firstOrNull { VoiceSearch.nameMatch(it.title, name) >= 3 } ?: found.firstOrNull() ?: return null
         return artistQueue(best, shuffle)
     }
@@ -155,7 +155,7 @@ class VoicePicker(
 
     private suspend fun album(title: String, artist: String?, shuffle: Boolean): Queue? {
         val query = listOfNotNull(title, artist).joinToString(" ")
-        val found = CatalogBackend.search(query, com.manikdev.spotify.module.catalog.SearchFilter.FILTER_ALBUM).getOrThrow().items.filterIsInstance<AlbumItem>()
+        val found = CatalogBackend.search(query, com.mochyy.mochymusic.module.catalog.SearchFilter.FILTER_ALBUM).getOrThrow().items.filterIsInstance<AlbumItem>()
         val best = found.firstOrNull { VoiceSearch.nameMatch(it.title, title) >= 3 } ?: found.firstOrNull() ?: return null
         return albumQueue(best, shuffle)
     }
@@ -166,7 +166,7 @@ class VoicePicker(
     }
 
     private suspend fun foundPlaylist(name: String, shuffle: Boolean): Queue? {
-        val filters = listOf(com.manikdev.spotify.module.catalog.SearchFilter.FILTER_FEATURED_PLAYLIST, com.manikdev.spotify.module.catalog.SearchFilter.FILTER_COMMUNITY_PLAYLIST)
+        val filters = listOf(com.mochyy.mochymusic.module.catalog.SearchFilter.FILTER_FEATURED_PLAYLIST, com.mochyy.mochymusic.module.catalog.SearchFilter.FILTER_COMMUNITY_PLAYLIST)
         val item = filters.firstNotNullOfOrNull { filter ->
             CatalogBackend.search(name, filter).getOrThrow().items.filterIsInstance<PlaylistItem>().firstOrNull()
         } ?: return null
@@ -188,7 +188,7 @@ class VoicePicker(
 
     // the best song for the words, playing right away with its radio after it, like a song tapped in search
     private suspend fun song(text: String): Queue? {
-        val found = CatalogBackend.search(text, com.manikdev.spotify.module.catalog.SearchFilter.FILTER_SONG).getOrThrow().items
+        val found = CatalogBackend.search(text, com.mochyy.mochymusic.module.catalog.SearchFilter.FILTER_SONG).getOrThrow().items
             .filterIsInstance<SongItem>()
             .filterExplicit(hideExplicit)
             .filterVideoSongs(hideVideos)

@@ -428,7 +428,7 @@ class StyleActions(
     // the rotate item; none in the selector's cards or on a tv
     val turn: StyleTurn? = null,
     // opens any native player sheet directly (sleep timer, output, speed, details, stream info, add to playlist, lyrics tools, share, etc.)
-    val onOpenSheet: ((com.manikdev.spotify.modules.skin.SheetKind) -> Unit)? = null,
+    val onOpenSheet: ((com.mochyy.mochymusic.modules.skin.SheetKind) -> Unit)? = null,
     // switches to full video mode directly
     val onFullVideo: (() -> Unit)? = null,
     // opens the equalizer directly

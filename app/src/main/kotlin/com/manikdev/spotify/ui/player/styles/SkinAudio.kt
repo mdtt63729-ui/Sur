@@ -20,8 +20,8 @@ import com.manikdev.spotify.LocalAppContentObscured
 import com.manikdev.spotify.LocalPlayerConnection
 import com.manikdev.spotify.R
 import com.manikdev.spotify.db.entities.FormatEntity
-import com.manikdev.spotify.modules.SourceModules
-import com.manikdev.spotify.modules.skin.SkinAudioField
+import com.mochyy.mochymusic.modules.SourceModules
+import com.mochyy.mochymusic.modules.skin.SkinAudioField
 import com.manikdev.spotify.playback.MusicService
 import com.manikdev.spotify.playback.PlayerConnection
 import com.manikdev.spotify.playback.StreamDetails

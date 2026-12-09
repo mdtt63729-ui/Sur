@@ -1,6 +1,6 @@
 // modules that bring their own code in a zip: only an apk signed with Sur's own key gets in, it's copied into the app's files, and its code runs behind the bridge (docs/notes/modules.md)
 
-package com.manikdev.spotify.modules.code
+package com.mochyy.mochymusic.modules.code
 
 import android.content.Context
 import android.content.pm.PackageInfo
@@ -10,11 +10,11 @@ import android.net.Uri
 import android.os.Build
 import android.os.Process
 import androidx.annotation.RequiresApi
-import com.manikdev.spotify.module.bridge.BridgeOnlyParent
-import com.manikdev.spotify.module.bridge.BridgedModule
-import com.manikdev.spotify.module.bridge.shared.ModuleBridge
-import com.manikdev.spotify.modules.ModuleRegistry
-import com.manikdev.spotify.modules.security.ModuleSanitizer
+import com.mochyy.mochymusic.module.bridge.BridgeOnlyParent
+import com.mochyy.mochymusic.module.bridge.BridgedModule
+import com.mochyy.mochymusic.module.bridge.shared.ModuleBridge
+import com.mochyy.mochymusic.modules.ModuleRegistry
+import com.mochyy.mochymusic.modules.security.ModuleSanitizer
 import dalvik.system.DexClassLoader
 import timber.log.Timber
 import java.io.File

@@ -1,9 +1,9 @@
-package com.manikdev.spotify.modules.security
+package com.mochyy.mochymusic.modules.security
 
-import com.manikdev.spotify.module.HttpRequest
-import com.manikdev.spotify.module.MatchedTrack
-import com.manikdev.spotify.module.SourceStream
-import com.manikdev.spotify.module.StreamFormat
+import com.mochyy.mochymusic.module.HttpRequest
+import com.mochyy.mochymusic.module.MatchedTrack
+import com.mochyy.mochymusic.module.SourceStream
+import com.mochyy.mochymusic.module.StreamFormat
 import com.manikdev.spotify.utils.SecretVault
 import okhttp3.OkHttpClient
 import org.junit.After
@@ -340,9 +340,9 @@ class ModuleSecurityTest {
 
     @Test
     fun zipBombCompressionRatioGuardCatchesBombs() {
-        assertFalse(com.manikdev.spotify.modules.skin.SkinFiles.exceedsCompressionRatio(written = 500_000L, compressedSize = 100L))
-        assertTrue(com.manikdev.spotify.modules.skin.SkinFiles.exceedsCompressionRatio(written = 2_000_000L, compressedSize = 10_000L))
-        assertFalse(com.manikdev.spotify.modules.skin.SkinFiles.exceedsCompressionRatio(written = 2_000_000L, compressedSize = 1_000_000L))
+        assertFalse(com.mochyy.mochymusic.modules.skin.SkinFiles.exceedsCompressionRatio(written = 500_000L, compressedSize = 100L))
+        assertTrue(com.mochyy.mochymusic.modules.skin.SkinFiles.exceedsCompressionRatio(written = 2_000_000L, compressedSize = 10_000L))
+        assertFalse(com.mochyy.mochymusic.modules.skin.SkinFiles.exceedsCompressionRatio(written = 2_000_000L, compressedSize = 1_000_000L))
     }
 
     @Test

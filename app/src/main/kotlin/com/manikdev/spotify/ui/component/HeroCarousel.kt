@@ -106,7 +106,7 @@ import coil3.imageLoader
 import coil3.request.ImageRequest
 import coil3.request.crossfade
 import com.manikdev.spotify.R
-import com.manikdev.spotify.module.catalog.CanvasArtwork
+import com.mochyy.mochymusic.module.catalog.CanvasArtwork
 import com.manikdev.spotify.constants.CanvasThumbnailAnimationKey
 import com.manikdev.spotify.constants.CanvasWifiOnlyKey
 import com.manikdev.spotify.constants.DisableBlurKey
@@ -129,12 +129,12 @@ import com.manikdev.spotify.ui.utils.isTvLayout
 import com.manikdev.spotify.ui.utils.isWideLayout
 import com.manikdev.spotify.utils.rememberPreference
 import com.manikdev.spotify.viewmodels.DailyDiscoverItem
-import com.manikdev.spotify.module.catalog.AlbumItem
-import com.manikdev.spotify.module.catalog.ArtistItem
-import com.manikdev.spotify.module.catalog.PlaylistItem
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.WatchEndpoint
-import com.manikdev.spotify.module.catalog.CatalogItem
+import com.mochyy.mochymusic.module.catalog.AlbumItem
+import com.mochyy.mochymusic.module.catalog.ArtistItem
+import com.mochyy.mochymusic.module.catalog.PlaylistItem
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.WatchEndpoint
+import com.mochyy.mochymusic.module.catalog.CatalogItem
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.drop

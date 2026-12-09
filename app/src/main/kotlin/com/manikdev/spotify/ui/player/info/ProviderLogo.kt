@@ -28,7 +28,7 @@ import coil3.compose.AsyncImage
 import com.manikdev.spotify.LocalPlayerConnection
 import com.manikdev.spotify.R
 import com.manikdev.spotify.importer.account.AccountService
-import com.manikdev.spotify.modules.SourceModules
+import com.mochyy.mochymusic.modules.SourceModules
 import com.manikdev.spotify.playback.PlayingFrom
 import com.manikdev.spotify.ui.screens.settings.modules.artModel
 import com.manikdev.spotify.ui.screens.setup.onboarding.ProviderSquircle

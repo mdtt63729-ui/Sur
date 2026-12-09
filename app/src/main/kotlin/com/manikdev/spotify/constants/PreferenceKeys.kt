@@ -12,7 +12,7 @@ import androidx.datastore.preferences.core.stringPreferencesKey
 import java.time.LocalDateTime
 import java.time.ZoneOffset
 
-import com.manikdev.spotify.module.catalog.IpVersion
+import com.mochyy.mochymusic.module.catalog.IpVersion
 
 val IsFirstRunKey = booleanPreferencesKey("isFirstRun")
 val EnableHighRefreshRateKey = booleanPreferencesKey("enableHighRefreshRate")

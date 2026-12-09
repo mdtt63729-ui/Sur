@@ -261,7 +261,7 @@ private fun PlayerSheet(
 
     // the player studio, the selector the player shrinks into and the flagship's in place editor, with the looks that are on first in each column
     val onTv = com.manikdev.spotify.ui.utils.isTvLayout()
-    val moduleStyles = if (onTv) emptyList() else com.manikdev.spotify.modules.skin.ActiveSkin.styles
+    val moduleStyles = if (onTv) emptyList() else com.mochyy.mochymusic.modules.skin.ActiveSkin.styles
     val hasModuleStyle = moduleStyles.isNotEmpty()
     // Sur's own styles keep their places and the module ones follow, one card each
     val ownStyles = remember { PlayerStyle.entries.filter { it != PlayerStyle.MODULE } }
@@ -411,7 +411,7 @@ private fun PlayerSheet(
     // where a style's card is: a module style's is the one picked among them
     val styleIndex: (PlayerStyle) -> Int = { style ->
         if (style == PlayerStyle.MODULE) {
-            firstModuleStyle + currentModuleStyles.indexOf(com.manikdev.spotify.modules.skin.ActiveSkin.style).coerceAtLeast(0)
+            firstModuleStyle + currentModuleStyles.indexOf(com.mochyy.mochymusic.modules.skin.ActiveSkin.style).coerceAtLeast(0)
         } else {
             ownStyles.indexOf(style).coerceAtLeast(0)
         }
@@ -547,31 +547,31 @@ private fun PlayerSheet(
             onEqualizer = { openEqualizer() },
             onOpenSheet = { kind ->
                 when (kind) {
-                    com.manikdev.spotify.modules.skin.SheetKind.PlayerMenu -> {
+                    com.mochyy.mochymusic.modules.skin.SheetKind.PlayerMenu -> {
                         menuFromLyrics = false
                         showActionMenu = true
                     }
-                    com.manikdev.spotify.modules.skin.SheetKind.SleepTimer -> showSleepTimer = true
-                    com.manikdev.spotify.modules.skin.SheetKind.Output -> showDeviceOutput = true
-                    com.manikdev.spotify.modules.skin.SheetKind.Speed -> showPlaybackSpeed = true
-                    com.manikdev.spotify.modules.skin.SheetKind.SongDetails -> showSongDetails = true
-                    com.manikdev.spotify.modules.skin.SheetKind.StreamInfo -> showStreamInfo = true
-                    com.manikdev.spotify.modules.skin.SheetKind.Share ->
+                    com.mochyy.mochymusic.modules.skin.SheetKind.SleepTimer -> showSleepTimer = true
+                    com.mochyy.mochymusic.modules.skin.SheetKind.Output -> showDeviceOutput = true
+                    com.mochyy.mochymusic.modules.skin.SheetKind.Speed -> showPlaybackSpeed = true
+                    com.mochyy.mochymusic.modules.skin.SheetKind.SongDetails -> showSongDetails = true
+                    com.mochyy.mochymusic.modules.skin.SheetKind.StreamInfo -> showStreamInfo = true
+                    com.mochyy.mochymusic.modules.skin.SheetKind.Share ->
                         playerConnection?.mediaMetadata?.value?.let { com.manikdev.spotify.ui.player.share.song.SongShare.open(it) }
-                    com.manikdev.spotify.modules.skin.SheetKind.AddToPlaylist -> showAddToPlaylist = true
-                    com.manikdev.spotify.modules.skin.SheetKind.CreatePlaylist -> showCreatePlaylist = true
-                    com.manikdev.spotify.modules.skin.SheetKind.LyricsProvider -> showLyricsSource = true
-                    com.manikdev.spotify.modules.skin.SheetKind.LyricsOffset -> showLyricsOffset = true
-                    com.manikdev.spotify.modules.skin.SheetKind.LyricsTranslation -> showLyricsTranslation = true
-                    com.manikdev.spotify.modules.skin.SheetKind.LyricsEditor -> showLyricsEditor = true
-                    com.manikdev.spotify.modules.skin.SheetKind.Customise -> moduleCustomiseOpen = true
-                    com.manikdev.spotify.modules.skin.SheetKind.SongEdit -> showSongEdit = true
-                    com.manikdev.spotify.modules.skin.SheetKind.VideoQuality -> showVideoQuality = true
-                    com.manikdev.spotify.modules.skin.SheetKind.CanvasQuality -> showCanvasQuality = true
-                    com.manikdev.spotify.modules.skin.SheetKind.VideoPicker -> showVideoPicker = true
-                    com.manikdev.spotify.modules.skin.SheetKind.Devices -> styleOverlaySheets.showDeviceIntegration(styleDevicesLink)
-                    com.manikdev.spotify.modules.skin.SheetKind.EditPlayer -> openStudio()
-                    com.manikdev.spotify.modules.skin.SheetKind.SongMenu -> {
+                    com.mochyy.mochymusic.modules.skin.SheetKind.AddToPlaylist -> showAddToPlaylist = true
+                    com.mochyy.mochymusic.modules.skin.SheetKind.CreatePlaylist -> showCreatePlaylist = true
+                    com.mochyy.mochymusic.modules.skin.SheetKind.LyricsProvider -> showLyricsSource = true
+                    com.mochyy.mochymusic.modules.skin.SheetKind.LyricsOffset -> showLyricsOffset = true
+                    com.mochyy.mochymusic.modules.skin.SheetKind.LyricsTranslation -> showLyricsTranslation = true
+                    com.mochyy.mochymusic.modules.skin.SheetKind.LyricsEditor -> showLyricsEditor = true
+                    com.mochyy.mochymusic.modules.skin.SheetKind.Customise -> moduleCustomiseOpen = true
+                    com.mochyy.mochymusic.modules.skin.SheetKind.SongEdit -> showSongEdit = true
+                    com.mochyy.mochymusic.modules.skin.SheetKind.VideoQuality -> showVideoQuality = true
+                    com.mochyy.mochymusic.modules.skin.SheetKind.CanvasQuality -> showCanvasQuality = true
+                    com.mochyy.mochymusic.modules.skin.SheetKind.VideoPicker -> showVideoPicker = true
+                    com.mochyy.mochymusic.modules.skin.SheetKind.Devices -> styleOverlaySheets.showDeviceIntegration(styleDevicesLink)
+                    com.mochyy.mochymusic.modules.skin.SheetKind.EditPlayer -> openStudio()
+                    com.mochyy.mochymusic.modules.skin.SheetKind.SongMenu -> {
                         menuFromLyrics = false
                         showActionMenu = true
                     }
@@ -1933,8 +1933,8 @@ private fun PlayerSheet(
                 val style = playerStyles[index]
                 // a module style is also a pick among them, which changes the player even when the style itself stays module
                 val moduleStyle = moduleStyles.getOrNull(index - firstModuleStyle)
-                val repicked = moduleStyle != null && moduleStyle != com.manikdev.spotify.modules.skin.ActiveSkin.style
-                moduleStyle?.let { com.manikdev.spotify.modules.skin.ActiveSkin.pick(it.key) }
+                val repicked = moduleStyle != null && moduleStyle != com.mochyy.mochymusic.modules.skin.ActiveSkin.style
+                moduleStyle?.let { com.mochyy.mochymusic.modules.skin.ActiveSkin.pick(it.key) }
                 val restyled = style != playerStyle || repicked
                 if (style != playerStyle) onPlayerStyleChange(style)
                 studio.settleOn(index, restyled, velocity = velocity)
@@ -1943,8 +1943,8 @@ private fun PlayerSheet(
                 val moduleStyle = moduleStyles.getOrNull(focused - firstModuleStyle)
                 if (moduleStyle != null) {
                     // the module's own editor page, or its customise sheet over the player
-                    val repicked = moduleStyle != com.manikdev.spotify.modules.skin.ActiveSkin.style
-                    com.manikdev.spotify.modules.skin.ActiveSkin.pick(moduleStyle.key)
+                    val repicked = moduleStyle != com.mochyy.mochymusic.modules.skin.ActiveSkin.style
+                    com.mochyy.mochymusic.modules.skin.ActiveSkin.pick(moduleStyle.key)
                     if (playerStyle != PlayerStyle.MODULE) onPlayerStyleChange(PlayerStyle.MODULE)
                     val editor = moduleStyle.player.editor
                     if (moduleStyle.player.edit.isNotEmpty()) {

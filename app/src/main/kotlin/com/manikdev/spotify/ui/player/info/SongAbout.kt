@@ -7,14 +7,14 @@ import com.manikdev.spotify.backend.CatalogBackend
 import com.manikdev.spotify.backend.ExtendedMetadataBackend
 import com.manikdev.spotify.backend.ServiceIntegrationBackend
 import com.manikdev.spotify.backend.ServiceLinkResolver
-import com.manikdev.spotify.module.ServiceIds
+import com.mochyy.mochymusic.module.ServiceIds
 import com.manikdev.spotify.db.MusicDatabase
 import com.manikdev.spotify.importer.account.AccountService
 import com.manikdev.spotify.models.MediaMetadata
-import com.manikdev.spotify.module.TrackMetadata
-import com.manikdev.spotify.module.TrackQuery
-import com.manikdev.spotify.module.catalog.SongSourceDetail
-import com.manikdev.spotify.modules.ModuleMetadata
+import com.mochyy.mochymusic.module.TrackMetadata
+import com.mochyy.mochymusic.module.TrackQuery
+import com.mochyy.mochymusic.module.catalog.SongSourceDetail
+import com.mochyy.mochymusic.modules.ModuleMetadata
 import com.manikdev.spotify.ui.utils.resize
 import com.manikdev.spotify.utils.youtubeIdOrNull
 import kotlinx.coroutines.Dispatchers
@@ -100,7 +100,7 @@ object SongAboutLoader {
 
         val hasExtMeta = ExtendedMetadataBackend.providers.isNotEmpty()
         // song info unplugged in app manager: the catalog's own description isn't asked either, only what the library knows shows
-        val hasCatalog = CatalogBackend.isAvailable.value && com.manikdev.spotify.modules.graph.AppRoutes.isLive(com.manikdev.spotify.modules.graph.Slot.Info)
+        val hasCatalog = CatalogBackend.isAvailable.value && com.mochyy.mochymusic.modules.graph.AppRoutes.isLive(com.mochyy.mochymusic.modules.graph.Slot.Info)
         val hasModuleMeta = ModuleMetadata.sources.isNotEmpty()
 
         fun publish(change: (SongAbout) -> SongAbout) {

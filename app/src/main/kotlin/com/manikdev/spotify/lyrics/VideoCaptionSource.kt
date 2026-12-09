@@ -5,9 +5,9 @@ package com.manikdev.spotify.lyrics
 import android.os.SystemClock
 import android.util.LruCache
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.CaptionCue
-import com.manikdev.spotify.module.catalog.CaptionTrackInfo
-import com.manikdev.spotify.module.catalog.VideoCaptionsInfo
+import com.mochyy.mochymusic.module.catalog.CaptionCue
+import com.mochyy.mochymusic.module.catalog.CaptionTrackInfo
+import com.mochyy.mochymusic.module.catalog.VideoCaptionsInfo
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 

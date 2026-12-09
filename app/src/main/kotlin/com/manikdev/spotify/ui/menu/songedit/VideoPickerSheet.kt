@@ -47,7 +47,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.SongItem
 import com.manikdev.spotify.LocalDatabase
 import com.manikdev.spotify.R
 import com.manikdev.spotify.songedit.SongEditSaver
@@ -209,7 +209,7 @@ private fun VideoPickerContent(state: VideoPickState) {
         delay(SearchSettleMs)
         state.searching = true
         val found = withContext(Dispatchers.IO) {
-            CatalogBackend.search(text, com.manikdev.spotify.module.catalog.SearchFilter.FILTER_VIDEO).getOrNull()?.items.orEmpty().filterIsInstance<SongItem>()
+            CatalogBackend.search(text, com.mochyy.mochymusic.module.catalog.SearchFilter.FILTER_VIDEO).getOrNull()?.items.orEmpty().filterIsInstance<SongItem>()
         }
         state.results.clear()
         state.results.addAll(found)

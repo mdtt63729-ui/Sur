@@ -7,7 +7,7 @@ import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.BrowseResult
+import com.mochyy.mochymusic.module.catalog.BrowseResult
 import com.manikdev.spotify.constants.HideExplicitKey
 import com.manikdev.spotify.constants.HideVideoSongsKey
 import com.manikdev.spotify.constants.HideYoutubeShortsKey

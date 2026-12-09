@@ -10,8 +10,8 @@ import com.manikdev.spotify.importer.long
 import com.manikdev.spotify.importer.obj
 import com.manikdev.spotify.importer.path
 import com.manikdev.spotify.importer.string
-import com.manikdev.spotify.module.AppleMusicFavorites
-import com.manikdev.spotify.module.ServiceIds
+import com.mochyy.mochymusic.module.AppleMusicFavorites
+import com.mochyy.mochymusic.module.ServiceIds
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.booleanOrNull

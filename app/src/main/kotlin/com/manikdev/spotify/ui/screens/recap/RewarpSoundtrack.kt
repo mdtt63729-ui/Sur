@@ -7,7 +7,7 @@ import com.manikdev.spotify.db.MusicDatabase
 import com.manikdev.spotify.utils.DataSaver
 import com.manikdev.spotify.utils.youtubeIdOrNull
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.ReplayMarker
+import com.mochyy.mochymusic.module.catalog.ReplayMarker
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 

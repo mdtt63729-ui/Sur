@@ -1,15 +1,15 @@
 // each slot as the sheets and the graph's nodes show it: its stack in order with names, icons, pauses and hit rates, and what could still join
 
-package com.manikdev.spotify.modules.graph
+package com.mochyy.mochymusic.modules.graph
 
 import androidx.annotation.DrawableRes
 import com.manikdev.spotify.R
-import com.manikdev.spotify.module.AccountState
-import com.manikdev.spotify.module.ModuleFeature
-import com.manikdev.spotify.module.ServiceIds
-import com.manikdev.spotify.module.monochrome.MonochromeModule
-import com.manikdev.spotify.modules.ModuleEntry
-import com.manikdev.spotify.modules.SourceModules
+import com.mochyy.mochymusic.module.AccountState
+import com.mochyy.mochymusic.module.ModuleFeature
+import com.mochyy.mochymusic.module.ServiceIds
+import com.mochyy.mochymusic.module.monochrome.MonochromeModule
+import com.mochyy.mochymusic.modules.ModuleEntry
+import com.mochyy.mochymusic.modules.SourceModules
 
 sealed interface StackIcon {
     data class Drawable(@param:DrawableRes val res: Int) : StackIcon

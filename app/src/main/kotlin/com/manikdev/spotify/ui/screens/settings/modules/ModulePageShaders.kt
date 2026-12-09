@@ -28,11 +28,11 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
 import com.manikdev.spotify.LocalAppContentObscured
-import com.manikdev.spotify.modules.security.ShaderSecurityGuard
-import com.manikdev.spotify.modules.skin.ActiveSkin
-import com.manikdev.spotify.modules.skin.ModuleSkin
-import com.manikdev.spotify.modules.skin.SkinProgram
-import com.manikdev.spotify.modules.skin.SkinShaderSource
+import com.mochyy.mochymusic.modules.security.ShaderSecurityGuard
+import com.mochyy.mochymusic.modules.skin.ActiveSkin
+import com.mochyy.mochymusic.modules.skin.ModuleSkin
+import com.mochyy.mochymusic.modules.skin.SkinProgram
+import com.mochyy.mochymusic.modules.skin.SkinShaderSource
 import com.manikdev.spotify.ui.component.AgslTranspiler
 import com.manikdev.spotify.ui.component.FallbackGlShaderBox
 import com.manikdev.spotify.ui.component.GlFallbackEngine

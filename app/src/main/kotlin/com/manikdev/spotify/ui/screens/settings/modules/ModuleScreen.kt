@@ -2,7 +2,7 @@
 
 package com.manikdev.spotify.ui.screens.settings.modules
 
-import com.manikdev.spotify.modules.ModuleFlairs
+import com.mochyy.mochymusic.modules.ModuleFlairs
 import com.manikdev.spotify.ui.screens.settings.appmanager.title
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.draw.clip
@@ -57,12 +57,12 @@ import androidx.navigation.NavController
 import coil3.compose.AsyncImage
 import com.manikdev.spotify.LocalPlayerAwareWindowInsets
 import com.manikdev.spotify.R
-import com.manikdev.spotify.module.AccountState
-import com.manikdev.spotify.module.ItemListModule
-import com.manikdev.spotify.module.ModuleFeature
-import com.manikdev.spotify.module.ServerListModule
-import com.manikdev.spotify.module.ServiceIds
-import com.manikdev.spotify.modules.ModuleEntry
+import com.mochyy.mochymusic.module.AccountState
+import com.mochyy.mochymusic.module.ItemListModule
+import com.mochyy.mochymusic.module.ModuleFeature
+import com.mochyy.mochymusic.module.ServerListModule
+import com.mochyy.mochymusic.module.ServiceIds
+import com.mochyy.mochymusic.modules.ModuleEntry
 import com.manikdev.spotify.ui.component.LocalZoomOutOverlayState
 import com.manikdev.spotify.ui.component.coverTintBackground
 import com.manikdev.spotify.ui.theme.CircleShape
@@ -115,12 +115,12 @@ fun ModuleScreen(navController: NavController, id: String, viewModel: ModulesVie
                 Spacer(Modifier.height(20.dp))
                 EnableCard(entry) { turningOn ->
                     val needsWarn = turningOn &&
-                        (entry.origin is com.manikdev.spotify.modules.ModuleOrigin.Code || entry.module is ItemListModule) &&
+                        (entry.origin is com.mochyy.mochymusic.modules.ModuleOrigin.Code || entry.module is ItemListModule) &&
                         !viewModel.hasAcknowledgedScriptWarning(id)
                     if (needsWarn) {
                         overlay.showScriptWarningSheet(
                             targetName = entry.module.info.name,
-                            isCodeModule = entry.origin is com.manikdev.spotify.modules.ModuleOrigin.Code,
+                            isCodeModule = entry.origin is com.mochyy.mochymusic.modules.ModuleOrigin.Code,
                             onContinue = {
                                 viewModel.acknowledgeScriptWarning(id)
                                 viewModel.setEnabled(id, true)
@@ -148,7 +148,7 @@ fun ModuleScreen(navController: NavController, id: String, viewModel: ModulesVie
                     onSignOut = { viewModel.signOut(id) },
                 )
                 // any module that brings an account has a manage page: its library, sync and where the graph uses it
-                if (com.manikdev.spotify.modules.graph.SlotCandidates.integration(entry.module) != null) {
+                if (com.mochyy.mochymusic.modules.graph.SlotCandidates.integration(entry.module) != null) {
                     OpenIntegrationCard(onClick = { navController.navigate(com.manikdev.spotify.ui.screens.settings.integrations.integrationManageRoute(id)) })
                 }
                 if (entry.adds(ModuleFeature.AudioSource)) DataSaverCard(entry)
@@ -345,7 +345,7 @@ internal suspend fun android.content.Context.updateModule(viewModel: ModulesView
 // the slots of the app graph this module sits in, each a chip that opens app manager on that node
 @OptIn(androidx.compose.foundation.layout.ExperimentalLayoutApi::class)
 @Composable
-private fun UsedInCard(id: String, onOpen: (com.manikdev.spotify.modules.graph.Slot) -> Unit) {
+private fun UsedInCard(id: String, onOpen: (com.mochyy.mochymusic.modules.graph.Slot) -> Unit) {
     val appManager: com.manikdev.spotify.viewmodels.AppManagerViewModel = androidx.hilt.navigation.compose.hiltViewModel()
     val slots by appManager.slots.collectAsState()
     val used = slots.values.filter { view -> view.rows.any { it.id == id || it.moduleId == id } }.map { it.slot }

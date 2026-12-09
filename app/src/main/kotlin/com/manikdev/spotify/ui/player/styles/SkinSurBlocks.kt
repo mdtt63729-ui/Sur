@@ -23,7 +23,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clipToBounds
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import com.manikdev.spotify.modules.skin.SkinBlock
+import com.mochyy.mochymusic.modules.skin.SkinBlock
 import com.manikdev.spotify.ui.player.LyricsScreen
 import com.manikdev.spotify.ui.player.QueueScreen
 

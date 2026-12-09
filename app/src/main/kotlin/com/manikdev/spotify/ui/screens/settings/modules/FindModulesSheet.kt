@@ -47,9 +47,9 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.manikdev.spotify.R
-import com.manikdev.spotify.modules.CatalogModule
-import com.manikdev.spotify.modules.ModuleRegistry.LinkCheck
-import com.manikdev.spotify.modules.pack.PreparedPack
+import com.mochyy.mochymusic.modules.CatalogModule
+import com.mochyy.mochymusic.modules.ModuleRegistry.LinkCheck
+import com.mochyy.mochymusic.modules.pack.PreparedPack
 import com.manikdev.spotify.pack.PackCapability
 import com.manikdev.spotify.pack.PackModuleEntry
 import com.manikdev.spotify.ui.component.LocalZoomOutOverlayState

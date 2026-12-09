@@ -27,7 +27,7 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.manikdev.spotify.R
-import com.manikdev.spotify.module.ServerProblem
+import com.mochyy.mochymusic.module.ServerProblem
 import com.manikdev.spotify.ui.component.PopupSheetHandle
 import com.manikdev.spotify.ui.component.PopupSheetState
 import com.manikdev.spotify.ui.component.SheetPillButton

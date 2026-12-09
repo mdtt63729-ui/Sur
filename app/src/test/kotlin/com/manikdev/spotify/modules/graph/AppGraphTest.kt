@@ -1,6 +1,6 @@
-package com.manikdev.spotify.modules.graph
+package com.mochyy.mochymusic.modules.graph
 
-import com.manikdev.spotify.modules.web.WebModuleManifest
+import com.mochyy.mochymusic.modules.web.WebModuleManifest
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull

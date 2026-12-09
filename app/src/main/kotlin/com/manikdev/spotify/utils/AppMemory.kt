@@ -76,8 +76,8 @@ object AppMemory {
             // closing idle tls sockets writes close_notify; keep socket/http teardown off the main thread
             runCatching { CatalogBackend.trimMemory() }
             runCatching { AppProxy.connectionPool.evictAll() }
-            runCatching { com.manikdev.spotify.modules.security.ModuleUrlGuard.trimMemory() }
-            runCatching { com.manikdev.spotify.modules.pack.sandbox.PackSandbox.unbindIfIdle() }
+            runCatching { com.mochyy.mochymusic.modules.security.ModuleUrlGuard.trimMemory() }
+            runCatching { com.mochyy.mochymusic.modules.pack.sandbox.PackSandbox.unbindIfIdle() }
             runCatching { SQLiteDatabase.releaseMemory() }
         }
     }

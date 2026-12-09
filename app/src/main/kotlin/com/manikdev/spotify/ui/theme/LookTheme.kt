@@ -19,8 +19,8 @@ import androidx.compose.ui.graphics.GraphicsLayerScope
 import androidx.compose.ui.graphics.Shape
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import com.manikdev.spotify.modules.skin.ActiveSkin
-import com.manikdev.spotify.modules.skin.ThemeDetailLayout
+import com.mochyy.mochymusic.modules.skin.ActiveSkin
+import com.mochyy.mochymusic.modules.skin.ThemeDetailLayout
 import kotlin.math.floor
 
 object LookTheme {
@@ -49,15 +49,15 @@ object LookTheme {
     val terminalLyrics: Boolean get() = ActiveSkin.theme?.terminalLyrics == true
 
     /** module config for terminal lyrics */
-    val lyricsConfig: com.manikdev.spotify.modules.skin.ThemeLyricsConfig
-        get() = ActiveSkin.theme?.theme?.lyricsConfig ?: com.manikdev.spotify.modules.skin.ThemeLyricsConfig()
+    val lyricsConfig: com.mochyy.mochymusic.modules.skin.ThemeLyricsConfig
+        get() = ActiveSkin.theme?.theme?.lyricsConfig ?: com.mochyy.mochymusic.modules.skin.ThemeLyricsConfig()
 
     /** functional ASCII tree queue page */
     val treeQueue: Boolean get() = ActiveSkin.theme?.treeQueue == true
 
     /** module config for functional queue tree */
-    val queueConfig: com.manikdev.spotify.modules.skin.ThemeQueueConfig
-        get() = ActiveSkin.theme?.theme?.queueConfig ?: com.manikdev.spotify.modules.skin.ThemeQueueConfig()
+    val queueConfig: com.mochyy.mochymusic.modules.skin.ThemeQueueConfig
+        get() = ActiveSkin.theme?.theme?.queueConfig ?: com.mochyy.mochymusic.modules.skin.ThemeQueueConfig()
 
     /** playlist & album detail layout mode */
     val detailLayout: ThemeDetailLayout get() = ActiveSkin.theme?.detailLayout ?: ThemeDetailLayout.Sur
@@ -66,8 +66,8 @@ object LookTheme {
     val outlinedDropdown: Boolean get() = ActiveSkin.theme?.outlinedDropdown == true
 
     /** module config for themed dropdown chevrons */
-    val dropdownConfig: com.manikdev.spotify.modules.skin.ThemeDropdownConfig
-        get() = ActiveSkin.theme?.theme?.dropdownConfig ?: com.manikdev.spotify.modules.skin.ThemeDropdownConfig()
+    val dropdownConfig: com.mochyy.mochymusic.modules.skin.ThemeDropdownConfig
+        get() = ActiveSkin.theme?.theme?.dropdownConfig ?: com.mochyy.mochymusic.modules.skin.ThemeDropdownConfig()
 
     /** how wide the line is on things drawn as outlines, zero while they keep Sur's fills */
     val outline: Dp get() = ActiveSkin.theme?.theme?.outline ?: 0.dp

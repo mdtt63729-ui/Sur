@@ -2,8 +2,8 @@
 
 package com.manikdev.spotify.playback
 
-import com.manikdev.spotify.module.SourceStream
-import com.manikdev.spotify.module.TrackQuery
+import com.mochyy.mochymusic.module.SourceStream
+import com.mochyy.mochymusic.module.TrackQuery
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.delay

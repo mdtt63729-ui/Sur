@@ -13,7 +13,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.platform.LocalContext
 import com.manikdev.spotify.LocalDatabase
 import com.manikdev.spotify.LocalPlayerConnection
-import com.manikdev.spotify.modules.skin.SkinSongInfoField
+import com.mochyy.mochymusic.modules.skin.SkinSongInfoField
 import com.manikdev.spotify.ui.player.info.AboutSource
 import com.manikdev.spotify.ui.player.info.SongAbout
 import com.manikdev.spotify.ui.player.info.SongAboutLoader

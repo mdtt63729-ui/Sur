@@ -1,6 +1,6 @@
 package com.manikdev.spotify.di
 
-import com.manikdev.spotify.modules.ModuleRegistry
+import com.mochyy.mochymusic.modules.ModuleRegistry
 import dagger.hilt.EntryPoint
 import dagger.hilt.InstallIn
 import dagger.hilt.components.SingletonComponent

@@ -1,11 +1,11 @@
 // the song facts modules that are on, asked together for about song; the first one in the modules' order to know a fact wins it
 
-package com.manikdev.spotify.modules
+package com.mochyy.mochymusic.modules
 
-import com.manikdev.spotify.module.MetadataModule
-import com.manikdev.spotify.module.TrackMetadata
-import com.manikdev.spotify.module.TrackQuery
-import com.manikdev.spotify.modules.security.ModuleUrlGuard
+import com.mochyy.mochymusic.module.MetadataModule
+import com.mochyy.mochymusic.module.TrackMetadata
+import com.mochyy.mochymusic.module.TrackQuery
+import com.mochyy.mochymusic.modules.security.ModuleUrlGuard
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope

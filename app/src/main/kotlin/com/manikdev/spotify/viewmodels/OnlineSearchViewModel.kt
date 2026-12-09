@@ -21,14 +21,14 @@ import com.manikdev.spotify.importer.ImportSource
 import com.manikdev.spotify.importer.TrackMatcher
 import com.manikdev.spotify.models.ItemsPage
 import com.manikdev.spotify.models.toMediaMetadata
-import com.manikdev.spotify.module.IntegrationArtist
-import com.manikdev.spotify.module.IntegrationSearchResult
-import com.manikdev.spotify.module.IntegrationTrack
-import com.manikdev.spotify.module.ServiceIds
-import com.manikdev.spotify.module.catalog.SearchSummaryPage
-import com.manikdev.spotify.module.catalog.filterExplicit
-import com.manikdev.spotify.module.catalog.filterVideoSongs
-import com.manikdev.spotify.module.catalog.filterYoutubeShorts
+import com.mochyy.mochymusic.module.IntegrationArtist
+import com.mochyy.mochymusic.module.IntegrationSearchResult
+import com.mochyy.mochymusic.module.IntegrationTrack
+import com.mochyy.mochymusic.module.ServiceIds
+import com.mochyy.mochymusic.module.catalog.SearchSummaryPage
+import com.mochyy.mochymusic.module.catalog.filterExplicit
+import com.mochyy.mochymusic.module.catalog.filterVideoSongs
+import com.mochyy.mochymusic.module.catalog.filterYoutubeShorts
 import com.manikdev.spotify.playback.PlayerConnection
 import com.manikdev.spotify.playback.queues.ListQueue
 import com.manikdev.spotify.playback.queues.YouTubeQueue
@@ -38,8 +38,8 @@ import com.manikdev.spotify.utils.get
 import com.manikdev.spotify.utils.reportException
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
-import com.manikdev.spotify.modules.graph.AppRoutes
-import com.manikdev.spotify.modules.graph.SlotItems
+import com.mochyy.mochymusic.modules.graph.AppRoutes
+import com.mochyy.mochymusic.modules.graph.SlotItems
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.async
@@ -61,7 +61,7 @@ constructor(
 ) : ViewModel() {
     // navigation already decoded it, decoding again turned a typed + into a space
     val query = savedStateHandle.get<String>("query").orEmpty()
-    val filter = MutableStateFlow<com.manikdev.spotify.module.catalog.SearchFilter?>(null)
+    val filter = MutableStateFlow<com.mochyy.mochymusic.module.catalog.SearchFilter?>(null)
     var summaryPage by mutableStateOf<SearchSummaryPage?>(null)
     var summaryFailed by mutableStateOf(false)
     val viewStateMap = mutableStateMapOf<String, ItemsPage?>()
@@ -142,7 +142,7 @@ constructor(
         }
     }
 
-    private suspend fun loadFilter(activeFilter: com.manikdev.spotify.module.catalog.SearchFilter?) {
+    private suspend fun loadFilter(activeFilter: com.mochyy.mochymusic.module.catalog.SearchFilter?) {
         if (activeFilter == null) {
             if (summaryPage != null || summaryFailed) return
             CatalogBackend

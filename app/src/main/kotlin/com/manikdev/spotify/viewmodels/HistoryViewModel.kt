@@ -6,7 +6,7 @@ import android.content.Context
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.HistoryPage
+import com.mochyy.mochymusic.module.catalog.HistoryPage
 import com.manikdev.spotify.constants.HideVideoSongsKey
 import com.manikdev.spotify.constants.HistorySource
 import com.manikdev.spotify.db.MusicDatabase

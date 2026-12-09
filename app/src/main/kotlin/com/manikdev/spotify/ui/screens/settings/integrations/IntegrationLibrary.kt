@@ -42,9 +42,9 @@ import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import com.manikdev.spotify.R
 import com.manikdev.spotify.importer.ServiceHistoryArchive
-import com.manikdev.spotify.module.IntegrationAlbum
-import com.manikdev.spotify.module.IntegrationPlaylist
-import com.manikdev.spotify.module.IntegrationTrack
+import com.mochyy.mochymusic.module.IntegrationAlbum
+import com.mochyy.mochymusic.module.IntegrationPlaylist
+import com.mochyy.mochymusic.module.IntegrationTrack
 import com.manikdev.spotify.ui.component.DefaultDialog
 import com.manikdev.spotify.ui.screens.settings.integrations.discord.DiscordCard
 import com.manikdev.spotify.ui.screens.settings.integrations.discord.DiscordColors

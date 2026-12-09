@@ -1,6 +1,6 @@
 // every job a module can do in Sur, the one list the app graph, its sheets, templates and settings rows read
 
-package com.manikdev.spotify.modules.graph
+package com.mochyy.mochymusic.modules.graph
 
 enum class Slot(
     val wire: String,

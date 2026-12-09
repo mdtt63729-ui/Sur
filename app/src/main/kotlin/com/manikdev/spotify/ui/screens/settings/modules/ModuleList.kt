@@ -55,11 +55,11 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.zIndex
 import com.manikdev.spotify.R
-import com.manikdev.spotify.modules.ModuleEntry
+import com.mochyy.mochymusic.modules.ModuleEntry
 import com.manikdev.spotify.ui.component.SwipeAction
 import com.manikdev.spotify.ui.component.SwipeActionsBox
 import com.manikdev.spotify.ui.component.SwipeRemoveColor
-import com.manikdev.spotify.modules.ModuleFlairs
+import com.mochyy.mochymusic.modules.ModuleFlairs
 import com.manikdev.spotify.ui.theme.InterFontFamily
 import com.manikdev.spotify.ui.theme.RoundedCornerShape
 import kotlin.math.roundToInt

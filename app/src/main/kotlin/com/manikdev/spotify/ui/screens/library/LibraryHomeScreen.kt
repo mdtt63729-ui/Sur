@@ -53,8 +53,8 @@ import com.manikdev.spotify.viewmodels.HistoryViewModel
 import com.manikdev.spotify.viewmodels.LibraryHomeViewModel
 import com.manikdev.spotify.viewmodels.LocalGenresViewModel
 import com.manikdev.spotify.viewmodels.LibraryImportViewModel
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.CatalogItem
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.CatalogItem
 import kotlin.math.ceil
 
 // the biggest a pinned cover gets before another one fits in its row

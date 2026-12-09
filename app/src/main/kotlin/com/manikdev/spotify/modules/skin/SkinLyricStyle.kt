@@ -1,6 +1,6 @@
 // a module's own way of showing lyrics: how the sung, past and coming lines sit, how a line comes in, the words lighting up as they're sung, and its own shaders (docs/wiki, lyrics your way)
 
-package com.manikdev.spotify.modules.skin
+package com.mochyy.mochymusic.modules.skin
 
 import androidx.compose.runtime.Immutable
 import androidx.compose.ui.text.font.FontWeight

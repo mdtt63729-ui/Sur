@@ -48,13 +48,13 @@ import androidx.navigation.NavController
 import com.manikdev.spotify.R
 import com.manikdev.spotify.constants.ProfilePicUriKey
 import com.manikdev.spotify.constants.UsernameKey
-import com.manikdev.spotify.modules.ModuleCategory
-import com.manikdev.spotify.modules.ModuleOrigin
-import com.manikdev.spotify.modules.graph.GraphRules
-import com.manikdev.spotify.modules.graph.PackCoverage
-import com.manikdev.spotify.modules.graph.Slot
-import com.manikdev.spotify.modules.graph.SlotCandidates
-import com.manikdev.spotify.modules.graph.Spot
+import com.mochyy.mochymusic.modules.ModuleCategory
+import com.mochyy.mochymusic.modules.ModuleOrigin
+import com.mochyy.mochymusic.modules.graph.GraphRules
+import com.mochyy.mochymusic.modules.graph.PackCoverage
+import com.mochyy.mochymusic.modules.graph.Slot
+import com.mochyy.mochymusic.modules.graph.SlotCandidates
+import com.mochyy.mochymusic.modules.graph.Spot
 import com.manikdev.spotify.profiles.Profiles
 import com.manikdev.spotify.ui.component.LocalZoomOutOverlayState
 import com.manikdev.spotify.ui.screens.settings.integrations.integrationManageRoute
@@ -260,7 +260,7 @@ private fun leftColumn(state: GraphEditorState): Rect? {
 }
 
 @Composable
-private fun packRows(packs: List<com.manikdev.spotify.modules.pack.InstalledPackInfo>, entries: List<com.manikdev.spotify.modules.ModuleEntry>): List<PackRowData> {
+private fun packRows(packs: List<com.mochyy.mochymusic.modules.pack.InstalledPackInfo>, entries: List<com.mochyy.mochymusic.modules.ModuleEntry>): List<PackRowData> {
     val slotNames = Slot.entries.associateWith { stringResource(it.title) }
     return packs.map { pack ->
         val covers = PackCoverage.slotsOf(pack.capabilities).filter { it.parent == null }

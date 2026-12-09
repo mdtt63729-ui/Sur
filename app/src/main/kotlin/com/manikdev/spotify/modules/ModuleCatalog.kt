@@ -1,8 +1,8 @@
 // the modules people can find from the modules page, read from modules/catalog.json in Sur's repo so the list grows without an app update
 
-package com.manikdev.spotify.modules
+package com.mochyy.mochymusic.modules
 
-import com.manikdev.spotify.module.ModuleFeature
+import com.mochyy.mochymusic.module.ModuleFeature
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 import okhttp3.OkHttpClient

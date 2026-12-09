@@ -22,7 +22,7 @@ import coil3.compose.AsyncImage
 import com.manikdev.spotify.LocalAppContentObscured
 import com.manikdev.spotify.constants.DisableBlurKey
 import com.manikdev.spotify.constants.PlayerBackgroundStyle
-import com.manikdev.spotify.modules.skin.SkinBackground
+import com.mochyy.mochymusic.modules.skin.SkinBackground
 import com.manikdev.spotify.ui.component.glassRoot
 import com.manikdev.spotify.ui.player.rememberFallbackBlurredImage
 import com.manikdev.spotify.ui.utils.resize

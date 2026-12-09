@@ -1,6 +1,6 @@
 // the compiled app graph as the rest of the app reads it: is a slot plugged in, what's paused, and who answers search, home, up next, links and sync
 
-package com.manikdev.spotify.modules.graph
+package com.mochyy.mochymusic.modules.graph
 
 import com.manikdev.spotify.backend.CatalogBackend
 import com.manikdev.spotify.backend.ServiceIntegrationBackend

@@ -26,10 +26,10 @@ import com.manikdev.spotify.constants.DownloadQuality
 import com.manikdev.spotify.constants.DownloadQualityKey
 import com.manikdev.spotify.constants.IpVersionKey
 import com.manikdev.spotify.constants.OfflineModeKey
-import com.manikdev.spotify.module.TrackQuery
-import com.manikdev.spotify.modules.SourceModules
+import com.mochyy.mochymusic.module.TrackQuery
+import com.mochyy.mochymusic.modules.SourceModules
 import com.manikdev.spotify.utils.dataStore
-import com.manikdev.spotify.module.catalog.IpVersion
+import com.mochyy.mochymusic.module.catalog.IpVersion
 import okhttp3.Dns
 import java.net.InetAddress
 import java.net.Inet4Address
@@ -146,7 +146,7 @@ constructor(
             if (mediaId.startsWith("LOCAL_")) throw java.io.IOException("$mediaId is a file on this phone, there's nothing to download")
 
             // downloads unplugged in app manager: nothing is fetched and the progress sheet says why
-            if (!com.manikdev.spotify.modules.graph.AppRoutes.isLive(com.manikdev.spotify.modules.graph.Slot.Download)) throw java.io.IOException("downloads are unplugged in app manager")
+            if (!com.mochyy.mochymusic.modules.graph.AppRoutes.isLive(com.mochyy.mochymusic.modules.graph.Slot.Download)) throw java.io.IOException("downloads are unplugged in app manager")
 
             // a tv copying a song its linked phone already has takes the phone's file, the very same song and much quicker
             com.manikdev.spotify.link.PhoneFiles.streamUrl(mediaId)?.let { return@Factory dataSpec.withUri(it.toUri()) }
@@ -172,7 +172,7 @@ constructor(
                 CatalogBackend.resolveAudioStream(
                     videoId = mediaId,
                     // the catalog's download quality node unplugged on a split download: it saves at the default high
-                    quality = (if (com.manikdev.spotify.modules.graph.AppRoutes.usesQuality(com.manikdev.spotify.modules.graph.Slot.Download, SourceModules.YouTubeId)) downloadQuality else DownloadQuality.HIGH).youTubeQuality.name,
+                    quality = (if (com.mochyy.mochymusic.modules.graph.AppRoutes.usesQuality(com.mochyy.mochymusic.modules.graph.Slot.Download, SourceModules.YouTubeId)) downloadQuality else DownloadQuality.HIGH).youTubeQuality.name,
                     networkMetered = connectivityManager.isActiveNetworkMetered,
                 )
             }.getOrThrow()

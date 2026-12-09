@@ -21,7 +21,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import com.manikdev.spotify.R
-import com.manikdev.spotify.modules.skin.ActiveSkin
+import com.mochyy.mochymusic.modules.skin.ActiveSkin
 import com.manikdev.spotify.ui.screens.settings.modules.ModuleOptions
 import com.manikdev.spotify.viewmodels.ModulesViewModel
 import com.manikdev.spotify.ui.component.sheetHandleRoom

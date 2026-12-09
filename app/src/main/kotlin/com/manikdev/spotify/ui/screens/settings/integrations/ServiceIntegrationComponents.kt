@@ -42,7 +42,7 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.NavController
 import com.manikdev.spotify.LocalPlayerConnection
 import com.manikdev.spotify.R
-import com.manikdev.spotify.module.AccountState
+import com.mochyy.mochymusic.module.AccountState
 import com.manikdev.spotify.ui.component.DefaultDialog
 import com.manikdev.spotify.ui.component.LocalZoomOutOverlayState
 import com.manikdev.spotify.ui.component.SubSettingsScaffold

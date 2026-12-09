@@ -1,6 +1,6 @@
 // reads a manifest's "theme", every value kept in range, and shaders only from a zip like every other shader
 
-package com.manikdev.spotify.modules.skin
+package com.mochyy.mochymusic.modules.skin
 
 import androidx.compose.ui.unit.dp
 import kotlinx.serialization.json.JsonArray

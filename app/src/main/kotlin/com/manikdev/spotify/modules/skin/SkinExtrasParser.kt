@@ -1,9 +1,9 @@
 // parses extra skin features: custom bubble menus, floating lyrics bubble skins, custom sheets, app-wide backgrounds, progressive blur and media list options
 
-package com.manikdev.spotify.modules.skin
+package com.mochyy.mochymusic.modules.skin
 
 import androidx.compose.ui.unit.dp
-import com.manikdev.spotify.modules.security.SafeModuleRoutes
+import com.mochyy.mochymusic.modules.security.SafeModuleRoutes
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject

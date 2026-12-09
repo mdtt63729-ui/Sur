@@ -34,8 +34,8 @@ extensions.configure<ApplicationExtension> {
         applicationId = "com.manikdev.spotify"
         minSdk = 24
         targetSdk = 37
-        versionCode = 172
-        versionName = "10.2.1"
+        versionCode = 173
+        versionName = "10.2.2"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables.useSupportLibrary = true

@@ -1,8 +1,8 @@
-package com.manikdev.spotify.modules.security
+package com.mochyy.mochymusic.modules.security
 
-import com.manikdev.spotify.module.HttpRequest
-import com.manikdev.spotify.module.HttpResponse
-import com.manikdev.spotify.module.SourceStream
+import com.mochyy.mochymusic.module.HttpRequest
+import com.mochyy.mochymusic.module.HttpResponse
+import com.mochyy.mochymusic.module.SourceStream
 import com.manikdev.spotify.utils.LanHttpClient
 import com.manikdev.spotify.utils.OwnPorts
 import okhttp3.CookieJar

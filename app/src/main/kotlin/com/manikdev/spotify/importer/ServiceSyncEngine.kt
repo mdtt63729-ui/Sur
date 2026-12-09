@@ -23,11 +23,11 @@ import com.manikdev.spotify.db.entities.SongEntity
 import com.manikdev.spotify.extensions.isInternetConnected
 import com.manikdev.spotify.models.MediaMetadata
 import com.manikdev.spotify.models.toMediaMetadata
-import com.manikdev.spotify.modules.graph.AppRoutes
-import com.manikdev.spotify.module.IntegrationPlaylist
-import com.manikdev.spotify.module.IntegrationTrack
-import com.manikdev.spotify.module.ServiceIds
-import com.manikdev.spotify.module.catalog.SongItem
+import com.mochyy.mochymusic.modules.graph.AppRoutes
+import com.mochyy.mochymusic.module.IntegrationPlaylist
+import com.mochyy.mochymusic.module.IntegrationTrack
+import com.mochyy.mochymusic.module.ServiceIds
+import com.mochyy.mochymusic.module.catalog.SongItem
 import com.manikdev.spotify.utils.dataStore
 import com.manikdev.spotify.utils.get
 import com.manikdev.spotify.viewmodels.ServiceHomeProvider

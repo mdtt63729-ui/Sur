@@ -190,7 +190,7 @@ fun AppNavigationBar(
     obscured: () -> Boolean = { false },
 ) {
     // a look with a nav bar of its own draws it in this one's place
-    val moduleBar = com.manikdev.spotify.modules.skin.ActiveSkin.bar
+    val moduleBar = com.mochyy.mochymusic.modules.skin.ActiveSkin.bar
     if (moduleBar != null) {
         ModuleNavBar(
             active = moduleBar,

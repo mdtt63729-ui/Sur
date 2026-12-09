@@ -4,8 +4,8 @@ package com.manikdev.spotify.songedit
 
 import androidx.compose.runtime.Immutable
 import com.manikdev.spotify.backend.CoverBackend
-import com.manikdev.spotify.module.TrackQuery
-import com.manikdev.spotify.modules.ModuleMetadata
+import com.mochyy.mochymusic.module.TrackQuery
+import com.mochyy.mochymusic.modules.ModuleMetadata
 import com.manikdev.spotify.utils.OfflineMode
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers

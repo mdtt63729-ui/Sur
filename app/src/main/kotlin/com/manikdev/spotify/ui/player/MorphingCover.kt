@@ -116,7 +116,7 @@ import com.manikdev.spotify.ui.player.flagship.SkipCycleState
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withTimeoutOrNull
 import kotlinx.coroutines.isActive
-import com.manikdev.spotify.module.catalog.CanvasArtwork
+import com.mochyy.mochymusic.module.catalog.CanvasArtwork
 import com.manikdev.spotify.LocalGlassState
 import com.manikdev.spotify.constants.CanvasThumbnailAnimationKey
 import com.manikdev.spotify.constants.CanvasWifiOnlyKey
@@ -690,7 +690,7 @@ fun MorphingCover(
         )
 
         // a look's own mini player draws in the pill in place of Sur's words and buttons; the cover stays Sur's, so it still grows into the player
-        val moduleMini = com.manikdev.spotify.modules.skin.ActiveSkin.mini?.takeIf { !pillFrame.merged }
+        val moduleMini = com.mochyy.mochymusic.modules.skin.ActiveSkin.mini?.takeIf { !pillFrame.merged }
         if (moduleMini != null) {
             com.manikdev.spotify.ui.player.styles.ModuleMiniPlayer(
                 mini = moduleMini,

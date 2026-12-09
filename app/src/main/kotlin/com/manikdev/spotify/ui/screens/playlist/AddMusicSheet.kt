@@ -58,7 +58,7 @@ import com.manikdev.spotify.ui.component.SheetSearchField
 import com.manikdev.spotify.ui.component.TopToaster
 import com.manikdev.spotify.utils.dataStore
 import com.manikdev.spotify.utils.get
-import com.manikdev.spotify.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.SongItem
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.flow.map

@@ -1,4 +1,4 @@
-package com.manikdev.spotify.modules
+package com.mochyy.mochymusic.modules
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull

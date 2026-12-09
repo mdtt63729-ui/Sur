@@ -41,7 +41,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import com.manikdev.spotify.R
-import com.manikdev.spotify.module.AccountState
+import com.mochyy.mochymusic.module.AccountState
 import com.manikdev.spotify.ui.screens.settings.integrations.discord.DiscordCard
 import com.manikdev.spotify.ui.screens.settings.integrations.discord.DiscordCardTitle
 import com.manikdev.spotify.ui.screens.settings.integrations.discord.DiscordColors

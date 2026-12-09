@@ -19,7 +19,7 @@ import com.manikdev.spotify.db.entities.Album
 import com.manikdev.spotify.db.entities.Playlist
 import com.manikdev.spotify.models.MediaMetadata
 import com.manikdev.spotify.models.toMediaMetadata
-import com.manikdev.spotify.modules.security.SecretGuard
+import com.mochyy.mochymusic.modules.security.SecretGuard
 import com.manikdev.spotify.utils.ArtistHeader
 import com.manikdev.spotify.viewmodels.AlbumViewModel
 import com.manikdev.spotify.viewmodels.ArtistViewModel
@@ -29,10 +29,10 @@ import com.manikdev.spotify.viewmodels.HistoryViewModel
 import com.manikdev.spotify.viewmodels.LocalPlaylistViewModel
 import com.manikdev.spotify.viewmodels.OnlinePlaylistViewModel
 import com.manikdev.spotify.viewmodels.TopPlaylistViewModel
-import com.manikdev.spotify.module.catalog.AlbumItem
-import com.manikdev.spotify.module.catalog.ArtistItem
-import com.manikdev.spotify.module.catalog.PlaylistItem
-import com.manikdev.spotify.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.AlbumItem
+import com.mochyy.mochymusic.module.catalog.ArtistItem
+import com.mochyy.mochymusic.module.catalog.PlaylistItem
+import com.mochyy.mochymusic.module.catalog.SongItem
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 

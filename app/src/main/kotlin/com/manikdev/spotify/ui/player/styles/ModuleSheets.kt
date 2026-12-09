@@ -50,11 +50,11 @@ import androidx.compose.ui.layout.onSizeChanged
 import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.unit.Velocity
 import androidx.compose.ui.unit.dp
-import com.manikdev.spotify.modules.skin.ActiveModuleSheets
-import com.manikdev.spotify.modules.skin.ActiveSkin
-import com.manikdev.spotify.modules.skin.ModuleStyle
-import com.manikdev.spotify.modules.skin.SheetLook
-import com.manikdev.spotify.modules.skin.SkinSheet
+import com.mochyy.mochymusic.modules.skin.ActiveModuleSheets
+import com.mochyy.mochymusic.modules.skin.ActiveSkin
+import com.mochyy.mochymusic.modules.skin.ModuleStyle
+import com.mochyy.mochymusic.modules.skin.SheetLook
+import com.mochyy.mochymusic.modules.skin.SkinSheet
 import com.manikdev.spotify.ui.component.LocalMenuState
 import com.manikdev.spotify.ui.component.PopupSheetHandle
 import kotlinx.coroutines.launch

@@ -44,8 +44,8 @@ import androidx.lifecycle.LifecycleEventObserver
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import com.manikdev.spotify.LocalAppContentObscured
 import com.manikdev.spotify.constants.BlurQuality
-import com.manikdev.spotify.modules.skin.ActiveGlass
-import com.manikdev.spotify.modules.skin.SkinGlassFallback
+import com.mochyy.mochymusic.modules.skin.ActiveGlass
+import com.mochyy.mochymusic.modules.skin.SkinGlassFallback
 import com.manikdev.spotify.utils.AppMemory
 import timber.log.Timber
 import java.util.concurrent.atomic.AtomicBoolean

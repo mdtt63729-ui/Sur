@@ -1,6 +1,6 @@
 // hands each backend the modules the app graph lets it use, in the graph's order; an unplugged slot gets none
 
-package com.manikdev.spotify.modules.graph
+package com.mochyy.mochymusic.modules.graph
 
 import com.manikdev.spotify.backend.CanvasBackend
 import com.manikdev.spotify.backend.CatalogBackend
@@ -10,17 +10,17 @@ import com.manikdev.spotify.backend.ServiceIntegrationBackend
 import com.manikdev.spotify.lyrics.LyricsProviderRegistry
 import com.manikdev.spotify.lyrics.ModuleLyricsProvider
 import com.manikdev.spotify.lyrics.PackLyricsProvider
-import com.manikdev.spotify.module.CanvasModule
-import com.manikdev.spotify.module.CatalogModule
-import com.manikdev.spotify.module.CoverModule
-import com.manikdev.spotify.module.ExtendedMetadataModule
-import com.manikdev.spotify.module.LyricsModule
-import com.manikdev.spotify.module.MetadataModule
-import com.manikdev.spotify.module.ModuleFeature
-import com.manikdev.spotify.module.MultiLyricsModule
-import com.manikdev.spotify.module.bridge.BridgedModule
-import com.manikdev.spotify.modules.ModuleEntry
-import com.manikdev.spotify.modules.ModuleMetadata
+import com.mochyy.mochymusic.module.CanvasModule
+import com.mochyy.mochymusic.module.CatalogModule
+import com.mochyy.mochymusic.module.CoverModule
+import com.mochyy.mochymusic.module.ExtendedMetadataModule
+import com.mochyy.mochymusic.module.LyricsModule
+import com.mochyy.mochymusic.module.MetadataModule
+import com.mochyy.mochymusic.module.ModuleFeature
+import com.mochyy.mochymusic.module.MultiLyricsModule
+import com.mochyy.mochymusic.module.bridge.BridgedModule
+import com.mochyy.mochymusic.modules.ModuleEntry
+import com.mochyy.mochymusic.modules.ModuleMetadata
 
 object RoutePublisher {
 

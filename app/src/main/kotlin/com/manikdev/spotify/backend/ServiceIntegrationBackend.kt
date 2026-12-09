@@ -2,14 +2,14 @@
 
 package com.manikdev.spotify.backend
 
-import com.manikdev.spotify.module.AccountState
-import com.manikdev.spotify.module.IntegrationCategory
-import com.manikdev.spotify.module.IntegrationSearchResult
-import com.manikdev.spotify.module.IntegrationShelf
-import com.manikdev.spotify.module.IntegrationTopStats
-import com.manikdev.spotify.module.IntegrationTrack
-import com.manikdev.spotify.module.ResolvedLinkResult
-import com.manikdev.spotify.module.ServiceIntegrationModule
+import com.mochyy.mochymusic.module.AccountState
+import com.mochyy.mochymusic.module.IntegrationCategory
+import com.mochyy.mochymusic.module.IntegrationSearchResult
+import com.mochyy.mochymusic.module.IntegrationShelf
+import com.mochyy.mochymusic.module.IntegrationTopStats
+import com.mochyy.mochymusic.module.IntegrationTrack
+import com.mochyy.mochymusic.module.ResolvedLinkResult
+import com.mochyy.mochymusic.module.ServiceIntegrationModule
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow

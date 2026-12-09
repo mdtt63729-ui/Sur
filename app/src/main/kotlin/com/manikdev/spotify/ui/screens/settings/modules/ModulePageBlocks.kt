@@ -48,9 +48,9 @@ import com.manikdev.spotify.constants.PlayerStyle
 import com.manikdev.spotify.constants.PlayerStyleKey
 import com.manikdev.spotify.extensions.toMediaItem
 import com.manikdev.spotify.models.MediaMetadata
-import com.manikdev.spotify.modules.skin.ActiveSkin
-import com.manikdev.spotify.modules.skin.PageBlock
-import com.manikdev.spotify.modules.skin.PageControl
+import com.mochyy.mochymusic.modules.skin.ActiveSkin
+import com.mochyy.mochymusic.modules.skin.PageBlock
+import com.mochyy.mochymusic.modules.skin.PageControl
 import com.manikdev.spotify.playback.queues.ListQueue
 import com.manikdev.spotify.ui.player.styles.AlternatePlayerStyle
 import com.manikdev.spotify.ui.player.styles.LocalModuleStyle

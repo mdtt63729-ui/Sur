@@ -22,7 +22,7 @@ import com.manikdev.spotify.constants.DefaultTransitionMode
 import com.manikdev.spotify.constants.HiResOutputKey
 import com.manikdev.spotify.constants.MusicHapticsEnabledKey
 import com.manikdev.spotify.constants.SkipSilenceKey
-import com.manikdev.spotify.modules.SourceModules
+import com.mochyy.mochymusic.modules.SourceModules
 import com.manikdev.spotify.playback.MusicService
 import com.manikdev.spotify.playback.StreamDetails
 import com.manikdev.spotify.playback.audio.pass.AudioPass

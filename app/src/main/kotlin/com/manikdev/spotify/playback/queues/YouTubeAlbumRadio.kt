@@ -4,7 +4,7 @@ package com.manikdev.spotify.playback.queues
 
 import androidx.media3.common.MediaItem
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.WatchEndpoint
+import com.mochyy.mochymusic.module.catalog.WatchEndpoint
 import com.manikdev.spotify.extensions.toMediaItem
 import com.manikdev.spotify.models.MediaMetadata
 import kotlinx.coroutines.Dispatchers.IO

@@ -1,6 +1,6 @@
 // what the app graph comes to once compiled: which slots are plugged in, what's paused, and each stack the graph owns
 
-package com.manikdev.spotify.modules.graph
+package com.mochyy.mochymusic.modules.graph
 
 data class RoutePlan(
     /** false until the graph has been read once, when every reader keeps doing what it did before the graph existed */

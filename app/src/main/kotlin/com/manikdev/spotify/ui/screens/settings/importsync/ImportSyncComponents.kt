@@ -50,7 +50,7 @@ import com.manikdev.spotify.ui.theme.RoundedCornerShape
 import com.manikdev.spotify.utils.rememberPreference
 import com.manikdev.spotify.viewmodels.ImportSyncViewModel
 import com.manikdev.spotify.viewmodels.PendingImport
-import com.manikdev.spotify.module.catalog.parseCookieString
+import com.mochyy.mochymusic.module.catalog.parseCookieString
 
 const val ImportSyncRoute = "import_sync"
 const val ImportProvidersRoute = "import_providers"

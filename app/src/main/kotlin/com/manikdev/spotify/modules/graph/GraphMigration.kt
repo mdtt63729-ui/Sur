@@ -1,6 +1,6 @@
 // the first app graph, built from the settings people already had, so nothing they set changes until they edit the graph
 
-package com.manikdev.spotify.modules.graph
+package com.mochyy.mochymusic.modules.graph
 
 import android.content.Context
 import androidx.datastore.preferences.core.Preferences
@@ -16,7 +16,7 @@ import com.manikdev.spotify.constants.PreferredShareLinkSourceKey
 import com.manikdev.spotify.constants.SpotifyCanvasKey
 import com.manikdev.spotify.constants.SpotifyClientModeKey
 import com.manikdev.spotify.constants.YtmSyncKey
-import com.manikdev.spotify.module.ServiceIds
+import com.mochyy.mochymusic.module.ServiceIds
 import com.manikdev.spotify.utils.dataStore
 import kotlinx.coroutines.flow.first
 

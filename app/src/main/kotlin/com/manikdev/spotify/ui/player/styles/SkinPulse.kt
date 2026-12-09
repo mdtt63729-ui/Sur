@@ -23,10 +23,10 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.unit.dp
 import com.manikdev.spotify.LocalAppContentObscured
 import com.manikdev.spotify.LocalPlayerConnection
-import com.manikdev.spotify.modules.skin.EnterKind
-import com.manikdev.spotify.modules.skin.MotionKind
-import com.manikdev.spotify.modules.skin.SkinEnter
-import com.manikdev.spotify.modules.skin.SkinMotion
+import com.mochyy.mochymusic.modules.skin.EnterKind
+import com.mochyy.mochymusic.modules.skin.MotionKind
+import com.mochyy.mochymusic.modules.skin.SkinEnter
+import com.mochyy.mochymusic.modules.skin.SkinMotion
 import com.manikdev.spotify.playback.audio.AudioSpectrum
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.collectLatest

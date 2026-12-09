@@ -5,8 +5,8 @@ package com.manikdev.spotify.utils
 import android.media.MediaCodecInfo
 import android.media.MediaCodecList
 import android.os.Build
-import com.manikdev.spotify.module.catalog.BackendVideoFormat
-import com.manikdev.spotify.module.catalog.BackendVideoStreams
+import com.mochyy.mochymusic.module.catalog.BackendVideoFormat
+import com.mochyy.mochymusic.module.catalog.BackendVideoStreams
 
 data class VideoStreams(
     val videoId: String,

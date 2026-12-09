@@ -3,8 +3,8 @@
 package com.manikdev.spotify.models
 
 import androidx.compose.runtime.Immutable
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.WatchEndpoint.Companion.MUSIC_VIDEO_TYPE_ATV
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.WatchEndpoint.Companion.MUSIC_VIDEO_TYPE_ATV
 import com.manikdev.spotify.db.entities.Song
 import com.manikdev.spotify.db.entities.SongEntity
 import com.manikdev.spotify.ui.utils.resize

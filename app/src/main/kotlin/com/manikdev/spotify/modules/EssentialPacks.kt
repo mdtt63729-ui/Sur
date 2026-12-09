@@ -1,6 +1,6 @@
 // the essential packs setup offers, read from a list in Sur's repo that only counts when it carries the maintainer's signature
 
-package com.manikdev.spotify.modules
+package com.mochyy.mochymusic.modules
 
 import android.content.Context
 import android.util.Base64

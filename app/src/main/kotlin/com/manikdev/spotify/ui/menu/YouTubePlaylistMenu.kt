@@ -58,8 +58,8 @@ import androidx.media3.exoplayer.offline.DownloadRequest
 import androidx.media3.exoplayer.offline.DownloadService
 import coil3.compose.AsyncImage
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.PlaylistItem
-import com.manikdev.spotify.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.PlaylistItem
+import com.mochyy.mochymusic.module.catalog.SongItem
 import com.manikdev.spotify.backend.completed
 import com.manikdev.spotify.LocalDatabase
 import com.manikdev.spotify.LocalDownloadUtil

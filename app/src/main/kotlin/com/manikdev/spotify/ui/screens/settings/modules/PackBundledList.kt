@@ -21,7 +21,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.manikdev.spotify.R
-import com.manikdev.spotify.modules.pack.BundledModule
+import com.mochyy.mochymusic.modules.pack.BundledModule
 import com.manikdev.spotify.pack.PackModuleEntry
 import com.manikdev.spotify.ui.component.AppSwitch
 import com.manikdev.spotify.ui.screens.search.SearchColors

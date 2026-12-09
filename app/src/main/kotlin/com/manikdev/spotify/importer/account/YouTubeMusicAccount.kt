@@ -5,7 +5,7 @@ package com.manikdev.spotify.importer.account
 import com.manikdev.spotify.importer.ImportedTrack
 import com.manikdev.spotify.importer.toImportedTrack
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.PlaylistItem
+import com.mochyy.mochymusic.module.catalog.PlaylistItem
 import com.manikdev.spotify.backend.completed
 
 private const val LIKED_ID = "LM"

@@ -2,7 +2,7 @@
 
 package com.manikdev.spotify.viewmodels
 
-import com.manikdev.spotify.modules.graph.AppRoutes
+import com.mochyy.mochymusic.modules.graph.AppRoutes
 
 import android.content.Context
 import androidx.compose.runtime.mutableStateMapOf
@@ -10,9 +10,9 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.manikdev.spotify.backend.CatalogBackend
 import com.manikdev.spotify.backend.ServiceIntegrationBackend
-import com.manikdev.spotify.module.catalog.BrowseEndpoint
-import com.manikdev.spotify.module.catalog.CatalogItem
-import com.manikdev.spotify.module.catalog.MoodAndGenres
+import com.mochyy.mochymusic.module.catalog.BrowseEndpoint
+import com.mochyy.mochymusic.module.catalog.CatalogItem
+import com.mochyy.mochymusic.module.catalog.MoodAndGenres
 import com.manikdev.spotify.utils.reportException
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext

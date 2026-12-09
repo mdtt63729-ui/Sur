@@ -1,13 +1,13 @@
 // turns a manifest's players into layouts: backgrounds, blocks, loops, keyframes, states, entrances, sub-styles and settings that switch blocks on and off, every number kept in range
 
-package com.manikdev.spotify.modules.skin
+package com.mochyy.mochymusic.modules.skin
 
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.manikdev.spotify.constants.PlayerBackgroundStyle
-import com.manikdev.spotify.modules.security.ModuleUrlGuard
+import com.mochyy.mochymusic.modules.security.ModuleUrlGuard
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject

@@ -5,7 +5,7 @@ package com.manikdev.spotify.playback
 import android.os.SystemClock
 import com.manikdev.spotify.backend.CatalogBackend
 import com.manikdev.spotify.models.MediaMetadata
-import com.manikdev.spotify.module.catalog.StreamTrackingInfo
+import com.mochyy.mochymusic.module.catalog.StreamTrackingInfo
 import com.manikdev.spotify.utils.reportException
 import kotlinx.coroutines.CompletableDeferred
 import kotlinx.coroutines.CoroutineScope

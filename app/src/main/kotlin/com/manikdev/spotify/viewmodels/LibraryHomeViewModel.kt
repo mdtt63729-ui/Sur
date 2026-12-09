@@ -26,7 +26,7 @@ import com.manikdev.spotify.ui.component.TopToaster
 import com.manikdev.spotify.utils.ArtistImageResolver
 import com.manikdev.spotify.utils.dataStore
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.CatalogItem
+import com.mochyy.mochymusic.module.catalog.CatalogItem
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.Dispatchers

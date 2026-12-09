@@ -1,6 +1,6 @@
 // puts the values of every look module that's on onto Sur's look settings, and gives the user's own back once no look sets them
 
-package com.manikdev.spotify.modules
+package com.mochyy.mochymusic.modules
 
 import android.content.Context
 import androidx.compose.ui.graphics.toArgb
@@ -35,8 +35,8 @@ import com.manikdev.spotify.constants.PlaylistStyleKey
 import com.manikdev.spotify.constants.PureBlackKey
 import com.manikdev.spotify.constants.SelectedThemeColorKey
 import com.manikdev.spotify.constants.ThumbnailCornerRadiusKey
-import com.manikdev.spotify.module.LookSetting
-import com.manikdev.spotify.modules.skin.parseHexColor
+import com.mochyy.mochymusic.module.LookSetting
+import com.mochyy.mochymusic.modules.skin.parseHexColor
 import com.manikdev.spotify.utils.dataStore
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock

@@ -56,8 +56,8 @@ import com.manikdev.spotify.constants.DisableBlurKey
 import com.manikdev.spotify.constants.ElementBlurKey
 import com.manikdev.spotify.lyrics.LyricsEntry
 import com.manikdev.spotify.lyrics.LyricsUtils
-import com.manikdev.spotify.modules.skin.SkinAlign
-import com.manikdev.spotify.modules.skin.SkinBlock
+import com.mochyy.mochymusic.modules.skin.SkinAlign
+import com.mochyy.mochymusic.modules.skin.SkinBlock
 import com.manikdev.spotify.ui.component.BlurEffectCache
 import com.manikdev.spotify.utils.rememberPreference
 import kotlin.math.floor

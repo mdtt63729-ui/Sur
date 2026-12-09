@@ -12,11 +12,11 @@ import com.manikdev.spotify.importer.ImportMatches
 import com.manikdev.spotify.importer.ImportSource
 import com.manikdev.spotify.importer.TrackMatcher
 import com.manikdev.spotify.models.MediaMetadata
-import com.manikdev.spotify.module.ServiceIds
-import com.manikdev.spotify.modules.graph.AppRoutes
-import com.manikdev.spotify.modules.graph.ProviderStats
-import com.manikdev.spotify.modules.graph.Slot
-import com.manikdev.spotify.modules.graph.SlotItems
+import com.mochyy.mochymusic.module.ServiceIds
+import com.mochyy.mochymusic.modules.graph.AppRoutes
+import com.mochyy.mochymusic.modules.graph.ProviderStats
+import com.mochyy.mochymusic.modules.graph.Slot
+import com.mochyy.mochymusic.modules.graph.SlotItems
 import com.manikdev.spotify.viewmodels.ServiceHomeProvider
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.async

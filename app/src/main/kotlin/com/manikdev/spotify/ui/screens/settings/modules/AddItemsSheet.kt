@@ -31,8 +31,8 @@ import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.manikdev.spotify.R
-import com.manikdev.spotify.module.ItemProblem
-import com.manikdev.spotify.modules.security.ScriptVerdict
+import com.mochyy.mochymusic.module.ItemProblem
+import com.mochyy.mochymusic.modules.security.ScriptVerdict
 import com.manikdev.spotify.ui.component.LocalZoomOutOverlayState
 import com.manikdev.spotify.ui.component.PopupSheetHandle
 import com.manikdev.spotify.ui.component.PopupSheetState

@@ -1,7 +1,7 @@
 package com.manikdev.spotify.importer
 
-import com.manikdev.spotify.module.catalog.CatalogArtistRef
-import com.manikdev.spotify.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.CatalogArtistRef
+import com.mochyy.mochymusic.module.catalog.SongItem
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull
 import org.junit.Assert.assertTrue

@@ -1,18 +1,18 @@
 // which installed modules could sit in each slot, read off what each one says it can do
 
-package com.manikdev.spotify.modules.graph
+package com.mochyy.mochymusic.modules.graph
 
-import com.manikdev.spotify.module.CanvasModule
-import com.manikdev.spotify.module.CatalogModule
-import com.manikdev.spotify.module.CoverModule
-import com.manikdev.spotify.module.ExtendedMetadataModule
-import com.manikdev.spotify.module.IntegrationCapability
-import com.manikdev.spotify.module.SurModule
-import com.manikdev.spotify.module.ModuleFeature
-import com.manikdev.spotify.module.ServiceIntegrationModule
-import com.manikdev.spotify.module.bridge.BridgedModule
-import com.manikdev.spotify.modules.AudioModule
-import com.manikdev.spotify.modules.ModuleEntry
+import com.mochyy.mochymusic.module.CanvasModule
+import com.mochyy.mochymusic.module.CatalogModule
+import com.mochyy.mochymusic.module.CoverModule
+import com.mochyy.mochymusic.module.ExtendedMetadataModule
+import com.mochyy.mochymusic.module.IntegrationCapability
+import com.mochyy.mochymusic.module.SurModule
+import com.mochyy.mochymusic.module.ModuleFeature
+import com.mochyy.mochymusic.module.ServiceIntegrationModule
+import com.mochyy.mochymusic.module.bridge.BridgedModule
+import com.mochyy.mochymusic.modules.AudioModule
+import com.mochyy.mochymusic.modules.ModuleEntry
 
 object SlotCandidates {
 

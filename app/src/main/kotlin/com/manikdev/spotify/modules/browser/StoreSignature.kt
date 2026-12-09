@@ -1,6 +1,6 @@
 // proves to the module feed that this is an official build: native code verifies the package and signing certificate and signs every request in native memory
 
-package com.manikdev.spotify.modules.browser
+package com.mochyy.mochymusic.modules.browser
 
 import android.content.Context
 

@@ -1,10 +1,10 @@
 // the mixer effects a module brings: liveprog scripts from its own files, and for a module signed with Sur's key a native library (modules/api/native/sur_fx.h)
 
-package com.manikdev.spotify.modules
+package com.mochyy.mochymusic.modules
 
 import com.manikdev.spotify.eq.mixer.FxKind
 import com.manikdev.spotify.eq.mixer.ModuleProcessors
-import com.manikdev.spotify.modules.security.ModuleSanitizer
+import com.mochyy.mochymusic.modules.security.ModuleSanitizer
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject

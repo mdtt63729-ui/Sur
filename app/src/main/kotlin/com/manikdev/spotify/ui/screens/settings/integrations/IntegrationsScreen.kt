@@ -19,8 +19,8 @@ import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.NavController
 import com.manikdev.spotify.R
 import com.manikdev.spotify.constants.AccountNameKey
-import com.manikdev.spotify.modules.graph.Slot
-import com.manikdev.spotify.modules.graph.SlotCandidates
+import com.mochyy.mochymusic.modules.graph.Slot
+import com.mochyy.mochymusic.modules.graph.SlotCandidates
 import com.manikdev.spotify.scrobble.ScrobbleSite
 import com.manikdev.spotify.ui.screens.settings.appmanager.appManagerRoute
 import com.manikdev.spotify.ui.component.SubSettingsScaffold

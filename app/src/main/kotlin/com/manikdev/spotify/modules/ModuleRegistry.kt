@@ -1,6 +1,6 @@
 // every module Sur has: built in, installed as its own app, added from a link or from a zip (a look, or code of its own), with each one's switch and choices
 
-package com.manikdev.spotify.modules
+package com.mochyy.mochymusic.modules
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -13,54 +13,54 @@ import com.manikdev.spotify.constants.EnableMonochromeBackendKey
 import com.manikdev.spotify.constants.AllowHttpKey
 import com.manikdev.spotify.constants.AllowLocalNetworkKey
 import com.manikdev.spotify.eq.mixer.ModuleProcessors
-import com.manikdev.spotify.module.AccountState
-import com.manikdev.spotify.module.HttpRequest
-import com.manikdev.spotify.module.HttpResponse
-import com.manikdev.spotify.module.LookModule
-import com.manikdev.spotify.module.MODULE_API_VERSION
-import com.manikdev.spotify.module.SurModule
-import com.manikdev.spotify.module.ModuleArt
-import com.manikdev.spotify.module.ModuleFeature
-import com.manikdev.spotify.module.ModuleField
-import com.manikdev.spotify.module.ModuleFields
-import com.manikdev.spotify.module.ModuleHost
-import com.manikdev.spotify.module.ModuleStorage
-import com.manikdev.spotify.module.bridge.BridgedModule
-import com.manikdev.spotify.module.jiosaavn.JioSaavnModule
-import com.manikdev.spotify.module.monochrome.MonochromeModule
-import com.manikdev.spotify.modules.code.CodeModules
-import com.manikdev.spotify.modules.code.CodeSkinModule
-import com.manikdev.spotify.modules.graph.AppGraphStore
-import com.manikdev.spotify.modules.graph.AppRoutes
-import com.manikdev.spotify.modules.graph.GraphCompiler
-import com.manikdev.spotify.modules.graph.GraphMigration
-import com.manikdev.spotify.modules.graph.RoutePlan
-import com.manikdev.spotify.modules.graph.RoutePublisher
-import com.manikdev.spotify.modules.graph.Slot
-import com.manikdev.spotify.modules.graph.SlotCandidates
-import com.manikdev.spotify.modules.local.LocalModule
-import com.manikdev.spotify.modules.pack.InstalledPackInfo
-import com.manikdev.spotify.modules.pack.SurPackManager
-import com.manikdev.spotify.modules.pack.PackCheckOutcome
-import com.manikdev.spotify.modules.pack.PreinstalledPacks
-import com.manikdev.spotify.modules.pack.PreparedPack
-import com.manikdev.spotify.modules.pack.sandbox.PackSandbox
-import com.manikdev.spotify.modules.security.ModuleSanitizer
-import com.manikdev.spotify.modules.security.ModuleNetworkAccess
-import com.manikdev.spotify.modules.security.ModuleUrlGuard
-import com.manikdev.spotify.modules.security.SecretGuard
-import com.manikdev.spotify.modules.skin.ActiveSkin
-import com.manikdev.spotify.modules.skin.LookValues
-import com.manikdev.spotify.modules.skin.ModuleMenu
-import com.manikdev.spotify.modules.skin.ModuleSkin
-import com.manikdev.spotify.modules.skin.SkinFiles
-import com.manikdev.spotify.modules.skin.SkinGlass
-import com.manikdev.spotify.modules.skin.SkinParts
-import com.manikdev.spotify.modules.skin.SkinSource
-import com.manikdev.spotify.modules.web.FieldRange
-import com.manikdev.spotify.modules.web.FieldRanges
-import com.manikdev.spotify.modules.web.WebModule
-import com.manikdev.spotify.modules.web.WebModuleManifest
+import com.mochyy.mochymusic.module.AccountState
+import com.mochyy.mochymusic.module.HttpRequest
+import com.mochyy.mochymusic.module.HttpResponse
+import com.mochyy.mochymusic.module.LookModule
+import com.mochyy.mochymusic.module.MODULE_API_VERSION
+import com.mochyy.mochymusic.module.SurModule
+import com.mochyy.mochymusic.module.ModuleArt
+import com.mochyy.mochymusic.module.ModuleFeature
+import com.mochyy.mochymusic.module.ModuleField
+import com.mochyy.mochymusic.module.ModuleFields
+import com.mochyy.mochymusic.module.ModuleHost
+import com.mochyy.mochymusic.module.ModuleStorage
+import com.mochyy.mochymusic.module.bridge.BridgedModule
+import com.mochyy.mochymusic.module.jiosaavn.JioSaavnModule
+import com.mochyy.mochymusic.module.monochrome.MonochromeModule
+import com.mochyy.mochymusic.modules.code.CodeModules
+import com.mochyy.mochymusic.modules.code.CodeSkinModule
+import com.mochyy.mochymusic.modules.graph.AppGraphStore
+import com.mochyy.mochymusic.modules.graph.AppRoutes
+import com.mochyy.mochymusic.modules.graph.GraphCompiler
+import com.mochyy.mochymusic.modules.graph.GraphMigration
+import com.mochyy.mochymusic.modules.graph.RoutePlan
+import com.mochyy.mochymusic.modules.graph.RoutePublisher
+import com.mochyy.mochymusic.modules.graph.Slot
+import com.mochyy.mochymusic.modules.graph.SlotCandidates
+import com.mochyy.mochymusic.modules.local.LocalModule
+import com.mochyy.mochymusic.modules.pack.InstalledPackInfo
+import com.mochyy.mochymusic.modules.pack.SurPackManager
+import com.mochyy.mochymusic.modules.pack.PackCheckOutcome
+import com.mochyy.mochymusic.modules.pack.PreinstalledPacks
+import com.mochyy.mochymusic.modules.pack.PreparedPack
+import com.mochyy.mochymusic.modules.pack.sandbox.PackSandbox
+import com.mochyy.mochymusic.modules.security.ModuleSanitizer
+import com.mochyy.mochymusic.modules.security.ModuleNetworkAccess
+import com.mochyy.mochymusic.modules.security.ModuleUrlGuard
+import com.mochyy.mochymusic.modules.security.SecretGuard
+import com.mochyy.mochymusic.modules.skin.ActiveSkin
+import com.mochyy.mochymusic.modules.skin.LookValues
+import com.mochyy.mochymusic.modules.skin.ModuleMenu
+import com.mochyy.mochymusic.modules.skin.ModuleSkin
+import com.mochyy.mochymusic.modules.skin.SkinFiles
+import com.mochyy.mochymusic.modules.skin.SkinGlass
+import com.mochyy.mochymusic.modules.skin.SkinParts
+import com.mochyy.mochymusic.modules.skin.SkinSource
+import com.mochyy.mochymusic.modules.web.FieldRange
+import com.mochyy.mochymusic.modules.web.FieldRanges
+import com.mochyy.mochymusic.modules.web.WebModule
+import com.mochyy.mochymusic.modules.web.WebModuleManifest
 import com.manikdev.spotify.utils.SecretVault
 import com.manikdev.spotify.utils.dataStore
 import com.manikdev.spotify.utils.get
@@ -245,7 +245,7 @@ class ModuleRegistry @Inject constructor(
 
     init {
         // the hit rates the graph's smart sort reads, loaded before the first song asks anyone
-        com.manikdev.spotify.modules.graph.ProviderStats.load(context)
+        com.mochyy.mochymusic.modules.graph.ProviderStats.load(context)
         // the module player picked last time, kept here beside the switches
         ActiveSkin.restorePick(prefs.getString(PlayerPickKey, null).orEmpty())
         ActiveSkin.onPick = { key -> prefs.edit { putString(PlayerPickKey, key) } }
@@ -1029,7 +1029,7 @@ class ModuleRegistry @Inject constructor(
     // blocks module apks from touching internal app classes while keeping the module api and kotlin runtime visible
     private class ApiOnlyParent(parent: ClassLoader) : ClassLoader(parent) {
         override fun loadClass(name: String, resolve: Boolean): Class<*> {
-            val isSurInternal = name.startsWith("com.manikdev.spotify.") && !name.startsWith("com.manikdev.spotify.module.")
+            val isSurInternal = name.startsWith("com.manikdev.spotify.") && !name.startsWith("com.mochyy.mochymusic.module.")
             val isInnerTube = name.startsWith("com.music.innertube.")
             if (isSurInternal || isInnerTube) throw ClassNotFoundException("lol nope: $name")
             return super.loadClass(name, resolve)
@@ -1052,6 +1052,6 @@ class ModuleRegistry @Inject constructor(
         // a release with a debug and a release zip: debug, fast and profileable builds are signed with the debug key
         private val PreferDebugZips = com.manikdev.spotify.BuildConfig.BUILD_TYPE != "release"
         const val ModuleAction = "com.manikdev.spotify.SOURCE_MODULE"
-        const val EntryMetaKey = "com.manikdev.spotify.module.entry"
+        const val EntryMetaKey = "com.mochyy.mochymusic.module.entry"
     }
 }

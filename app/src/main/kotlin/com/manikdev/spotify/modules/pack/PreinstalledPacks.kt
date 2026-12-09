@@ -1,6 +1,6 @@
 // the packs that come inside Sur's own apk: they go in on the first start and again when an update brings a newer copy
 
-package com.manikdev.spotify.modules.pack
+package com.mochyy.mochymusic.modules.pack
 
 import android.content.Context
 import android.content.SharedPreferences
@@ -31,9 +31,8 @@ internal object PreinstalledPacks {
         val prepared = when (val outcome = SurPackManager.checkPreinstalled(context, assetPath, saved.map { it.packId }.toSet())) {
             is PackCheckOutcome.Ready -> outcome.prepared
             is PackCheckOutcome.Invalid -> {
-                // the file in the apk won't change until the next update, so there's no point trying again on every start
-                Timber.w("The preinstalled pack didn't pass its checks: %s", outcome.reason)
-                markChecked(context, prefs)
+                // don't mark the whole check done here: the other bundled packs still have to go in
+                Timber.w("The preinstalled pack %s didn't pass its checks: %s", assetPath, outcome.reason)
                 return null
             }
         }

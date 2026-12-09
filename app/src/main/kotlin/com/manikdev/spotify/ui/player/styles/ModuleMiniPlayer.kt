@@ -21,9 +21,9 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
-import com.manikdev.spotify.modules.skin.ActiveMini
-import com.manikdev.spotify.modules.skin.ModuleStyle
-import com.manikdev.spotify.modules.skin.SkinBackground
+import com.mochyy.mochymusic.modules.skin.ActiveMini
+import com.mochyy.mochymusic.modules.skin.ModuleStyle
+import com.mochyy.mochymusic.modules.skin.SkinBackground
 import com.manikdev.spotify.ui.player.SongCarousel
 
 /** the mini player's room: the pill's insets from the screen's sides, its height, and where the content starts after Sur's cover */

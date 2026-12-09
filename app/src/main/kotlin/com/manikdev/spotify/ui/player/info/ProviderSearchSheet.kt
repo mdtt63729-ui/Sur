@@ -64,10 +64,10 @@ import com.manikdev.spotify.R
 import com.manikdev.spotify.backend.CatalogBackend
 import com.manikdev.spotify.backend.ServiceIntegrationBackend
 import com.manikdev.spotify.models.MediaMetadata
-import com.manikdev.spotify.module.TrackQuery
-import com.manikdev.spotify.module.catalog.SearchFilter
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.modules.SourceModules
+import com.mochyy.mochymusic.module.TrackQuery
+import com.mochyy.mochymusic.module.catalog.SearchFilter
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.modules.SourceModules
 import com.manikdev.spotify.playback.ProviderSwitch
 import com.manikdev.spotify.playback.ProviderSwitchState
 import com.manikdev.spotify.ui.component.RemoteFocus

@@ -7,11 +7,11 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import com.manikdev.spotify.R
 import com.manikdev.spotify.importer.account.AccountService
-import com.manikdev.spotify.module.AccountState
-import com.manikdev.spotify.module.SurModule
-import com.manikdev.spotify.module.ServiceHeaders
-import com.manikdev.spotify.module.ServiceIds
-import com.manikdev.spotify.modules.security.ModuleUrlGuard
+import com.mochyy.mochymusic.module.AccountState
+import com.mochyy.mochymusic.module.SurModule
+import com.mochyy.mochymusic.module.ServiceHeaders
+import com.mochyy.mochymusic.module.ServiceIds
+import com.mochyy.mochymusic.modules.security.ModuleUrlGuard
 import com.manikdev.spotify.ui.component.PopupSheetState
 import com.manikdev.spotify.ui.screens.settings.importsync.CaptureWebContent
 import com.manikdev.spotify.ui.screens.settings.importsync.onSignInTick

@@ -8,8 +8,8 @@ import androidx.media3.common.util.UnstableApi
 import androidx.media3.datasource.BaseDataSource
 import androidx.media3.datasource.DataSource
 import androidx.media3.datasource.DataSpec
-import com.manikdev.spotify.modules.security.ModuleNetworkAccess
-import com.manikdev.spotify.modules.security.ModuleUrlGuard
+import com.mochyy.mochymusic.modules.security.ModuleNetworkAccess
+import com.mochyy.mochymusic.modules.security.ModuleUrlGuard
 import com.manikdev.spotify.utils.LanHttpClient
 import java.io.IOException
 import java.net.InetAddress

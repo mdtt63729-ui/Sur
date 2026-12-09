@@ -2,7 +2,7 @@
 
 package com.manikdev.spotify.viewmodels
 
-import com.manikdev.spotify.modules.graph.AppRoutes
+import com.mochyy.mochymusic.modules.graph.AppRoutes
 
 import android.content.Context
 import com.manikdev.spotify.backend.CatalogBackend
@@ -16,17 +16,17 @@ import com.manikdev.spotify.importer.ImportSource
 import com.manikdev.spotify.importer.TrackMatcher
 import com.manikdev.spotify.importer.toImportedTrack
 import com.manikdev.spotify.models.ArtistGroup
-import com.manikdev.spotify.module.IntegrationAlbum
-import com.manikdev.spotify.module.IntegrationArtist
-import com.manikdev.spotify.module.IntegrationCapability
-import com.manikdev.spotify.module.IntegrationTrack
-import com.manikdev.spotify.module.ServiceIds
-import com.manikdev.spotify.module.ServiceIntegrationModule
-import com.manikdev.spotify.module.catalog.CatalogAlbumRef
-import com.manikdev.spotify.module.catalog.CatalogArtistRef
-import com.manikdev.spotify.module.catalog.HomePage
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.filterExplicit
+import com.mochyy.mochymusic.module.IntegrationAlbum
+import com.mochyy.mochymusic.module.IntegrationArtist
+import com.mochyy.mochymusic.module.IntegrationCapability
+import com.mochyy.mochymusic.module.IntegrationTrack
+import com.mochyy.mochymusic.module.ServiceIds
+import com.mochyy.mochymusic.module.ServiceIntegrationModule
+import com.mochyy.mochymusic.module.catalog.CatalogAlbumRef
+import com.mochyy.mochymusic.module.catalog.CatalogArtistRef
+import com.mochyy.mochymusic.module.catalog.HomePage
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.filterExplicit
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll
 import kotlinx.coroutines.coroutineScope

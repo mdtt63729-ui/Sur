@@ -39,8 +39,8 @@ import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import com.manikdev.spotify.LocalPlayerConnection
 import com.manikdev.spotify.R
-import com.manikdev.spotify.modules.skin.QueueTap
-import com.manikdev.spotify.modules.skin.SkinBlock
+import com.mochyy.mochymusic.modules.skin.QueueTap
+import com.mochyy.mochymusic.modules.skin.SkinBlock
 import com.manikdev.spotify.ui.player.models.QueueItemData
 import com.manikdev.spotify.ui.player.models.QueueState
 import com.manikdev.spotify.utils.makeTimeString

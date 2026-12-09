@@ -34,7 +34,7 @@ import androidx.media3.exoplayer.offline.Download
 import androidx.media3.exoplayer.offline.DownloadRequest
 import androidx.media3.exoplayer.offline.DownloadService
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.SongItem
 import com.manikdev.spotify.LocalDatabase
 import com.manikdev.spotify.LocalDownloadUtil
 import com.manikdev.spotify.LocalPlayerConnection

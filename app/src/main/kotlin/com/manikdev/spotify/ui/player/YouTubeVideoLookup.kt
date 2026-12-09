@@ -14,9 +14,9 @@ import com.manikdev.spotify.LocalPlayerConnection
 import com.manikdev.spotify.backend.CatalogBackend
 import com.manikdev.spotify.constants.YtVideoBackgroundLyricsSyncKey
 import com.manikdev.spotify.db.entities.LyricsEntity.Companion.LYRICS_NOT_FOUND
-import com.manikdev.spotify.module.catalog.SearchFilter
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.WatchEndpoint
+import com.mochyy.mochymusic.module.catalog.SearchFilter
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.WatchEndpoint
 import com.manikdev.spotify.songedit.SongEdits
 import com.manikdev.spotify.utils.VideoStreams
 import com.manikdev.spotify.utils.rememberPreference

@@ -39,13 +39,13 @@ import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.NavController
 import com.manikdev.spotify.R
-import com.manikdev.spotify.modules.ModuleCategories
-import com.manikdev.spotify.modules.ModuleCategory
-import com.manikdev.spotify.modules.ModuleEntry
-import com.manikdev.spotify.modules.ModuleOrigin
-import com.manikdev.spotify.modules.ModuleSubcategory
-import com.manikdev.spotify.modules.graph.SlotCandidates
-import com.manikdev.spotify.modules.pack.InstalledPackInfo
+import com.mochyy.mochymusic.modules.ModuleCategories
+import com.mochyy.mochymusic.modules.ModuleCategory
+import com.mochyy.mochymusic.modules.ModuleEntry
+import com.mochyy.mochymusic.modules.ModuleOrigin
+import com.mochyy.mochymusic.modules.ModuleSubcategory
+import com.mochyy.mochymusic.modules.graph.SlotCandidates
+import com.mochyy.mochymusic.modules.pack.InstalledPackInfo
 import com.manikdev.spotify.ui.component.ActionPromptDialog
 import com.manikdev.spotify.ui.component.AppSwitch
 import com.manikdev.spotify.ui.component.LocalZoomOutOverlayState
@@ -229,7 +229,7 @@ private fun ProviderRow(entry: ModuleEntry, onClick: () -> Unit) {
         ModuleLogo(entry.id, entry.module.info.name, size = 28, art = entry.icon)
         Spacer(Modifier.width(10.dp))
         Text(entry.module.info.name, fontFamily = InterFontFamily, fontSize = 14.sp, color = androidx.compose.ui.graphics.Color.White, modifier = Modifier.weight(1f))
-        FlairRow(com.manikdev.spotify.modules.ModuleFlairs.of(entry).take(1), small = true)
+        FlairRow(com.mochyy.mochymusic.modules.ModuleFlairs.of(entry).take(1), small = true)
     }
 }
 

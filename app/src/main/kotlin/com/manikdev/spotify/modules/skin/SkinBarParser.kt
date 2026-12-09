@@ -1,9 +1,9 @@
 // turns a manifest's "bar" into a nav bar: its tabs, sizes, colours, marker, shader and animations, every number kept in range and settings always reachable
 
-package com.manikdev.spotify.modules.skin
+package com.mochyy.mochymusic.modules.skin
 
 import androidx.compose.ui.unit.dp
-import com.manikdev.spotify.modules.security.SafeModuleRoutes
+import com.mochyy.mochymusic.modules.security.SafeModuleRoutes
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject

@@ -45,9 +45,9 @@ import com.manikdev.spotify.ui.screens.library.LibraryGridArtwork
 import com.manikdev.spotify.ui.screens.search.SearchColors
 import com.manikdev.spotify.ui.theme.RoundedCornerShape
 import com.manikdev.spotify.utils.makeTimeString
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.WatchEndpoint.Companion.MUSIC_VIDEO_TYPE_ATV
-import com.manikdev.spotify.module.catalog.WatchEndpoint.Companion.MUSIC_VIDEO_TYPE_OMV
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.WatchEndpoint.Companion.MUSIC_VIDEO_TYPE_ATV
+import com.mochyy.mochymusic.module.catalog.WatchEndpoint.Companion.MUSIC_VIDEO_TYPE_OMV
 import kotlinx.coroutines.launch
 import kotlin.math.abs
 import kotlin.math.roundToInt

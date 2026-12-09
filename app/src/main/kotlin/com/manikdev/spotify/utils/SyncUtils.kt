@@ -40,11 +40,11 @@ import com.manikdev.spotify.importer.SyncUndo
 import com.manikdev.spotify.importer.YouTubeLikesMemory
 import com.manikdev.spotify.importer.YouTubePlaylistMirror
 import com.manikdev.spotify.models.toMediaMetadata
-import com.manikdev.spotify.module.catalog.AlbumItem
-import com.manikdev.spotify.module.catalog.ArtistItem
-import com.manikdev.spotify.module.catalog.PlaylistItem
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.parseCookieString
+import com.mochyy.mochymusic.module.catalog.AlbumItem
+import com.mochyy.mochymusic.module.catalog.ArtistItem
+import com.mochyy.mochymusic.module.catalog.PlaylistItem
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.parseCookieString
 import com.manikdev.spotify.playlistcover.PlaylistCoverStore
 import com.manikdev.spotify.scrobble.Scrobbler
 import dagger.hilt.android.qualifiers.ApplicationContext

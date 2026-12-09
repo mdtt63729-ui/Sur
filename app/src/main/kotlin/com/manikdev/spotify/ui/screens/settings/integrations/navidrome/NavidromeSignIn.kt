@@ -36,7 +36,7 @@ import androidx.navigation.NavController
 import com.manikdev.spotify.R
 import com.manikdev.spotify.constants.AllowHttpKey
 import com.manikdev.spotify.constants.AllowLocalNetworkKey
-import com.manikdev.spotify.module.AccountState
+import com.mochyy.mochymusic.module.AccountState
 import com.manikdev.spotify.ui.screens.settings.SecuritySettingsRoute
 import com.manikdev.spotify.ui.screens.settings.integrations.discord.DiscordCard
 import com.manikdev.spotify.ui.screens.settings.integrations.discord.DiscordCardTitle

@@ -41,7 +41,7 @@ import androidx.compose.ui.unit.TextUnitType
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.SongItem
 import com.manikdev.spotify.LocalDatabase
 import com.manikdev.spotify.R
 import com.manikdev.spotify.constants.AddToPlaylistSortDescendingKey
@@ -244,11 +244,11 @@ fun AddToPlaylistDialogOnline(
 
                                 coroutineScope.launch {
                                     try {
-                                        CatalogBackend.search(query, com.manikdev.spotify.module.catalog.SearchFilter.FILTER_SONG)
+                                        CatalogBackend.search(query, com.mochyy.mochymusic.module.catalog.SearchFilter.FILTER_SONG)
                                             .onSuccess { result ->
                                                 val items = result.items.distinctBy { it.id }
                                                 if (items.isNotEmpty()) {
-                                                    viewStateMap[com.manikdev.spotify.module.catalog.SearchFilter.FILTER_SONG.value] =
+                                                    viewStateMap[com.mochyy.mochymusic.module.catalog.SearchFilter.FILTER_SONG.value] =
                                                         ItemsPage(items, result.continuation)
                                                     val itemsPage = viewStateMap.entries.firstOrNull()?.value
                                                     val firstSong = itemsPage?.items?.firstOrNull() as? SongItem
@@ -311,11 +311,11 @@ fun AddToPlaylistDialogOnline(
 
                                 coroutineScope.launch {
                                     try {
-                                        CatalogBackend.search(query, com.manikdev.spotify.module.catalog.SearchFilter.FILTER_SONG)
+                                        CatalogBackend.search(query, com.mochyy.mochymusic.module.catalog.SearchFilter.FILTER_SONG)
                                             .onSuccess { result ->
                                                 val items = result.items.distinctBy { it.id }
                                                 if (items.isNotEmpty()) {
-                                                    viewStateMap[com.manikdev.spotify.module.catalog.SearchFilter.FILTER_SONG.value] =
+                                                    viewStateMap[com.mochyy.mochymusic.module.catalog.SearchFilter.FILTER_SONG.value] =
                                                         ItemsPage(items, result.continuation)
                                                     val itemsPage = viewStateMap.entries.firstOrNull()?.value
                                                     val firstSong = itemsPage?.items?.firstOrNull() as? SongItem

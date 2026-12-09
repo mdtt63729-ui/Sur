@@ -2,9 +2,9 @@
 
 package com.manikdev.spotify.utils
 
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.CatalogItem
-import com.manikdev.spotify.module.catalog.ArtistSection
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.CatalogItem
+import com.mochyy.mochymusic.module.catalog.ArtistSection
 import kotlinx.serialization.Serializable
 
 /** the kinds of video row YouTube's own Home feed sends */

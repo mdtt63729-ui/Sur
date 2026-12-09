@@ -5,11 +5,11 @@ package com.manikdev.spotify.car
 import android.content.Context
 import androidx.media3.common.MediaItem
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.AlbumItem
-import com.manikdev.spotify.module.catalog.PlaylistItem
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.WatchEndpoint
-import com.manikdev.spotify.module.catalog.CatalogItem
+import com.mochyy.mochymusic.module.catalog.AlbumItem
+import com.mochyy.mochymusic.module.catalog.PlaylistItem
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.WatchEndpoint
+import com.mochyy.mochymusic.module.catalog.CatalogItem
 import com.manikdev.spotify.constants.HideVideoSongsKey
 import com.manikdev.spotify.constants.SongSortType
 import com.manikdev.spotify.db.MusicDatabase

@@ -87,7 +87,7 @@ class SecretPreferences(private val raw: DataStore<Preferences>) : DataStore<Pre
                     if (key != VisitorDataKey && plain.isNotBlank()) active += plain
                 }
             }
-            com.manikdev.spotify.modules.security.SecretGuard.register("settings", *active.toTypedArray())
+            com.mochyy.mochymusic.modules.security.SecretGuard.register("settings", *active.toTypedArray())
             return out.toPreferences()
         }
 

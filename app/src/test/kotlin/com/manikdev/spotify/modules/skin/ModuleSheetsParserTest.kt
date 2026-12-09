@@ -1,7 +1,7 @@
-package com.manikdev.spotify.modules.skin
+package com.mochyy.mochymusic.modules.skin
 
 import androidx.compose.ui.unit.dp
-import com.manikdev.spotify.modules.web.WebModuleManifest
+import com.mochyy.mochymusic.modules.web.WebModuleManifest
 import com.manikdev.spotify.ui.player.info.SongAbout
 import com.manikdev.spotify.ui.player.styles.SkinSongInfo
 import org.junit.Assert.assertEquals

@@ -4,9 +4,9 @@ import com.manikdev.spotify.importer.ImportedTrack
 import com.manikdev.spotify.importer.obj
 import com.manikdev.spotify.importer.string
 import com.manikdev.spotify.importer.toImportedTrack
-import com.manikdev.spotify.module.AccountState
-import com.manikdev.spotify.module.IntegrationPlaylist
-import com.manikdev.spotify.module.ServiceIntegrationModule
+import com.mochyy.mochymusic.module.AccountState
+import com.mochyy.mochymusic.module.IntegrationPlaylist
+import com.mochyy.mochymusic.module.ServiceIntegrationModule
 import kotlinx.serialization.json.JsonObject
 import kotlinx.serialization.json.JsonPrimitive
 import kotlinx.serialization.json.booleanOrNull

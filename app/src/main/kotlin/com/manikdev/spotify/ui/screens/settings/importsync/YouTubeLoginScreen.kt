@@ -37,8 +37,8 @@ import com.manikdev.spotify.constants.InnerTubeCookieKey
 import com.manikdev.spotify.constants.VisitorDataKey
 import com.manikdev.spotify.utils.dataStore
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.AccountInfo
-import com.manikdev.spotify.module.catalog.parseCookieString
+import com.mochyy.mochymusic.module.catalog.AccountInfo
+import com.mochyy.mochymusic.module.catalog.parseCookieString
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext

@@ -20,7 +20,7 @@ import com.manikdev.spotify.constants.InnerTubeCookieKey
 import com.manikdev.spotify.constants.YtSyncNewPlaylistsKey
 import com.manikdev.spotify.db.entities.PlaylistEntity
 import com.manikdev.spotify.extensions.isSyncEnabled
-import com.manikdev.spotify.module.catalog.parseCookieString
+import com.mochyy.mochymusic.module.catalog.parseCookieString
 import com.manikdev.spotify.playlistcover.CoverChoice
 import com.manikdev.spotify.playlistcover.PlaylistCoverStyle
 import com.manikdev.spotify.playlistcover.PlaylistCovers

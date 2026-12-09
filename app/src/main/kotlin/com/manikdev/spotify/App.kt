@@ -20,8 +20,8 @@ import coil3.request.CachePolicy
 import coil3.request.allowHardware
 import coil3.request.crossfade
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.CatalogLocale
-import com.manikdev.spotify.module.catalog.IpVersion
+import com.mochyy.mochymusic.module.catalog.CatalogLocale
+import com.mochyy.mochymusic.module.catalog.IpVersion
 import com.manikdev.spotify.constants.*
 import com.manikdev.spotify.di.ApplicationScope
 import com.manikdev.spotify.i18n.AppLanguage
@@ -73,7 +73,7 @@ class App : Application(), SingletonImageLoader.Factory {
 
     override fun onCreate() {
         // the pack sandbox is a locked process with no files, so none of Sur's start-up can run in it
-        if (com.manikdev.spotify.modules.pack.sandbox.PackSandbox.isSandboxProcess()) return
+        if (com.mochyy.mochymusic.modules.pack.sandbox.PackSandbox.isSandboxProcess()) return
         // init random-key vault first so transfer restore and settings can use it right away
         com.manikdev.spotify.utils.SecretVault.init(this)
         com.manikdev.spotify.importer.transfer.TransferRestore.applyPending(this)

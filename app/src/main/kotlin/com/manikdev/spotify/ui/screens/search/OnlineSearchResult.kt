@@ -70,22 +70,22 @@ import androidx.navigation.NavController
 import coil3.compose.AsyncImage
 import com.manikdev.spotify.backend.CatalogBackend
 import com.manikdev.spotify.backend.ServiceLinkResolver
-import com.manikdev.spotify.module.IntegrationAlbum
-import com.manikdev.spotify.module.IntegrationArtist
-import com.manikdev.spotify.module.IntegrationPlaylist
-import com.manikdev.spotify.module.IntegrationSearchResult
-import com.manikdev.spotify.module.IntegrationTrack
-import com.manikdev.spotify.module.catalog.SearchFilter.Companion.FILTER_ALBUM
-import com.manikdev.spotify.module.catalog.SearchFilter.Companion.FILTER_ARTIST
-import com.manikdev.spotify.module.catalog.SearchFilter.Companion.FILTER_COMMUNITY_PLAYLIST
-import com.manikdev.spotify.module.catalog.SearchFilter.Companion.FILTER_FEATURED_PLAYLIST
-import com.manikdev.spotify.module.catalog.SearchFilter.Companion.FILTER_SONG
-import com.manikdev.spotify.module.catalog.SearchFilter.Companion.FILTER_VIDEO
-import com.manikdev.spotify.module.catalog.AlbumItem
-import com.manikdev.spotify.module.catalog.ArtistItem
-import com.manikdev.spotify.module.catalog.PlaylistItem
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.CatalogItem
+import com.mochyy.mochymusic.module.IntegrationAlbum
+import com.mochyy.mochymusic.module.IntegrationArtist
+import com.mochyy.mochymusic.module.IntegrationPlaylist
+import com.mochyy.mochymusic.module.IntegrationSearchResult
+import com.mochyy.mochymusic.module.IntegrationTrack
+import com.mochyy.mochymusic.module.catalog.SearchFilter.Companion.FILTER_ALBUM
+import com.mochyy.mochymusic.module.catalog.SearchFilter.Companion.FILTER_ARTIST
+import com.mochyy.mochymusic.module.catalog.SearchFilter.Companion.FILTER_COMMUNITY_PLAYLIST
+import com.mochyy.mochymusic.module.catalog.SearchFilter.Companion.FILTER_FEATURED_PLAYLIST
+import com.mochyy.mochymusic.module.catalog.SearchFilter.Companion.FILTER_SONG
+import com.mochyy.mochymusic.module.catalog.SearchFilter.Companion.FILTER_VIDEO
+import com.mochyy.mochymusic.module.catalog.AlbumItem
+import com.mochyy.mochymusic.module.catalog.ArtistItem
+import com.mochyy.mochymusic.module.catalog.PlaylistItem
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.CatalogItem
 import com.manikdev.spotify.LocalDatabase
 import com.manikdev.spotify.LocalPlayerAwareWindowInsets
 import com.manikdev.spotify.LocalPlayerConnection
@@ -1256,7 +1256,7 @@ private fun ServiceSearchMetaRow(
 @Composable
 private fun SearchHeaderRows(
     viewModel: OnlineSearchViewModel,
-    categories: List<Pair<Int, com.manikdev.spotify.module.catalog.SearchFilter?>>,
+    categories: List<Pair<Int, com.mochyy.mochymusic.module.catalog.SearchFilter?>>,
     selectedIndex: Int,
 ) {
     androidx.compose.foundation.layout.Column(verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(8.dp)) {

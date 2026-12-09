@@ -96,8 +96,8 @@ fun AudioLabScreen(
     androidx.compose.runtime.LaunchedEffect(Unit) { viewModel.sources.refresh() }
     // whichever provider plays first sets what "quality" means
     val firstProvider = order.firstOrNull { id ->
-        if (id == com.manikdev.spotify.modules.SourceModules.YouTubeId) youTubeOn
-        else modules.any { it.module.info.id == id && it.enabled && it.account is com.manikdev.spotify.module.AccountState.SignedIn }
+        if (id == com.mochyy.mochymusic.modules.SourceModules.YouTubeId) youTubeOn
+        else modules.any { it.module.info.id == id && it.enabled && it.account is com.mochyy.mochymusic.module.AccountState.SignedIn }
     }
     val (mode) = rememberEnumPreference(CrossmixModeKey, defaultValue = DefaultTransitionMode)
 
@@ -213,9 +213,9 @@ private fun equalizerStatus(eq: EqSettings, userPresets: Map<String, String>): S
 
 @Composable
 private fun qualityName(q: AudioQuality, firstProvider: String?): String = when (firstProvider) {
-    com.manikdev.spotify.module.monochrome.MonochromeModule.Id -> stringResource(R.string.lab_quality_monochrome)
-    com.manikdev.spotify.module.ServiceIds.APPLE_MUSIC -> stringResource(R.string.lab_quality_apple_music)
-    com.manikdev.spotify.module.ServiceIds.NAVIDROME -> "Navidrome · Lossless"
+    com.mochyy.mochymusic.module.monochrome.MonochromeModule.Id -> stringResource(R.string.lab_quality_monochrome)
+    com.mochyy.mochymusic.module.ServiceIds.APPLE_MUSIC -> stringResource(R.string.lab_quality_apple_music)
+    com.mochyy.mochymusic.module.ServiceIds.NAVIDROME -> "Navidrome · Lossless"
     else -> stringResource(
         R.string.lab_quality_youtube,
         stringResource(
@@ -382,9 +382,9 @@ private fun BoxScope.FxSketch(active: Boolean) {
 @Composable
 private fun BoxScope.QualitySketch(quality: AudioQuality, firstProvider: String?) {
     val fine = when {
-        firstProvider == com.manikdev.spotify.module.monochrome.MonochromeModule.Id -> 1f
-        firstProvider == com.manikdev.spotify.module.ServiceIds.NAVIDROME -> 1f
-        firstProvider == com.manikdev.spotify.module.ServiceIds.APPLE_MUSIC -> 0.65f
+        firstProvider == com.mochyy.mochymusic.module.monochrome.MonochromeModule.Id -> 1f
+        firstProvider == com.mochyy.mochymusic.module.ServiceIds.NAVIDROME -> 1f
+        firstProvider == com.mochyy.mochymusic.module.ServiceIds.APPLE_MUSIC -> 0.65f
         quality == AudioQuality.LOW -> 0f
         quality == AudioQuality.MEDIUM -> 0.35f
         else -> 0.65f

@@ -1,7 +1,7 @@
 package com.manikdev.spotify.ui.player.video
 
-import com.manikdev.spotify.module.catalog.BackendVideoFormat
-import com.manikdev.spotify.module.catalog.BackendVideoStreams
+import com.mochyy.mochymusic.module.catalog.BackendVideoFormat
+import com.mochyy.mochymusic.module.catalog.BackendVideoStreams
 import com.manikdev.spotify.ui.player.videoCropTransform
 import com.manikdev.spotify.utils.VideoStreams
 import com.manikdev.spotify.utils.VideoTrack

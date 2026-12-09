@@ -1,6 +1,6 @@
 // keeps module shaders, routes, settings and callers inside strict boundaries so no look or page can ever hijack accounts, secrets or freeze the gpu
 
-package com.manikdev.spotify.modules.security
+package com.mochyy.mochymusic.modules.security
 
 import androidx.datastore.preferences.core.Preferences
 import com.manikdev.spotify.constants.AlbumsFromLikedSongsKey

@@ -1,6 +1,6 @@
 // reads a lyrics block's "style": "custom": the words, where the sung line rests, the three poses, how lines move and come in, the sweep and its shaders, every number kept in range
 
-package com.manikdev.spotify.modules.skin
+package com.mochyy.mochymusic.modules.skin
 
 import androidx.compose.animation.core.FastOutSlowInEasing
 import androidx.compose.ui.text.font.FontWeight

@@ -14,10 +14,10 @@ import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Rect
 import androidx.compose.ui.unit.IntSize
 import androidx.compose.ui.util.lerp
-import com.manikdev.spotify.modules.graph.GraphRules
-import com.manikdev.spotify.modules.graph.GraphWire
-import com.manikdev.spotify.modules.graph.Slot
-import com.manikdev.spotify.modules.graph.SplitNodes
+import com.mochyy.mochymusic.modules.graph.GraphRules
+import com.mochyy.mochymusic.modules.graph.GraphWire
+import com.mochyy.mochymusic.modules.graph.Slot
+import com.mochyy.mochymusic.modules.graph.SplitNodes
 
 /** a cable being dragged out of a port: either from an output toward [snap] input, or from an input ([fromInput]) back to its compatible output */
 internal data class WireDrag(

@@ -3,8 +3,8 @@
 package com.manikdev.spotify.lyrics
 
 import android.content.Context
-import com.manikdev.spotify.module.LyricsModule
-import com.manikdev.spotify.module.TrackQuery
+import com.mochyy.mochymusic.module.LyricsModule
+import com.mochyy.mochymusic.module.TrackQuery
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 

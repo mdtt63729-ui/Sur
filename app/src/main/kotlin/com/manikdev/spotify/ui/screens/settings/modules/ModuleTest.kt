@@ -46,17 +46,17 @@ import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import com.manikdev.spotify.LocalPlayerConnection
 import com.manikdev.spotify.R
-import com.manikdev.spotify.module.AccountState
-import com.manikdev.spotify.module.DiagnosticStep
-import com.manikdev.spotify.module.TrackQuery
+import com.mochyy.mochymusic.module.AccountState
+import com.mochyy.mochymusic.module.DiagnosticStep
+import com.mochyy.mochymusic.module.TrackQuery
 import com.manikdev.spotify.ui.theme.CircleShape
 import com.manikdev.spotify.ui.theme.RoundedCornerShape
 import com.manikdev.spotify.utils.youtubeIdOrNull
-import com.manikdev.spotify.modules.ModuleEntry
+import com.mochyy.mochymusic.modules.ModuleEntry
 import com.manikdev.spotify.playback.queues.YouTubeQueue
 import com.manikdev.spotify.ui.theme.InterFontFamily
 import com.manikdev.spotify.viewmodels.ModulesViewModel
-import com.manikdev.spotify.module.catalog.WatchEndpoint
+import com.mochyy.mochymusic.module.catalog.WatchEndpoint
 
 /** a song the test can run with: what the module is asked for, and what the row shows */
 private class TestSong(val id: String?, val track: TrackQuery, val cover: String?, val subtitle: String)

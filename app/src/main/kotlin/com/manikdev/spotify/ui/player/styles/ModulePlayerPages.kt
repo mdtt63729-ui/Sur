@@ -26,10 +26,10 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import com.manikdev.spotify.constants.PlayerStyle
-import com.manikdev.spotify.modules.skin.ActiveSkin
-import com.manikdev.spotify.modules.skin.ModuleStyle
-import com.manikdev.spotify.modules.skin.SkinBackground
-import com.manikdev.spotify.modules.skin.SkinPlayer
+import com.mochyy.mochymusic.modules.skin.ActiveSkin
+import com.mochyy.mochymusic.modules.skin.ModuleStyle
+import com.mochyy.mochymusic.modules.skin.SkinBackground
+import com.mochyy.mochymusic.modules.skin.SkinPlayer
 import com.manikdev.spotify.ui.theme.LookTheme
 import com.manikdev.spotify.ui.theme.applyLookTransition
 import com.manikdev.spotify.ui.utils.stableStatusBarsPadding

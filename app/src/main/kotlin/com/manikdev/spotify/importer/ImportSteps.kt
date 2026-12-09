@@ -15,7 +15,7 @@ import com.manikdev.spotify.models.toMediaMetadata
 import com.manikdev.spotify.utils.dataStore
 import com.manikdev.spotify.utils.get
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.SongItem
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.async
 import kotlinx.coroutines.awaitAll

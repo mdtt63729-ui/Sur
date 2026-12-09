@@ -55,8 +55,8 @@ import androidx.lifecycle.SavedStateHandle
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.manikdev.spotify.backend.CatalogBackend
-import com.manikdev.spotify.module.catalog.SongItem
-import com.manikdev.spotify.module.catalog.SearchSummary
+import com.mochyy.mochymusic.module.catalog.SongItem
+import com.mochyy.mochymusic.module.catalog.SearchSummary
 import com.manikdev.spotify.R
 import com.manikdev.spotify.db.MusicDatabase
 import com.manikdev.spotify.db.entities.SearchHistory

@@ -144,18 +144,18 @@
 }
 
 # Module store native signing bridge
--keep class com.manikdev.spotify.modules.browser.StoreSignature { *; }
--keepclassmembers class com.manikdev.spotify.modules.browser.StoreSignature {
+-keep class com.mochyy.mochymusic.modules.browser.StoreSignature { *; }
+-keepclassmembers class com.mochyy.mochymusic.modules.browser.StoreSignature {
     native <methods>;
 }
 
 ## Modules from a zip and compiled .surpck packs
 # a pack's code reaches Sur through the bridge and serializable catalog/pack wire types
--keep class com.manikdev.spotify.module.bridge.shared.** { *; }
--keep class com.manikdev.spotify.module.catalog.** { *; }
--keep class com.manikdev.spotify.module.CatalogSessionConfig { *; }
--keep class com.manikdev.spotify.module.Integration** { *; }
--keep class com.manikdev.spotify.module.ResolvedLinkResult { *; }
+-keep class com.mochyy.mochymusic.module.bridge.shared.** { *; }
+-keep class com.mochyy.mochymusic.module.catalog.** { *; }
+-keep class com.mochyy.mochymusic.module.CatalogSessionConfig { *; }
+-keep class com.mochyy.mochymusic.module.Integration** { *; }
+-keep class com.mochyy.mochymusic.module.ResolvedLinkResult { *; }
 -keep class com.manikdev.spotify.importer.ServiceHistoryArchive$** { *; }
 -keep class com.manikdev.spotify.pack.** { *; }
 
