@@ -285,7 +285,7 @@ private fun CustomiseSectionContent(section: CustomiseSection, fontSectionState:
         }
         CustomiseSection.PLAYLIST -> {
             val (coverRadiusPx) = rememberPreference(ThumbnailCornerRadiusKey, defaultValue = 25f)
-            val (playlistStyle, onPlaylistStyleChange) = rememberEnumPreference(PlaylistStyleKey, defaultValue = PlaylistStyle.FLOW)
+            val (playlistStyle, onPlaylistStyleChange) = rememberEnumPreference(PlaylistStyleKey, defaultValue = PlaylistStyle.CLASSIC)
             StylePagerSection(
                 category = stringResource(R.string.customise_playlist_styles),
                 styles = PlaylistStyle.entries,
@@ -298,7 +298,7 @@ private fun CustomiseSectionContent(section: CustomiseSection, fontSectionState:
         CustomiseSection.PLAYER -> PlayerSection()
         CustomiseSection.HOME -> {
             val (coverRadiusPx) = rememberPreference(ThumbnailCornerRadiusKey, defaultValue = 25f)
-            val (homeStyle, onHomeStyleChange) = rememberEnumPreference(HomeStyleKey, defaultValue = HomeStyle.SUR)
+            val (homeStyle, onHomeStyleChange) = rememberEnumPreference(HomeStyleKey, defaultValue = HomeStyle.LISTEN_NOW)
             StylePagerSection(
                 category = stringResource(R.string.customise_home_styles),
                 styles = HomeStyle.entries,
@@ -536,7 +536,7 @@ private fun ActionOptionBadge(action: SongSwipeAction) {
 // the open player's own gestures, out of the box only its top strip and its cover close it with a swipe down so a crooked swipe over the controls cant throw it away, and this brings back closing it from anywhere for those who'd rather not reach for the top of a tall phone
 @Composable
 private fun PlayerGestureCard() {
-    val (anywhere, setAnywhere) = rememberPreference(PlayerSwipeDownAnywhereKey, defaultValue = false)
+    val (anywhere, setAnywhere) = rememberPreference(PlayerSwipeDownAnywhereKey, defaultValue = true)
     val (follows, setFollows) = rememberPreference(PlayerSwipeUpFollowsKey, defaultValue = true)
     LabCard(padding = CardPadding) {
         Text(

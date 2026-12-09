@@ -204,7 +204,7 @@ private fun MovesThePlayhead(session: SongShareSession) {
 // the lyrics page's look, read here once so the card's lyrics and the exports use the same one
 @Composable
 private fun ReadLyricsLook(session: SongShareSession) {
-    val (motionStyle) = rememberEnumPreference(LyricsMotionStyleKey, defaultValue = LyricsMotionStyle.MOTION)
+    val (motionStyle) = rememberEnumPreference(LyricsMotionStyleKey, defaultValue = LyricsMotionStyle.LEGACY)
     val (highBloom) = rememberPreference(LyricsHighBloomKey, defaultValue = true)
     val (lineBlur) = rememberPreference(ElementBlurKey, defaultValue = true)
     LaunchedEffect(motionStyle, highBloom, lineBlur) {

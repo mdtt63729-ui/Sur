@@ -182,7 +182,7 @@ internal fun rememberVideoLyrics(): VideoLyrics {
 
 @Composable
 internal fun rememberVideoLyricLook(): VideoLyricLook {
-    val (motion) = rememberEnumPreference(LyricsMotionStyleKey, defaultValue = LyricsMotionStyle.MOTION)
+    val (motion) = rememberEnumPreference(LyricsMotionStyleKey, defaultValue = LyricsMotionStyle.LEGACY)
     val (highBloom) = rememberPreference(LyricsHighBloomKey, defaultValue = true)
     val (blurAllowed) = rememberPreference(com.manikdev.spotify.constants.ElementBlurKey, defaultValue = true)
     val status by LyricsTranslationHelper.status.collectAsState()

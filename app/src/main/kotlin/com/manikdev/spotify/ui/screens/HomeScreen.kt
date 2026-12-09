@@ -504,7 +504,7 @@ private val HomeTopBarRise = 16.dp
 // home before the player service is up, the top bar, hero and bones in exactly the same places so the swap to the real thing can't be seen
 @Composable
 private fun HomeShell() {
-    val homeStyle by rememberEnumPreference(HomeStyleKey, defaultValue = HomeStyle.SUR)
+    val homeStyle by rememberEnumPreference(HomeStyleKey, defaultValue = HomeStyle.LISTEN_NOW)
     val profilePicUri by rememberPreference(ProfilePicUriKey, "")
     val profileImageUrl = profilePicUri
         .takeIf { it.isNotBlank() }
@@ -726,7 +726,7 @@ fun HomeScreen(
     val startListeningGridState = rememberTrackGridState()
     val quickPicksLazyGridState = rememberTrackGridState()
     val forgottenFavoritesLazyGridState = rememberTrackGridState()
-    val homeStyle by rememberEnumPreference(HomeStyleKey, defaultValue = HomeStyle.SUR)
+    val homeStyle by rememberEnumPreference(HomeStyleKey, defaultValue = HomeStyle.LISTEN_NOW)
 
     val startListeningSongs = remember(keepListening, recentHistorySongs, mostPlayedSongsForHome, forgottenFavorites) {
         buildList<Song> {

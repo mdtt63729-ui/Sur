@@ -229,7 +229,7 @@ internal fun AnimationSection(modifier: Modifier = Modifier) {
 // the four lyric styles to swipe through, each singing on its card as it really would, with the readings and the translation they're drawn with under them
 @Composable
 internal fun LyricsStyleSection(modifier: Modifier = Modifier) {
-    val (style, onStyle) = rememberEnumPreference(LyricsMotionStyleKey, defaultValue = LyricsMotionStyle.MOTION)
+    val (style, onStyle) = rememberEnumPreference(LyricsMotionStyleKey, defaultValue = LyricsMotionStyle.LEGACY)
     val names = LyricsMotionStyle.entries.associateWith { stringResource(lyricStyleNameRes(it)) }
     Column(modifier.fillMaxWidth()) {
         StylePagerSection(

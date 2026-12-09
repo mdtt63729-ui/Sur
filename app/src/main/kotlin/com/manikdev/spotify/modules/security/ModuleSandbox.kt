@@ -335,12 +335,12 @@ internal object SafeAppSettings {
         ),
         Choice(
             "homestyle", "customisation", "Home style", "Top layout of the Home tab", HomeStyleKey,
-            default = HomeStyle.SUR.name,
+            default = HomeStyle.LISTEN_NOW.name,
             options = HomeStyle.entries.map { it.name to it.displayName },
         ),
         Choice(
             "playliststyle", "customisation", "Playlist style", "Header layout for playlists and albums", PlaylistStyleKey,
-            default = PlaylistStyle.FLOW.name,
+            default = PlaylistStyle.CLASSIC.name,
             options = PlaylistStyle.entries.map { it.name to it.displayName },
         ),
         Slider("coverrounding", "customisation", "Cover rounding", "Corner radius on album art", ThumbnailCornerRadiusKey, default = 16f, min = 0f, max = 45f, step = 1f, unit = "dp"),

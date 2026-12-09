@@ -204,7 +204,7 @@ internal fun MiniLyricsTicker(
         }.distinctUntilChanged()
     }.collectAsState(initial = tickerSlot(lines, positionProvider()))
 
-    val (motionStyle) = rememberEnumPreference(LyricsMotionStyleKey, defaultValue = LyricsMotionStyle.MOTION)
+    val (motionStyle) = rememberEnumPreference(LyricsMotionStyleKey, defaultValue = LyricsMotionStyle.LEGACY)
     val waveEnabled = motionStyle.shaded
     val (highBloom) = rememberPreference(LyricsHighBloomKey, defaultValue = true)
 
