@@ -54,6 +54,7 @@ import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.NavController
 import com.manikdev.spotify.R
+import com.manikdev.spotify.modules.browser.ModuleFeed
 import com.manikdev.spotify.modules.ModuleCategories
 import com.manikdev.spotify.modules.ModuleCategory
 import com.manikdev.spotify.ui.component.LocalZoomOutOverlayState
@@ -119,17 +120,20 @@ fun ModulesScreen(navController: NavController, viewModel: ModulesViewModel = hi
                 letterSpacing = (-0.03).em, color = Color.White,
                 modifier = Modifier.padding(top = 10.dp, bottom = 8.dp),
             )
-            WideHubCard(
-                title = stringResource(R.string.settings_module_store),
-                leading = {
-                    Image(
-                        rememberResourcePainter(R.drawable.sur_box), null,
-                        contentScale = ContentScale.Fit,
-                        modifier = Modifier.size(66.dp),
-                    )
-                },
-                onClick = { navController.navigate(ModuleBrowserRoute) },
-            )
+            // only when this build has a store to open: a fork has no feed, so the tile would lead to a dead end
+            if (ModuleFeed.FeedUrl.isNotBlank()) {
+                WideHubCard(
+                    title = stringResource(R.string.settings_module_store),
+                    leading = {
+                        Image(
+                            rememberResourcePainter(R.drawable.sur_box), null,
+                            contentScale = ContentScale.Fit,
+                            modifier = Modifier.size(66.dp),
+                        )
+                    },
+                    onClick = { navController.navigate(ModuleBrowserRoute) },
+                )
+            }
             HubShelves.chunked(columns).forEach { row ->
                 Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     row.forEach { category ->

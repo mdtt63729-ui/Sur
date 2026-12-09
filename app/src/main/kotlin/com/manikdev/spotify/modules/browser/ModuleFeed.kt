@@ -404,7 +404,9 @@ class ModuleFeed @Inject constructor(
 
     companion object {
         // the worker's address (see the sur-module-feed project); blank makes the browser say it isn't set up
-        const val FeedUrl = "https://feed.mochy.fun"
+        // blank on purpose: the feed only answers builds carrying the official key and signature, so a fork
+        // would just be shown the "you're using a fork" wall. blank switches the store off instead.
+        const val FeedUrl = ""
         // Discord OAuth2 callback is registered on the workers.dev host; /login shares the same worker and session store
         const val LoginUrl = "https://mochy-module-feed.mochyy.workers.dev"
         // public r2 host for store icons and pictures so image loads skip the worker
