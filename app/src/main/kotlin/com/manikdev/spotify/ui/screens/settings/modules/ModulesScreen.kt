@@ -120,20 +120,25 @@ fun ModulesScreen(navController: NavController, viewModel: ModulesViewModel = hi
                 letterSpacing = (-0.03).em, color = Color.White,
                 modifier = Modifier.padding(top = 10.dp, bottom = 8.dp),
             )
-            // only when this build has a store to open: a fork has no feed, so the tile would lead to a dead end
-            if (ModuleFeed.FeedUrl.isNotBlank()) {
-                WideHubCard(
-                    title = stringResource(R.string.settings_module_store),
-                    leading = {
-                        Image(
-                            rememberResourcePainter(R.drawable.sur_box), null,
-                            contentScale = ContentScale.Fit,
-                            modifier = Modifier.size(66.dp),
-                        )
-                    },
-                    onClick = { navController.navigate(ModuleBrowserRoute) },
-                )
-            }
+            WideHubCard(
+                title = stringResource(R.string.settings_module_store),
+                leading = {
+                    Image(
+                        rememberResourcePainter(R.drawable.sur_box), null,
+                        contentScale = ContentScale.Fit,
+                        modifier = Modifier.size(66.dp),
+                    )
+                },
+                onClick = {
+                    if (ModuleFeed.FeedUrl.isNotBlank()) {
+                        navController.navigate(ModuleBrowserRoute)
+                    } else {
+                        // no store in this build yet: say coming soon rather than open a dead end
+                        val label = context.getString(R.string.settings_module_store)
+                        navController.navigate("coming_soon/" + android.net.Uri.encode(label))
+                    }
+                },
+            )
             HubShelves.chunked(columns).forEach { row ->
                 Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
                     row.forEach { category ->
