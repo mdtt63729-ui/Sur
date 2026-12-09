@@ -274,8 +274,16 @@ class ModuleRegistry @Inject constructor(
     // Sur essentials comes inside the app, so it goes in on the first start without anyone picking it
     private fun preinstall() {
         runCatching {
-            val prepared = PreinstalledPacks.due(context, prefs) ?: return
-            if (installPack(prepared) != null) PreinstalledPacks.markChecked(context, prefs) else prepared.stagedFile.delete()
+            // one at a time: each check stages into the same folder, so the next one wipes the last
+            var allIn = true
+            for (path in PreinstalledPacks.assetPaths()) {
+                val prepared = PreinstalledPacks.due(context, prefs, path) ?: continue
+                if (installPack(prepared) == null) {
+                    prepared.stagedFile.delete()
+                    allIn = false
+                }
+            }
+            if (allIn) PreinstalledPacks.markChecked(context, prefs)
         }.onFailure { Timber.w(it, "Couldn't put the preinstalled pack in") }
     }
 
