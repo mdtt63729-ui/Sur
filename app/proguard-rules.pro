@@ -144,8 +144,8 @@
 }
 
 # Module store native signing bridge
--keep class com.mochyy.mochymusic.modules.browser.StoreSignature { *; }
--keepclassmembers class com.mochyy.mochymusic.modules.browser.StoreSignature {
+-keep class com.manikdev.spotify.modules.browser.StoreSignature { *; }
+-keepclassmembers class com.manikdev.spotify.modules.browser.StoreSignature {
     native <methods>;
 }
 

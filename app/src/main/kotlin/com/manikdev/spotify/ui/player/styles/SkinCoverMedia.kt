@@ -31,8 +31,8 @@ import com.manikdev.spotify.constants.CanvasThumbnailAnimationKey
 import com.manikdev.spotify.constants.CanvasWifiOnlyKey
 import com.manikdev.spotify.constants.DisableVideoAutoplayKey
 import com.manikdev.spotify.constants.PlayVideoBackgroundKey
-import com.mochyy.mochymusic.modules.skin.CoverMedia
-import com.mochyy.mochymusic.modules.skin.ModuleSkin
+import com.manikdev.spotify.modules.skin.CoverMedia
+import com.manikdev.spotify.modules.skin.ModuleSkin
 import com.manikdev.spotify.ui.player.CanvasArtworkPlaybackCache
 import com.manikdev.spotify.ui.player.CanvasArtworkPlayer
 import com.manikdev.spotify.ui.player.SongVideo

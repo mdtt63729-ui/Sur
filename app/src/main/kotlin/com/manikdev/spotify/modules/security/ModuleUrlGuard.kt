@@ -1,4 +1,4 @@
-package com.mochyy.mochymusic.modules.security
+package com.manikdev.spotify.modules.security
 
 import com.mochyy.mochymusic.module.HttpRequest
 import com.mochyy.mochymusic.module.HttpResponse

@@ -1,6 +1,6 @@
 // how big a module's player, bar, page or lyrics are drawn: fitted to the screen from the width it was made for, times its own scale or a setting's (docs/wiki, scaling)
 
-package com.mochyy.mochymusic.modules.skin
+package com.manikdev.spotify.modules.skin
 
 import androidx.compose.runtime.Immutable
 import kotlinx.serialization.json.JsonElement

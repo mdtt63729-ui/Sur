@@ -662,7 +662,7 @@ class HomeViewModel @Inject constructor(
     private suspend fun loadLocalDataPhase() {
         val hideVideoSongs = context.dataStore.get(HideVideoSongsKey, false)
         // your picks hang off home in app manager; unplugged, the rows picked from your listening stay empty
-        val picksOn = com.mochyy.mochymusic.modules.graph.AppRoutes.isLive(com.mochyy.mochymusic.modules.graph.Slot.Picks)
+        val picksOn = com.manikdev.spotify.modules.graph.AppRoutes.isLive(com.manikdev.spotify.modules.graph.Slot.Picks)
 
         if (picksOn) getQuickPicks() else quickPicks.value = emptyList()
         loadRecentlyPlayed()
@@ -994,7 +994,7 @@ class HomeViewModel @Inject constructor(
                 loadNetworkDataPhase()
             } else {
                 // home unplugged or without the catalog in its stack: an earlier feed shown from the cache goes too
-                if (!offlineMode && com.mochyy.mochymusic.modules.graph.AppRoutes.plan.value.compiled) clearOnlineHomeForProviderSwitch()
+                if (!offlineMode && com.manikdev.spotify.modules.graph.AppRoutes.plan.value.compiled) clearOnlineHomeForProviderSwitch()
                 if (starterSongs.value == null) starterSongs.value = emptyList()
             }
             if (!offlineMode) loadExtraServiceShelves()
@@ -1007,12 +1007,12 @@ class HomeViewModel @Inject constructor(
 
     // the catalog's own home only loads while it's in the app graph's home stack; unplugged, home keeps to your library
     private fun homeUsesCatalog(): Boolean =
-        com.mochyy.mochymusic.modules.graph.AppRoutes.sources(com.mochyy.mochymusic.modules.graph.Slot.Home)
-            .contains(com.mochyy.mochymusic.modules.graph.SlotItems.Catalog)
+        com.manikdev.spotify.modules.graph.AppRoutes.sources(com.manikdev.spotify.modules.graph.Slot.Home)
+            .contains(com.manikdev.spotify.modules.graph.SlotItems.Catalog)
 
     // services further down the home stack add their shelves under the main feed, each row labelled with the service
     private suspend fun loadExtraServiceShelves() {
-        val extras = com.mochyy.mochymusic.modules.graph.AppRoutes.extraHomeServices()
+        val extras = com.manikdev.spotify.modules.graph.AppRoutes.extraHomeServices()
         if (extras.isEmpty()) return
         val hideExplicit = context.dataStore.get(HideExplicitKey, false)
         val hideAi = hidesAi()
@@ -1365,11 +1365,11 @@ class HomeViewModel @Inject constructor(
             // the home stack in app manager changed, or a service signed in or out: home swaps at once, no restart
             var seenInitial = false
             var lastStack: List<String> = emptyList()
-            combine(com.mochyy.mochymusic.modules.graph.AppRoutes.plan, ServiceIntegrationBackend.stateVersion) { _, ver -> ver }.collect { _ ->
+            combine(com.manikdev.spotify.modules.graph.AppRoutes.plan, ServiceIntegrationBackend.stateVersion) { _, ver -> ver }.collect { _ ->
                 val nextName = ServiceHomeProvider.activeHomeModule()?.info?.name
                 // your picks being plugged in or out counts as a change to home's stack
-                val picks = if (com.mochyy.mochymusic.modules.graph.AppRoutes.isLive(com.mochyy.mochymusic.modules.graph.Slot.Picks)) listOf("picks") else emptyList()
-                val stack = com.mochyy.mochymusic.modules.graph.AppRoutes.sources(com.mochyy.mochymusic.modules.graph.Slot.Home) + picks
+                val picks = if (com.manikdev.spotify.modules.graph.AppRoutes.isLive(com.manikdev.spotify.modules.graph.Slot.Picks)) listOf("picks") else emptyList()
+                val stack = com.manikdev.spotify.modules.graph.AppRoutes.sources(com.manikdev.spotify.modules.graph.Slot.Home) + picks
                 if (!seenInitial) {
                     seenInitial = true
                     activeHomeServiceName.value = nextName

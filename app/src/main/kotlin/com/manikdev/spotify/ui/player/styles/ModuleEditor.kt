@@ -37,8 +37,8 @@ import androidx.compose.ui.layout.onGloballyPositioned
 import androidx.compose.ui.layout.onPlaced
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.unit.dp
-import com.mochyy.mochymusic.modules.skin.SkinEditPart
-import com.mochyy.mochymusic.modules.web.FieldRange
+import com.manikdev.spotify.modules.skin.SkinEditPart
+import com.manikdev.spotify.modules.web.FieldRange
 import com.manikdev.spotify.ui.player.studio.PartTileInk
 import com.manikdev.spotify.ui.player.studio.drawTileOutline
 import kotlin.math.abs

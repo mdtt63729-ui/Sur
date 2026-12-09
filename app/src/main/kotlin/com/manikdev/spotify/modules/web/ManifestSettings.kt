@@ -1,10 +1,10 @@
 // a link or zip module's settings while it runs: the fields its page shows, what people picked, and the look and glass those picks bring
 
-package com.mochyy.mochymusic.modules.web
+package com.manikdev.spotify.modules.web
 
 import com.mochyy.mochymusic.module.ModuleField
-import com.mochyy.mochymusic.modules.security.ModuleUrlGuard
-import com.mochyy.mochymusic.modules.skin.SkinGlass
+import com.manikdev.spotify.modules.security.ModuleUrlGuard
+import com.manikdev.spotify.modules.skin.SkinGlass
 import java.io.File
 
 internal class ManifestSettings(manifest: WebModuleManifest, skip: Set<String> = emptySet()) {

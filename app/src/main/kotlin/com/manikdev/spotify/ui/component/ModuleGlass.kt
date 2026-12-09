@@ -28,7 +28,7 @@ import androidx.compose.ui.layout.positionInWindow
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.unit.dp
 import com.manikdev.spotify.constants.BlurQuality
-import com.mochyy.mochymusic.modules.skin.ActiveGlass
+import com.manikdev.spotify.modules.skin.ActiveGlass
 import kotlin.math.ceil
 
 /** the effect a bar last built from a glass, kept while nothing it depends on changes */

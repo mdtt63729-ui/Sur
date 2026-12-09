@@ -23,10 +23,10 @@ import androidx.compose.ui.graphics.ShaderBrush
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.toArgb
 import com.manikdev.spotify.LocalPlayerConnection
-import com.mochyy.mochymusic.modules.skin.ActiveSkin
-import com.mochyy.mochymusic.modules.skin.SkinBlock
-import com.mochyy.mochymusic.modules.skin.SkinProgram
-import com.mochyy.mochymusic.modules.skin.SkinShaderSource
+import com.manikdev.spotify.modules.skin.ActiveSkin
+import com.manikdev.spotify.modules.skin.SkinBlock
+import com.manikdev.spotify.modules.skin.SkinProgram
+import com.manikdev.spotify.modules.skin.SkinShaderSource
 import com.manikdev.spotify.ui.component.FallbackGlShaderBox
 import com.manikdev.spotify.ui.component.TranspiledAgsl
 import com.manikdev.spotify.ui.component.asAgslPaintShader

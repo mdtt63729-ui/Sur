@@ -1,4 +1,4 @@
-package com.mochyy.mochymusic.modules.security
+package com.manikdev.spotify.modules.security
 
 import java.io.ByteArrayInputStream
 import java.io.ByteArrayOutputStream

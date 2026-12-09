@@ -24,12 +24,12 @@ import com.mochyy.mochymusic.module.ServerListModule
 import com.mochyy.mochymusic.module.ServerProblem
 import com.mochyy.mochymusic.module.StreamDrm
 import com.mochyy.mochymusic.module.TrackQuery
-import com.mochyy.mochymusic.modules.CatalogModule
-import com.mochyy.mochymusic.modules.ModuleCatalog
-import com.mochyy.mochymusic.modules.ModuleRegistry
-import com.mochyy.mochymusic.modules.SourceModules
-import com.mochyy.mochymusic.modules.pack.PackModules
-import com.mochyy.mochymusic.modules.pack.PreparedPack
+import com.manikdev.spotify.modules.CatalogModule
+import com.manikdev.spotify.modules.ModuleCatalog
+import com.manikdev.spotify.modules.ModuleRegistry
+import com.manikdev.spotify.modules.SourceModules
+import com.manikdev.spotify.modules.pack.PackModules
+import com.manikdev.spotify.modules.pack.PreparedPack
 import com.manikdev.spotify.pack.PackModuleEntry
 import com.manikdev.spotify.backend.CatalogBackend
 import com.mochyy.mochymusic.module.catalog.SongItem
@@ -243,14 +243,14 @@ class ModulesViewModel @Inject constructor(
         data class Added(val names: List<String>) : ItemsOutcome
         data class AddedAsModule(val name: String) : ItemsOutcome
         data class Problem(val problem: ItemProblem) : ItemsOutcome
-        data class Blocked(val name: String, val scan: com.mochyy.mochymusic.modules.security.ScriptScanResult) : ItemsOutcome
+        data class Blocked(val name: String, val scan: com.manikdev.spotify.modules.security.ScriptScanResult) : ItemsOutcome
     }
 
     internal data class PreparedItemsZip(
         val fileName: String,
         val bytes: ByteArray,
         val uri: android.net.Uri,
-        val scan: com.mochyy.mochymusic.modules.security.ScriptScanResult,
+        val scan: com.manikdev.spotify.modules.security.ScriptScanResult,
     )
 
     fun loadItems(id: String) {
@@ -263,12 +263,12 @@ class ModulesViewModel @Inject constructor(
         if (bytes.size > MaxItemsZipBytes) {
             return@withContext Result.failure(IllegalArgumentException(ItemProblem.TooBig.name))
         }
-        val scan = com.mochyy.mochymusic.modules.security.ScriptSecurityScanner.scanBytes(name, bytes)
+        val scan = com.manikdev.spotify.modules.security.ScriptSecurityScanner.scanBytes(name, bytes)
         Result.success(PreparedItemsZip(name, bytes, uri, scan))
     }
 
     internal suspend fun commitItemsZip(id: String, prepared: PreparedItemsZip): ItemsOutcome {
-        if (prepared.scan.verdict == com.mochyy.mochymusic.modules.security.ScriptVerdict.Blocked) {
+        if (prepared.scan.verdict == com.manikdev.spotify.modules.security.ScriptVerdict.Blocked) {
             return ItemsOutcome.Blocked(prepared.fileName, prepared.scan)
         }
         val module = registry.module(id) as? ItemListModule ?: return ItemsOutcome.Problem(ItemProblem.NothingFound)
@@ -286,12 +286,12 @@ class ModulesViewModel @Inject constructor(
         return commitItemsZip(id, prepared)
     }
 
-    internal fun scanItemsLink(link: String): com.mochyy.mochymusic.modules.security.ScriptScanResult =
-        com.mochyy.mochymusic.modules.security.ScriptSecurityScanner.scanLink(link)
+    internal fun scanItemsLink(link: String): com.manikdev.spotify.modules.security.ScriptScanResult =
+        com.manikdev.spotify.modules.security.ScriptSecurityScanner.scanLink(link)
 
     suspend fun addItemsLink(id: String, link: String): ItemsOutcome {
         val scan = scanItemsLink(link)
-        if (scan.verdict == com.mochyy.mochymusic.modules.security.ScriptVerdict.Blocked) {
+        if (scan.verdict == com.manikdev.spotify.modules.security.ScriptVerdict.Blocked) {
             return ItemsOutcome.Blocked(link.trim(), scan)
         }
         val module = registry.module(id) as? ItemListModule ?: return ItemsOutcome.Problem(ItemProblem.NothingFound)
@@ -443,8 +443,8 @@ class ModulesViewModel @Inject constructor(
     }
 
     /** a module's skin (its player, font and pages), when it brings one */
-    fun skinOf(id: String): com.mochyy.mochymusic.modules.skin.ModuleSkin? =
-        (registry.module(id) as? com.mochyy.mochymusic.modules.skin.SkinSource)?.skin
+    fun skinOf(id: String): com.manikdev.spotify.modules.skin.ModuleSkin? =
+        (registry.module(id) as? com.manikdev.spotify.modules.skin.SkinSource)?.skin
 
     fun remove(id: String) {
         registry.remove(id)
@@ -555,7 +555,7 @@ class ModulesViewModel @Inject constructor(
     // plays the stream in a throwaway muted player until two seconds have been decoded, the whole path playback takes with the playlist, segments, drm sessions and the decoder and nothing faked
     @androidx.annotation.OptIn(UnstableApi::class)
     private suspend fun checkPlayback(id: String, stream: com.mochyy.mochymusic.module.SourceStream): String {
-        val safe = com.mochyy.mochymusic.modules.security.ModuleUrlGuard.sanitizeStream(stream, registry.reachOf(id))
+        val safe = com.manikdev.spotify.modules.security.ModuleUrlGuard.sanitizeStream(stream, registry.reachOf(id))
             ?: throw java.io.IOException("Blocked unsafe stream URL")
         val drm = safe.drm as? StreamDrm.Widevine
         // http plus inline data: playlists (apple music hands its stream over as one), so a module still can't make exoplayer open file:// or content://; plain http on the home network goes over the lan client like playback's

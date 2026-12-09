@@ -1,6 +1,6 @@
 // a look module's own nav bar: its tabs, their pictures and words, what lights the picked one, its own shader and how it moves (docs/wiki, your own nav bar)
 
-package com.mochyy.mochymusic.modules.skin
+package com.manikdev.spotify.modules.skin
 
 import androidx.compose.runtime.Immutable
 import androidx.compose.ui.unit.Dp

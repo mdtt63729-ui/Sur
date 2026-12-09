@@ -573,7 +573,7 @@ fun NavGraphBuilder.navigationBuilder(
     ) { entry ->
         com.manikdev.spotify.ui.screens.settings.modules.ModuleCategoryScreen(
             navController = navController,
-            category = com.mochyy.mochymusic.modules.ModuleCategory.fromWire(entry.arguments?.getString("id")) ?: com.mochyy.mochymusic.modules.ModuleCategory.Sources,
+            category = com.manikdev.spotify.modules.ModuleCategory.fromWire(entry.arguments?.getString("id")) ?: com.manikdev.spotify.modules.ModuleCategory.Sources,
         )
     }
     // the node editor, opened on one slot's node when a setting sent us here
@@ -583,7 +583,7 @@ fun NavGraphBuilder.navigationBuilder(
     ) { entry ->
         com.manikdev.spotify.ui.screens.settings.appmanager.AppManagerScreen(
             navController = navController,
-            focus = com.mochyy.mochymusic.modules.graph.Slot.fromWire(entry.arguments?.getString("focus")),
+            focus = com.manikdev.spotify.modules.graph.Slot.fromWire(entry.arguments?.getString("focus")),
         )
     }
     // a module's card grows into its store page like a playlist's cover, and the store recedes behind it
@@ -598,8 +598,8 @@ fun NavGraphBuilder.navigationBuilder(
         val browser = remember(entry) { navController.getBackStackEntry(com.manikdev.spotify.ui.screens.settings.modules.ModuleBrowserRoute) }
         com.manikdev.spotify.ui.screens.settings.modules.ModuleChartScreen(
             navController = navController,
-            chart = com.mochyy.mochymusic.modules.browser.StoreChart.fromWire(entry.arguments?.getString("chart"))
-                ?: com.mochyy.mochymusic.modules.browser.StoreChart.Popular,
+            chart = com.manikdev.spotify.modules.browser.StoreChart.fromWire(entry.arguments?.getString("chart"))
+                ?: com.manikdev.spotify.modules.browser.StoreChart.Popular,
             viewModel = hiltViewModel(browser),
         )
     }

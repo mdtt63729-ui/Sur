@@ -38,8 +38,8 @@ import com.manikdev.spotify.utils.get
 import com.manikdev.spotify.utils.reportException
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
-import com.mochyy.mochymusic.modules.graph.AppRoutes
-import com.mochyy.mochymusic.modules.graph.SlotItems
+import com.manikdev.spotify.modules.graph.AppRoutes
+import com.manikdev.spotify.modules.graph.SlotItems
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.async

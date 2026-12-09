@@ -11,8 +11,8 @@ import com.manikdev.spotify.backend.CatalogBackend
 import com.mochyy.mochymusic.module.TrackQuery
 import com.mochyy.mochymusic.module.catalog.AlbumItem
 import com.mochyy.mochymusic.module.catalog.ArtistEditorial
-import com.mochyy.mochymusic.modules.graph.AppRoutes
-import com.mochyy.mochymusic.modules.graph.Slot
+import com.manikdev.spotify.modules.graph.AppRoutes
+import com.manikdev.spotify.modules.graph.Slot
 import com.mochyy.mochymusic.module.catalog.ArtistPage
 import com.mochyy.mochymusic.module.catalog.SongItem
 import com.mochyy.mochymusic.module.catalog.filterExplicit

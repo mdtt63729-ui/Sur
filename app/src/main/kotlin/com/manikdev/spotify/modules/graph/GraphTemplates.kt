@@ -1,6 +1,6 @@
 // ready-made setups for the app graph: Sur's default, local only, lossless first, lightweight, and one per installed pack
 
-package com.mochyy.mochymusic.modules.graph
+package com.manikdev.spotify.modules.graph
 
 object GraphTemplates {
     const val CustomId = "custom"

@@ -1,6 +1,6 @@
 // where songs play and download from: the provider order and the download order over youtube and the modules that add audio, and the walk down each
 
-package com.mochyy.mochymusic.modules
+package com.manikdev.spotify.modules
 
 import android.content.Context
 import androidx.core.content.edit
@@ -14,10 +14,10 @@ import com.mochyy.mochymusic.module.SourceStream
 import com.mochyy.mochymusic.module.StreamFormat
 import com.mochyy.mochymusic.module.TrackQuery
 import com.mochyy.mochymusic.module.monochrome.MonochromeModule
-import com.mochyy.mochymusic.modules.graph.AppRoutes
-import com.mochyy.mochymusic.modules.graph.ProviderStats
-import com.mochyy.mochymusic.modules.graph.Slot
-import com.mochyy.mochymusic.modules.security.ModuleUrlGuard
+import com.manikdev.spotify.modules.graph.AppRoutes
+import com.manikdev.spotify.modules.graph.ProviderStats
+import com.manikdev.spotify.modules.graph.Slot
+import com.manikdev.spotify.modules.security.ModuleUrlGuard
 import com.manikdev.spotify.utils.DataSaver
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.CancellationException
@@ -216,7 +216,7 @@ class SourceModules @Inject constructor(
     /** every module, whatever it adds; playback only looks at the ones that add audio */
     val entries: StateFlow<List<ModuleEntry>> = registry.entries
 
-    internal fun reachOf(id: String): com.mochyy.mochymusic.modules.security.ModuleUrlGuard.Reach = registry.reachOf(id)
+    internal fun reachOf(id: String): com.manikdev.spotify.modules.security.ModuleUrlGuard.Reach = registry.reachOf(id)
 
     /** a module songs can play from; null for youtube and for modules that only add lyrics or a look */
     fun module(id: String): SourceModule? =

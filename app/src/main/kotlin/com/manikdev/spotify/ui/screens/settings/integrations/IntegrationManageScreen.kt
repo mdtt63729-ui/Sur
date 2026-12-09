@@ -38,9 +38,9 @@ import com.manikdev.spotify.constants.NavidromeSyncHistoryKey
 import com.manikdev.spotify.constants.NavidromeSyncLikesKey
 import com.manikdev.spotify.constants.NavidromeSyncPlaylistsKey
 import com.mochyy.mochymusic.module.ServiceIds
-import com.mochyy.mochymusic.modules.graph.Slot
-import com.mochyy.mochymusic.modules.graph.SlotRows
-import com.mochyy.mochymusic.modules.graph.SlotView
+import com.manikdev.spotify.modules.graph.Slot
+import com.manikdev.spotify.modules.graph.SlotRows
+import com.manikdev.spotify.modules.graph.SlotView
 import com.manikdev.spotify.ui.component.AppSwitch
 import com.manikdev.spotify.ui.screens.settings.appmanager.GraphColors
 import com.manikdev.spotify.ui.screens.settings.appmanager.appManagerRoute

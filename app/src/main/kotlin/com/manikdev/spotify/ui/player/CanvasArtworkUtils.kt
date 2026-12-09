@@ -10,10 +10,10 @@ import com.manikdev.spotify.backend.CanvasBackend
 import com.manikdev.spotify.constants.CanvasOrder
 import com.manikdev.spotify.constants.CanvasOrderKey
 import com.manikdev.spotify.constants.CanvasSourcesKey
-import com.mochyy.mochymusic.modules.graph.AppRoutes
-import com.mochyy.mochymusic.modules.graph.GraphMigration
-import com.mochyy.mochymusic.modules.graph.Slot
-import com.mochyy.mochymusic.modules.graph.SlotItems
+import com.manikdev.spotify.modules.graph.AppRoutes
+import com.manikdev.spotify.modules.graph.GraphMigration
+import com.manikdev.spotify.modules.graph.Slot
+import com.manikdev.spotify.modules.graph.SlotItems
 import com.manikdev.spotify.constants.KeepCanvasesKey
 import com.manikdev.spotify.constants.SpotifyCanvasKey
 import com.manikdev.spotify.extensions.toEnum

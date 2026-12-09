@@ -1,6 +1,6 @@
 // what the app graph allows: which socket feeds which node, the three nodes that always stay, and the wires between them that can't be cut
 
-package com.mochyy.mochymusic.modules.graph
+package com.manikdev.spotify.modules.graph
 
 object GraphRules {
     const val UserId = "user"

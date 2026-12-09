@@ -5,7 +5,7 @@ package com.manikdev.spotify.utils
 import android.content.Context
 import android.os.Build
 import com.manikdev.spotify.BuildConfig
-import com.mochyy.mochymusic.modules.security.SecretGuard
+import com.manikdev.spotify.modules.security.SecretGuard
 import timber.log.Timber
 import java.io.PrintWriter
 import java.io.StringWriter

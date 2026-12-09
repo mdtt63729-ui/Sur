@@ -45,8 +45,8 @@ import com.manikdev.spotify.R
 import com.mochyy.mochymusic.module.FieldKind
 import com.mochyy.mochymusic.module.ModuleField
 import com.mochyy.mochymusic.module.StreamOption
-import com.mochyy.mochymusic.modules.ModuleEntry
-import com.mochyy.mochymusic.modules.web.FieldRange
+import com.manikdev.spotify.modules.ModuleEntry
+import com.manikdev.spotify.modules.web.FieldRange
 import com.manikdev.spotify.ui.component.AppSwitch
 import com.manikdev.spotify.ui.screens.audiolab.LabSlider
 import com.manikdev.spotify.ui.theme.InterFontFamily

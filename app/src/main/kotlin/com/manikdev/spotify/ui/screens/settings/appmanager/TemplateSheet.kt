@@ -29,9 +29,9 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.manikdev.spotify.R
-import com.mochyy.mochymusic.modules.graph.GraphCompiler
-import com.mochyy.mochymusic.modules.graph.GraphTemplate
-import com.mochyy.mochymusic.modules.graph.GraphTemplates
+import com.manikdev.spotify.modules.graph.GraphCompiler
+import com.manikdev.spotify.modules.graph.GraphTemplate
+import com.manikdev.spotify.modules.graph.GraphTemplates
 import com.manikdev.spotify.ui.component.PopupSheetHandle
 import com.manikdev.spotify.ui.component.PopupSheetState
 import com.manikdev.spotify.ui.component.SheetLabel

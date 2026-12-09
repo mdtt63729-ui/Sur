@@ -64,11 +64,11 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import com.manikdev.spotify.R
-import com.mochyy.mochymusic.modules.graph.GraphRules
-import com.mochyy.mochymusic.modules.graph.Slot
-import com.mochyy.mochymusic.modules.graph.SplitNodes
-import com.mochyy.mochymusic.modules.graph.SlotView
-import com.mochyy.mochymusic.modules.graph.StackRow
+import com.manikdev.spotify.modules.graph.GraphRules
+import com.manikdev.spotify.modules.graph.Slot
+import com.manikdev.spotify.modules.graph.SplitNodes
+import com.manikdev.spotify.modules.graph.SlotView
+import com.manikdev.spotify.modules.graph.StackRow
 import com.manikdev.spotify.ui.theme.CircleShape
 import com.manikdev.spotify.ui.theme.InterFontFamily
 import com.manikdev.spotify.ui.theme.RoundedCornerShape

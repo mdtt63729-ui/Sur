@@ -34,7 +34,7 @@ import com.manikdev.spotify.R
 import com.mochyy.mochymusic.module.ItemListModule
 import com.mochyy.mochymusic.module.ModuleItem
 import com.mochyy.mochymusic.module.ModuleServer
-import com.mochyy.mochymusic.modules.ModuleEntry
+import com.manikdev.spotify.modules.ModuleEntry
 import com.manikdev.spotify.ui.component.LocalZoomOutOverlayState
 import com.manikdev.spotify.ui.component.SwipeAction
 import com.manikdev.spotify.ui.component.SwipeActionsBox

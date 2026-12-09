@@ -1,6 +1,6 @@
 // a module added from a link: a service that answers search, stream, lyrics and song facts over plain http, no code of its own runs in Sur
 
-package com.mochyy.mochymusic.modules.web
+package com.manikdev.spotify.modules.web
 
 import android.content.res.Resources
 import com.manikdev.spotify.R
@@ -29,14 +29,14 @@ import com.mochyy.mochymusic.module.StreamOption
 import com.mochyy.mochymusic.module.TrackMatcher
 import com.mochyy.mochymusic.module.TrackMetadata
 import com.mochyy.mochymusic.module.TrackQuery
-import com.mochyy.mochymusic.modules.DeviceDecoders
-import com.mochyy.mochymusic.modules.security.ModuleNetworkAccess
-import com.mochyy.mochymusic.modules.security.ModuleUrlGuard
-import com.mochyy.mochymusic.modules.skin.ModuleSkin
-import com.mochyy.mochymusic.modules.skin.SkinGlass
-import com.mochyy.mochymusic.modules.skin.SkinParser
-import com.mochyy.mochymusic.modules.skin.SkinSource
-import com.mochyy.mochymusic.modules.skin.appliedLook
+import com.manikdev.spotify.modules.DeviceDecoders
+import com.manikdev.spotify.modules.security.ModuleNetworkAccess
+import com.manikdev.spotify.modules.security.ModuleUrlGuard
+import com.manikdev.spotify.modules.skin.ModuleSkin
+import com.manikdev.spotify.modules.skin.SkinGlass
+import com.manikdev.spotify.modules.skin.SkinParser
+import com.manikdev.spotify.modules.skin.SkinSource
+import com.manikdev.spotify.modules.skin.appliedLook
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonObject

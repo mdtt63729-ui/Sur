@@ -1,6 +1,6 @@
 // how often each provider in a slot was asked and how often it had an answer, so a stack can be sorted by what actually works on this phone
 
-package com.mochyy.mochymusic.modules.graph
+package com.manikdev.spotify.modules.graph
 
 import android.content.Context
 import androidx.core.content.edit

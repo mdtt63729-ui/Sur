@@ -33,11 +33,11 @@ import com.manikdev.spotify.R
 import com.mochyy.mochymusic.module.AccountState
 import com.mochyy.mochymusic.module.ItemListModule
 import com.mochyy.mochymusic.module.ModuleFeature
-import com.mochyy.mochymusic.modules.ModuleEntry
-import com.mochyy.mochymusic.modules.ModuleOrigin
-import com.mochyy.mochymusic.modules.SourceModules
-import com.mochyy.mochymusic.modules.skin.ActiveSkin
-import com.mochyy.mochymusic.modules.skin.SkinSource
+import com.manikdev.spotify.modules.ModuleEntry
+import com.manikdev.spotify.modules.ModuleOrigin
+import com.manikdev.spotify.modules.SourceModules
+import com.manikdev.spotify.modules.skin.ActiveSkin
+import com.manikdev.spotify.modules.skin.SkinSource
 import com.manikdev.spotify.ui.component.AppSwitch
 import com.manikdev.spotify.ui.theme.CircleShape
 import com.manikdev.spotify.ui.theme.InterFontFamily

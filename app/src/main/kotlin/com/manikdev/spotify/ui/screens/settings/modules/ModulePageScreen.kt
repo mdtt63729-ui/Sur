@@ -68,17 +68,17 @@ import com.manikdev.spotify.R
 import com.manikdev.spotify.db.entities.SpeedDialItem
 import com.manikdev.spotify.di.ModulesEntryPoint
 import com.manikdev.spotify.models.MediaMetadata
-import com.mochyy.mochymusic.modules.ModuleEntry
-import com.mochyy.mochymusic.modules.security.ModuleActionGuard
-import com.mochyy.mochymusic.modules.security.SafeModuleRoutes
-import com.mochyy.mochymusic.modules.skin.ActionTarget
-import com.mochyy.mochymusic.modules.skin.ButtonKind
-import com.mochyy.mochymusic.modules.skin.ModuleSkin
-import com.mochyy.mochymusic.modules.skin.PageBlock
-import com.mochyy.mochymusic.modules.skin.SheetKind
-import com.mochyy.mochymusic.modules.skin.SkinBlurDirection
-import com.mochyy.mochymusic.modules.skin.SkinPage
-import com.mochyy.mochymusic.modules.skin.StackAlign
+import com.manikdev.spotify.modules.ModuleEntry
+import com.manikdev.spotify.modules.security.ModuleActionGuard
+import com.manikdev.spotify.modules.security.SafeModuleRoutes
+import com.manikdev.spotify.modules.skin.ActionTarget
+import com.manikdev.spotify.modules.skin.ButtonKind
+import com.manikdev.spotify.modules.skin.ModuleSkin
+import com.manikdev.spotify.modules.skin.PageBlock
+import com.manikdev.spotify.modules.skin.SheetKind
+import com.manikdev.spotify.modules.skin.SkinBlurDirection
+import com.manikdev.spotify.modules.skin.SkinPage
+import com.manikdev.spotify.modules.skin.StackAlign
 import com.manikdev.spotify.playback.ExoDownloadService
 import com.manikdev.spotify.playback.queues.YouTubeQueue
 import com.manikdev.spotify.ui.component.BlurDirection
@@ -176,7 +176,7 @@ internal fun ModulePageSheetContent(
     }
     val entries by registry.entries.collectAsState()
     val entry = entries.firstOrNull { it.id == moduleId && it.enabled }
-    val skin = remember(entry) { (entry?.module as? com.mochyy.mochymusic.modules.skin.SkinSource)?.skin }
+    val skin = remember(entry) { (entry?.module as? com.manikdev.spotify.modules.skin.SkinSource)?.skin }
     val page = skin?.pages?.firstOrNull { it.id == pageId }
     if (entry == null || skin == null || page == null || navController == null) {
         Column(Modifier.fillMaxWidth().padding(20.dp)) {

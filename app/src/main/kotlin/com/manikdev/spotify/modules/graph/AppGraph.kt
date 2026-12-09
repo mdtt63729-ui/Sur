@@ -1,6 +1,6 @@
 // the app graph as it's saved: which nodes exist, how they're wired, and the stacks the graph owns; positions and templates live apart
 
-package com.mochyy.mochymusic.modules.graph
+package com.manikdev.spotify.modules.graph
 
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json

@@ -137,11 +137,11 @@ class CloudAccountStore @Inject constructor(
 
     private fun syncGuard(account: CloudAccount?) {
         if (account == null) {
-            com.mochyy.mochymusic.modules.security.SecretGuard.clear("cloud_backup")
-            com.mochyy.mochymusic.modules.security.SecretGuard.registerBlockedUrl("cloud_webdav", null)
+            com.manikdev.spotify.modules.security.SecretGuard.clear("cloud_backup")
+            com.manikdev.spotify.modules.security.SecretGuard.registerBlockedUrl("cloud_webdav", null)
         } else {
-            com.mochyy.mochymusic.modules.security.SecretGuard.register("cloud_backup", account.password, account.accessToken, account.refreshToken)
-            com.mochyy.mochymusic.modules.security.SecretGuard.registerBlockedUrl("cloud_webdav", account.serverUrl)
+            com.manikdev.spotify.modules.security.SecretGuard.register("cloud_backup", account.password, account.accessToken, account.refreshToken)
+            com.manikdev.spotify.modules.security.SecretGuard.registerBlockedUrl("cloud_webdav", account.serverUrl)
         }
     }
 

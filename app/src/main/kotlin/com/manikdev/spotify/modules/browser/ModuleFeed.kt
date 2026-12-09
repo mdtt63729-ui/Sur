@@ -1,6 +1,6 @@
 // the module browser's side of Sur's module feed: signing in with discord through it, the list of modules from Sur's bar, and their zips
 
-package com.mochyy.mochymusic.modules.browser
+package com.manikdev.spotify.modules.browser
 
 import android.content.Context
 import android.net.Uri
@@ -152,7 +152,7 @@ class ModuleFeed @Inject constructor(
         if (com.manikdev.spotify.utils.SecretVault.needsUpgrade(raw)) {
             prefs.edit { putString(SessionKey, com.manikdev.spotify.utils.SecretVault.seal(opened, com.manikdev.spotify.utils.SecretVault.ModuleFeedDomain)) }
         }
-        com.mochyy.mochymusic.modules.security.SecretGuard.register("module_feed", opened)
+        com.manikdev.spotify.modules.security.SecretGuard.register("module_feed", opened)
         return opened
     }
 
@@ -196,7 +196,7 @@ class ModuleFeed @Inject constructor(
         prefs.edit { remove(StateKey) }
         val session = redirect.getQueryParameter("session")?.takeIf { SessionPattern.matches(it) } ?: return false
         prefs.edit { putString(SessionKey, com.manikdev.spotify.utils.SecretVault.seal(session, com.manikdev.spotify.utils.SecretVault.ModuleFeedDomain)) }
-        com.mochyy.mochymusic.modules.security.SecretGuard.register("module_feed", session)
+        com.manikdev.spotify.modules.security.SecretGuard.register("module_feed", session)
         _session.value = session
         return true
     }
@@ -315,7 +315,7 @@ class ModuleFeed @Inject constructor(
     private fun forgetSession() {
         lastModules = null
         prefs.edit { remove(SessionKey) }
-        com.mochyy.mochymusic.modules.security.SecretGuard.clear("module_feed")
+        com.manikdev.spotify.modules.security.SecretGuard.clear("module_feed")
         _session.value = null
     }
 

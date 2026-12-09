@@ -6,7 +6,7 @@ import android.content.SharedPreferences
 import androidx.compose.runtime.Immutable
 import androidx.core.content.edit
 import com.manikdev.spotify.link.DeviceKind
-import com.mochyy.mochymusic.modules.security.SecretGuard
+import com.manikdev.spotify.modules.security.SecretGuard
 import com.manikdev.spotify.utils.SecretVault
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.booleanOrNull

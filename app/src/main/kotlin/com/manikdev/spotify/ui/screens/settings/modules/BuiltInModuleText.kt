@@ -8,8 +8,8 @@ import com.mochyy.mochymusic.module.ModuleChoice
 import com.mochyy.mochymusic.module.ServiceIds
 import com.mochyy.mochymusic.module.jiosaavn.JioSaavnModule
 import com.mochyy.mochymusic.module.monochrome.MonochromeModule
-import com.mochyy.mochymusic.modules.ModuleEntry
-import com.mochyy.mochymusic.modules.ModuleOrigin
+import com.manikdev.spotify.modules.ModuleEntry
+import com.manikdev.spotify.modules.ModuleOrigin
 import java.util.Locale
 
 // translated text for bundled and official service modules on screen only, their ids and saved picks stay the same

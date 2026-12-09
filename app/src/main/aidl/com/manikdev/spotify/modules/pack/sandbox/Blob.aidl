@@ -1,3 +1,3 @@
-package com.mochyy.mochymusic.modules.pack.sandbox;
+package com.manikdev.spotify.modules.pack.sandbox;
 
 parcelable Blob;

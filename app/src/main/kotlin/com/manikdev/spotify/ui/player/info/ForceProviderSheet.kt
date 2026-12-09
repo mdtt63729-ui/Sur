@@ -49,7 +49,7 @@ import com.manikdev.spotify.R
 import com.manikdev.spotify.constants.AudioQuality
 import com.manikdev.spotify.constants.AudioQualityKey
 import com.mochyy.mochymusic.module.StreamOption
-import com.mochyy.mochymusic.modules.SourceModules
+import com.manikdev.spotify.modules.SourceModules
 import com.manikdev.spotify.playback.ProviderSwitch
 import com.manikdev.spotify.playback.ProviderSwitchState
 import com.manikdev.spotify.ui.player.menu.LocalMenuSheetClose

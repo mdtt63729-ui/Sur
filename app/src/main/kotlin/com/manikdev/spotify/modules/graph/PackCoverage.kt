@@ -1,6 +1,6 @@
 // which slots an installed pack can fill, read off the capability bits in its header, so its row can say complete or partial
 
-package com.mochyy.mochymusic.modules.graph
+package com.manikdev.spotify.modules.graph
 
 import com.manikdev.spotify.pack.PackCapability
 

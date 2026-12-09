@@ -27,8 +27,8 @@ import com.materialkolor.PaletteStyle
 import com.materialkolor.dynamiccolor.ColorSpec
 import com.materialkolor.rememberDynamicColorScheme
 import com.materialkolor.score.Score
-import com.mochyy.mochymusic.modules.skin.ActiveSkin
-import com.mochyy.mochymusic.modules.skin.ActiveTheme
+import com.manikdev.spotify.modules.skin.ActiveSkin
+import com.manikdev.spotify.modules.skin.ActiveTheme
 import com.manikdev.spotify.ui.component.FlickerTap
 
 val DefaultThemeColor = Color(0xFF8E8E8E)

@@ -70,7 +70,7 @@ import com.manikdev.spotify.ui.component.SheetHandleRow
 import com.manikdev.spotify.ui.component.onChrome
 import com.manikdev.spotify.ui.component.rememberSheetGrabberBend
 import com.manikdev.spotify.ui.component.underSheetHandle
-import com.mochyy.mochymusic.modules.skin.ActiveSkin
+import com.manikdev.spotify.modules.skin.ActiveSkin
 
 val MenuSurface: Color get() = com.manikdev.spotify.ui.theme.LookTheme.cardFill(Color(0xFF0B0B0C))
 val MenuRowSurface: Color get() = com.manikdev.spotify.ui.theme.LookTheme.cardFill(Color(0xFF161619))

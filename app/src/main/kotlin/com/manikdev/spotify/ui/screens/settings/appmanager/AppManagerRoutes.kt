@@ -2,7 +2,7 @@
 
 package com.manikdev.spotify.ui.screens.settings.appmanager
 
-import com.mochyy.mochymusic.modules.graph.Slot
+import com.manikdev.spotify.modules.graph.Slot
 
 const val AppManagerRoute = "app_manager"
 const val AppManagerRoutePattern = "$AppManagerRoute?focus={focus}"

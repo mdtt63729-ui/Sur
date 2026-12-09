@@ -1,6 +1,6 @@
 // every module Sur has: built in, installed as its own app, added from a link or from a zip (a look, or code of its own), with each one's switch and choices
 
-package com.mochyy.mochymusic.modules
+package com.manikdev.spotify.modules
 
 import android.annotation.SuppressLint
 import android.content.Context
@@ -28,39 +28,39 @@ import com.mochyy.mochymusic.module.ModuleStorage
 import com.mochyy.mochymusic.module.bridge.BridgedModule
 import com.mochyy.mochymusic.module.jiosaavn.JioSaavnModule
 import com.mochyy.mochymusic.module.monochrome.MonochromeModule
-import com.mochyy.mochymusic.modules.code.CodeModules
-import com.mochyy.mochymusic.modules.code.CodeSkinModule
-import com.mochyy.mochymusic.modules.graph.AppGraphStore
-import com.mochyy.mochymusic.modules.graph.AppRoutes
-import com.mochyy.mochymusic.modules.graph.GraphCompiler
-import com.mochyy.mochymusic.modules.graph.GraphMigration
-import com.mochyy.mochymusic.modules.graph.RoutePlan
-import com.mochyy.mochymusic.modules.graph.RoutePublisher
-import com.mochyy.mochymusic.modules.graph.Slot
-import com.mochyy.mochymusic.modules.graph.SlotCandidates
-import com.mochyy.mochymusic.modules.local.LocalModule
-import com.mochyy.mochymusic.modules.pack.InstalledPackInfo
-import com.mochyy.mochymusic.modules.pack.SurPackManager
-import com.mochyy.mochymusic.modules.pack.PackCheckOutcome
-import com.mochyy.mochymusic.modules.pack.PreinstalledPacks
-import com.mochyy.mochymusic.modules.pack.PreparedPack
-import com.mochyy.mochymusic.modules.pack.sandbox.PackSandbox
-import com.mochyy.mochymusic.modules.security.ModuleSanitizer
-import com.mochyy.mochymusic.modules.security.ModuleNetworkAccess
-import com.mochyy.mochymusic.modules.security.ModuleUrlGuard
-import com.mochyy.mochymusic.modules.security.SecretGuard
-import com.mochyy.mochymusic.modules.skin.ActiveSkin
-import com.mochyy.mochymusic.modules.skin.LookValues
-import com.mochyy.mochymusic.modules.skin.ModuleMenu
-import com.mochyy.mochymusic.modules.skin.ModuleSkin
-import com.mochyy.mochymusic.modules.skin.SkinFiles
-import com.mochyy.mochymusic.modules.skin.SkinGlass
-import com.mochyy.mochymusic.modules.skin.SkinParts
-import com.mochyy.mochymusic.modules.skin.SkinSource
-import com.mochyy.mochymusic.modules.web.FieldRange
-import com.mochyy.mochymusic.modules.web.FieldRanges
-import com.mochyy.mochymusic.modules.web.WebModule
-import com.mochyy.mochymusic.modules.web.WebModuleManifest
+import com.manikdev.spotify.modules.code.CodeModules
+import com.manikdev.spotify.modules.code.CodeSkinModule
+import com.manikdev.spotify.modules.graph.AppGraphStore
+import com.manikdev.spotify.modules.graph.AppRoutes
+import com.manikdev.spotify.modules.graph.GraphCompiler
+import com.manikdev.spotify.modules.graph.GraphMigration
+import com.manikdev.spotify.modules.graph.RoutePlan
+import com.manikdev.spotify.modules.graph.RoutePublisher
+import com.manikdev.spotify.modules.graph.Slot
+import com.manikdev.spotify.modules.graph.SlotCandidates
+import com.manikdev.spotify.modules.local.LocalModule
+import com.manikdev.spotify.modules.pack.InstalledPackInfo
+import com.manikdev.spotify.modules.pack.SurPackManager
+import com.manikdev.spotify.modules.pack.PackCheckOutcome
+import com.manikdev.spotify.modules.pack.PreinstalledPacks
+import com.manikdev.spotify.modules.pack.PreparedPack
+import com.manikdev.spotify.modules.pack.sandbox.PackSandbox
+import com.manikdev.spotify.modules.security.ModuleSanitizer
+import com.manikdev.spotify.modules.security.ModuleNetworkAccess
+import com.manikdev.spotify.modules.security.ModuleUrlGuard
+import com.manikdev.spotify.modules.security.SecretGuard
+import com.manikdev.spotify.modules.skin.ActiveSkin
+import com.manikdev.spotify.modules.skin.LookValues
+import com.manikdev.spotify.modules.skin.ModuleMenu
+import com.manikdev.spotify.modules.skin.ModuleSkin
+import com.manikdev.spotify.modules.skin.SkinFiles
+import com.manikdev.spotify.modules.skin.SkinGlass
+import com.manikdev.spotify.modules.skin.SkinParts
+import com.manikdev.spotify.modules.skin.SkinSource
+import com.manikdev.spotify.modules.web.FieldRange
+import com.manikdev.spotify.modules.web.FieldRanges
+import com.manikdev.spotify.modules.web.WebModule
+import com.manikdev.spotify.modules.web.WebModuleManifest
 import com.manikdev.spotify.utils.SecretVault
 import com.manikdev.spotify.utils.dataStore
 import com.manikdev.spotify.utils.get
@@ -245,7 +245,7 @@ class ModuleRegistry @Inject constructor(
 
     init {
         // the hit rates the graph's smart sort reads, loaded before the first song asks anyone
-        com.mochyy.mochymusic.modules.graph.ProviderStats.load(context)
+        com.manikdev.spotify.modules.graph.ProviderStats.load(context)
         // the module player picked last time, kept here beside the switches
         ActiveSkin.restorePick(prefs.getString(PlayerPickKey, null).orEmpty())
         ActiveSkin.onPick = { key -> prefs.edit { putString(PlayerPickKey, key) } }

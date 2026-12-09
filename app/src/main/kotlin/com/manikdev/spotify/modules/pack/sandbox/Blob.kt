@@ -1,6 +1,6 @@
 // bytes crossing into or out of the pack sandbox: small ones ride inside the binder call, big ones go through a pipe so a large answer never hits binder's 1 mb limit
 
-package com.mochyy.mochymusic.modules.pack.sandbox
+package com.manikdev.spotify.modules.pack.sandbox
 
 import android.os.Parcel
 import android.os.ParcelFileDescriptor

@@ -54,8 +54,8 @@ import androidx.compose.ui.unit.sp
 import androidx.hilt.navigation.compose.hiltViewModel
 import androidx.navigation.NavController
 import com.manikdev.spotify.R
-import com.mochyy.mochymusic.modules.ModuleCategories
-import com.mochyy.mochymusic.modules.ModuleCategory
+import com.manikdev.spotify.modules.ModuleCategories
+import com.manikdev.spotify.modules.ModuleCategory
 import com.manikdev.spotify.ui.component.LocalZoomOutOverlayState
 import com.manikdev.spotify.ui.component.hubCard
 import com.manikdev.spotify.ui.component.rememberResourcePainter

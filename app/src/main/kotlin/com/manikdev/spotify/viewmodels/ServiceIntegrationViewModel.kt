@@ -33,8 +33,8 @@ import com.mochyy.mochymusic.module.IntegrationProfile
 import com.mochyy.mochymusic.module.IntegrationTrack
 import com.mochyy.mochymusic.module.ServiceIds
 import com.mochyy.mochymusic.module.ServiceIntegrationModule
-import com.mochyy.mochymusic.modules.ModuleRegistry
-import com.mochyy.mochymusic.modules.SourceModules
+import com.manikdev.spotify.modules.ModuleRegistry
+import com.manikdev.spotify.modules.SourceModules
 import com.manikdev.spotify.playback.PlayerConnection
 import com.manikdev.spotify.playback.queues.ListQueue
 import com.manikdev.spotify.playback.queues.YouTubeQueue

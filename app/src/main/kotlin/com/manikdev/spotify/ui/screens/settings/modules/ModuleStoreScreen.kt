@@ -2,7 +2,7 @@
 
 package com.manikdev.spotify.ui.screens.settings.modules
 
-import com.mochyy.mochymusic.modules.ModuleFlairs
+import com.manikdev.spotify.modules.ModuleFlairs
 import android.graphics.Shader
 import android.os.Build
 import androidx.compose.ui.draw.drawWithCache
@@ -78,10 +78,10 @@ import androidx.navigation.NavController
 import coil3.compose.AsyncImage
 import com.manikdev.spotify.LocalPlayerAwareWindowInsets
 import com.manikdev.spotify.R
-import com.mochyy.mochymusic.modules.browser.FeedInstall
-import com.mochyy.mochymusic.modules.browser.FeedModule
-import com.mochyy.mochymusic.modules.browser.FeedResult
-import com.mochyy.mochymusic.modules.browser.PackItem
+import com.manikdev.spotify.modules.browser.FeedInstall
+import com.manikdev.spotify.modules.browser.FeedModule
+import com.manikdev.spotify.modules.browser.FeedResult
+import com.manikdev.spotify.modules.browser.PackItem
 import com.manikdev.spotify.ui.component.ActionPromptDialog
 import com.manikdev.spotify.ui.component.DiscordFormattedText
 import com.manikdev.spotify.ui.component.containerTransformTarget

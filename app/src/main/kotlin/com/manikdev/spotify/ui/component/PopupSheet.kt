@@ -81,7 +81,7 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.Velocity
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.zIndex
-import com.mochyy.mochymusic.modules.skin.ActiveSkin
+import com.manikdev.spotify.modules.skin.ActiveSkin
 import com.manikdev.spotify.ui.player.menu.MenuRowSurface
 import com.manikdev.spotify.ui.player.menu.MenuSurface
 import com.manikdev.spotify.ui.player.menu.resolvedSheetRowSurface

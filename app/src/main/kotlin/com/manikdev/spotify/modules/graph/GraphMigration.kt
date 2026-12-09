@@ -1,6 +1,6 @@
 // the first app graph, built from the settings people already had, so nothing they set changes until they edit the graph
 
-package com.mochyy.mochymusic.modules.graph
+package com.manikdev.spotify.modules.graph
 
 import android.content.Context
 import androidx.datastore.preferences.core.Preferences

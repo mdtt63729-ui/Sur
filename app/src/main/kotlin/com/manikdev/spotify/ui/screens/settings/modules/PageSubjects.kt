@@ -19,7 +19,7 @@ import com.manikdev.spotify.db.entities.Album
 import com.manikdev.spotify.db.entities.Playlist
 import com.manikdev.spotify.models.MediaMetadata
 import com.manikdev.spotify.models.toMediaMetadata
-import com.mochyy.mochymusic.modules.security.SecretGuard
+import com.manikdev.spotify.modules.security.SecretGuard
 import com.manikdev.spotify.utils.ArtistHeader
 import com.manikdev.spotify.viewmodels.AlbumViewModel
 import com.manikdev.spotify.viewmodels.ArtistViewModel

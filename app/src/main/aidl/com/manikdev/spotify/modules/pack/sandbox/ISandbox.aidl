@@ -1,8 +1,8 @@
-package com.mochyy.mochymusic.modules.pack.sandbox;
+package com.manikdev.spotify.modules.pack.sandbox;
 
-import com.mochyy.mochymusic.modules.pack.sandbox.Blob;
-import com.mochyy.mochymusic.modules.pack.sandbox.ISandboxHost;
-import com.mochyy.mochymusic.modules.pack.sandbox.ISandboxReply;
+import com.manikdev.spotify.modules.pack.sandbox.Blob;
+import com.manikdev.spotify.modules.pack.sandbox.ISandboxHost;
+import com.manikdev.spotify.modules.pack.sandbox.ISandboxReply;
 
 // what Sur can ask the pack sandbox; a provider is named by the handle newBridge gave it
 interface ISandbox {

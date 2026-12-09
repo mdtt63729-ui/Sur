@@ -1,6 +1,6 @@
 // reading one value out of a manifest the forgiving way: numbers written as text still count, and anything odd reads as missing
 
-package com.mochyy.mochymusic.modules.skin
+package com.manikdev.spotify.modules.skin
 
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.font.FontWeight

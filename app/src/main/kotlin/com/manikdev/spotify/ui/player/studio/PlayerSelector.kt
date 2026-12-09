@@ -592,7 +592,7 @@ private fun CardButton(
 }
 
 // the module style a card stands for: module cards follow Sur's own, one for each module style in order
-private fun moduleStyleAt(styles: List<PlayerStyle>, index: Int): com.mochyy.mochymusic.modules.skin.ModuleStyle? {
+private fun moduleStyleAt(styles: List<PlayerStyle>, index: Int): com.manikdev.spotify.modules.skin.ModuleStyle? {
     val first = styles.indexOf(PlayerStyle.MODULE).takeIf { it >= 0 } ?: return null
-    return com.mochyy.mochymusic.modules.skin.ActiveSkin.styles.getOrNull(index - first)
+    return com.manikdev.spotify.modules.skin.ActiveSkin.styles.getOrNull(index - first)
 }

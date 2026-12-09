@@ -1,6 +1,6 @@
 // hands each backend the modules the app graph lets it use, in the graph's order; an unplugged slot gets none
 
-package com.mochyy.mochymusic.modules.graph
+package com.manikdev.spotify.modules.graph
 
 import com.manikdev.spotify.backend.CanvasBackend
 import com.manikdev.spotify.backend.CatalogBackend
@@ -19,8 +19,8 @@ import com.mochyy.mochymusic.module.MetadataModule
 import com.mochyy.mochymusic.module.ModuleFeature
 import com.mochyy.mochymusic.module.MultiLyricsModule
 import com.mochyy.mochymusic.module.bridge.BridgedModule
-import com.mochyy.mochymusic.modules.ModuleEntry
-import com.mochyy.mochymusic.modules.ModuleMetadata
+import com.manikdev.spotify.modules.ModuleEntry
+import com.manikdev.spotify.modules.ModuleMetadata
 
 object RoutePublisher {
 

@@ -39,10 +39,10 @@ import androidx.compose.ui.text.rememberTextMeasurer
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.core.content.edit
-import com.mochyy.mochymusic.modules.skin.ActiveSkin
-import com.mochyy.mochymusic.modules.skin.ActiveTheme
-import com.mochyy.mochymusic.modules.skin.SkinProgram
-import com.mochyy.mochymusic.modules.skin.ThemeStartup
+import com.manikdev.spotify.modules.skin.ActiveSkin
+import com.manikdev.spotify.modules.skin.ActiveTheme
+import com.manikdev.spotify.modules.skin.SkinProgram
+import com.manikdev.spotify.modules.skin.ThemeStartup
 import com.manikdev.spotify.ui.component.asAgslPaintShader
 import com.manikdev.spotify.ui.component.setAgslColorUniform
 import com.manikdev.spotify.ui.component.setAgslUniform

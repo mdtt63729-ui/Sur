@@ -19,11 +19,11 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.manikdev.spotify.R
-import com.mochyy.mochymusic.modules.FlairKind
-import com.mochyy.mochymusic.modules.FlairTone
-import com.mochyy.mochymusic.modules.ModuleCategory
-import com.mochyy.mochymusic.modules.ModuleSubcategory
-import com.mochyy.mochymusic.modules.ModuleFlair
+import com.manikdev.spotify.modules.FlairKind
+import com.manikdev.spotify.modules.FlairTone
+import com.manikdev.spotify.modules.ModuleCategory
+import com.manikdev.spotify.modules.ModuleSubcategory
+import com.manikdev.spotify.modules.ModuleFlair
 import com.manikdev.spotify.ui.theme.CircleShape
 import com.manikdev.spotify.ui.theme.InterFontFamily
 

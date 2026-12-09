@@ -40,8 +40,8 @@ import androidx.navigation.NavBackStackEntry
 import androidx.navigation.NavController
 import com.manikdev.spotify.R
 import com.manikdev.spotify.di.ModulesEntryPoint
-import com.mochyy.mochymusic.modules.skin.ActiveSkin
-import com.mochyy.mochymusic.modules.skin.Takeover
+import com.manikdev.spotify.modules.skin.ActiveSkin
+import com.manikdev.spotify.modules.skin.Takeover
 import com.manikdev.spotify.ui.theme.InterFontFamily
 import com.manikdev.spotify.ui.theme.RoundedCornerShape
 import com.manikdev.spotify.ui.utils.stableStatusBarsPadding

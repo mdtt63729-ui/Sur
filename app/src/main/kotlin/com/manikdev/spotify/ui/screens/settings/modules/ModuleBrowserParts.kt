@@ -41,16 +41,16 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import com.manikdev.spotify.R
-import com.mochyy.mochymusic.modules.ModuleFlairs
-import com.mochyy.mochymusic.modules.browser.FeedModule
-import com.mochyy.mochymusic.modules.browser.FeedPerson
+import com.manikdev.spotify.modules.ModuleFlairs
+import com.manikdev.spotify.modules.browser.FeedModule
+import com.manikdev.spotify.modules.browser.FeedPerson
 import com.manikdev.spotify.ui.component.containerTransformSource
 import com.manikdev.spotify.ui.theme.CircleShape
 import com.manikdev.spotify.ui.theme.InterFontFamily
 import com.manikdev.spotify.ui.theme.RoundedCornerShape
 import com.manikdev.spotify.ui.theme.squarable
-import com.mochyy.mochymusic.modules.browser.FeedResult
-import com.mochyy.mochymusic.modules.browser.StoreChart
+import com.manikdev.spotify.modules.browser.FeedResult
+import com.manikdev.spotify.modules.browser.StoreChart
 
 internal val BrowserCard = Color(0xFF292929)
 internal val BrowserChipOn = Color(0xFF525252)

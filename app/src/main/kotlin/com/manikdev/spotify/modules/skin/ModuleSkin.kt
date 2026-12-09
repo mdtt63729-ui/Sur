@@ -1,6 +1,6 @@
 // what a look module brings beyond plain settings: players of its own, a font, a glass and a nav bar, pages, rows in the player's menu, and where its files live (docs/wiki, module pages)
 
-package com.mochyy.mochymusic.modules.skin
+package com.manikdev.spotify.modules.skin
 
 import androidx.compose.runtime.Immutable
 import androidx.compose.ui.graphics.Color
@@ -11,7 +11,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.manikdev.spotify.constants.PlayerBackgroundStyle
 import com.mochyy.mochymusic.module.bridge.shared.SurfaceBridge
-import com.mochyy.mochymusic.modules.web.resolveModulePath
+import com.manikdev.spotify.modules.web.resolveModulePath
 import java.io.File
 
 @Immutable

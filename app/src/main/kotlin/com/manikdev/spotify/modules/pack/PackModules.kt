@@ -1,14 +1,14 @@
 // the modules a pack brings along: checked again on the phone, added one at a time like any other zip, and remembered so removing the pack can take them too
 
-package com.mochyy.mochymusic.modules.pack
+package com.manikdev.spotify.modules.pack
 
 import android.content.Context
 import android.net.Uri
 import androidx.annotation.StringRes
 import androidx.core.content.edit
 import com.manikdev.spotify.R
-import com.mochyy.mochymusic.modules.ModuleRegistry
-import com.mochyy.mochymusic.modules.browser.ModuleFeed
+import com.manikdev.spotify.modules.ModuleRegistry
+import com.manikdev.spotify.modules.browser.ModuleFeed
 import com.manikdev.spotify.pack.BundledModuleRules
 import com.manikdev.spotify.pack.BundledZipCheck
 import com.manikdev.spotify.pack.PackModuleEntry

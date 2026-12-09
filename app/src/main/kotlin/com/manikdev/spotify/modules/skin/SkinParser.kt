@@ -1,15 +1,15 @@
 // turns a manifest's players, font, glass, nav bar, pages and menu rows into a skin, every value checked and kept in range so a typo can't break anything
 
-package com.mochyy.mochymusic.modules.skin
+package com.manikdev.spotify.modules.skin
 
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.mochyy.mochymusic.module.bridge.shared.SurfaceBridge
-import com.mochyy.mochymusic.modules.security.ModuleSanitizer
-import com.mochyy.mochymusic.modules.security.ModuleUrlGuard
-import com.mochyy.mochymusic.modules.security.SafeAppSettings
-import com.mochyy.mochymusic.modules.security.SafeModuleRoutes
+import com.manikdev.spotify.modules.security.ModuleSanitizer
+import com.manikdev.spotify.modules.security.ModuleUrlGuard
+import com.manikdev.spotify.modules.security.SafeAppSettings
+import com.manikdev.spotify.modules.security.SafeModuleRoutes
 import kotlinx.serialization.json.JsonArray
 import kotlinx.serialization.json.JsonElement
 import kotlinx.serialization.json.JsonObject

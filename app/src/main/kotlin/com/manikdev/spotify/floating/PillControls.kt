@@ -124,7 +124,7 @@ internal fun PlayButton(
     host: PillHost,
     end: Boolean,
     opened: () -> Float,
-    skin: com.mochyy.mochymusic.modules.skin.SkinFloating? = null,
+    skin: com.manikdev.spotify.modules.skin.SkinFloating? = null,
 ) {
     val haptics = LocalHapticFeedback.current
     val tint = LocalPillTint.current

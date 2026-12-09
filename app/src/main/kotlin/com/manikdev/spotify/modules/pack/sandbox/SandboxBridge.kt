@@ -1,6 +1,6 @@
 // Sur's end of one community provider that lives in the sandbox: every call crosses the binder, and after a sandbox restart the pack goes back in first
 
-package com.mochyy.mochymusic.modules.pack.sandbox
+package com.manikdev.spotify.modules.pack.sandbox
 
 import android.content.Context
 import com.mochyy.mochymusic.module.bridge.shared.BridgeReply

@@ -348,7 +348,7 @@ private class AtmosSupport(@StringRes val decoder: Int, @StringRes val spatializ
 
 /** what this phone can do with an atmos stream: decode it (system codec or bundled ffmpeg), and spatialise it itself */
 private fun atmosSupport(context: Context): AtmosSupport {
-    val decoder = com.mochyy.mochymusic.modules.DeviceDecoders.canPlay("DOLBY ATMOS")
+    val decoder = com.manikdev.spotify.modules.DeviceDecoders.canPlay("DOLBY ATMOS")
     val spatializer = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S_V2) spatializerState(context) else R.string.fx_atmos_needs_android
     return AtmosSupport(if (decoder) R.string.fx_atmos_yes else R.string.fx_atmos_not_on_phone, spatializer)
 }

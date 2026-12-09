@@ -52,7 +52,7 @@ import com.mochyy.mochymusic.module.TrackQuery
 import com.manikdev.spotify.ui.theme.CircleShape
 import com.manikdev.spotify.ui.theme.RoundedCornerShape
 import com.manikdev.spotify.utils.youtubeIdOrNull
-import com.mochyy.mochymusic.modules.ModuleEntry
+import com.manikdev.spotify.modules.ModuleEntry
 import com.manikdev.spotify.playback.queues.YouTubeQueue
 import com.manikdev.spotify.ui.theme.InterFontFamily
 import com.manikdev.spotify.viewmodels.ModulesViewModel

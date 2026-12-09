@@ -1,6 +1,6 @@
-package com.mochyy.mochymusic.modules.pack.sandbox;
+package com.manikdev.spotify.modules.pack.sandbox;
 
-import com.mochyy.mochymusic.modules.pack.sandbox.Blob;
+import com.manikdev.spotify.modules.pack.sandbox.Blob;
 
 // how a slow call in the sandbox answers Sur
 oneway interface ISandboxReply {

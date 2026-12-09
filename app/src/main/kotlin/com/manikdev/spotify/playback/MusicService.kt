@@ -357,7 +357,7 @@ class MusicService :
 
     /** source modules (Apple Music): asked for a stream before YouTube */
     @Inject
-    lateinit var sourceModules: com.mochyy.mochymusic.modules.SourceModules
+    lateinit var sourceModules: com.manikdev.spotify.modules.SourceModules
 
     @Inject
     lateinit var widgetManager: SurWidgetManager
@@ -447,7 +447,7 @@ class MusicService :
 
     // the catalog's quality node unplugged on a split stream: it streams at its own auto pick
     private val streamQuality: com.manikdev.spotify.constants.AudioQuality
-        get() = if (com.mochyy.mochymusic.modules.graph.AppRoutes.usesQuality(com.mochyy.mochymusic.modules.graph.Slot.Stream, com.mochyy.mochymusic.modules.SourceModules.YouTubeId)) audioQuality
+        get() = if (com.manikdev.spotify.modules.graph.AppRoutes.usesQuality(com.manikdev.spotify.modules.graph.Slot.Stream, com.manikdev.spotify.modules.SourceModules.YouTubeId)) audioQuality
         else com.manikdev.spotify.constants.AudioQuality.AUTO
     private lateinit var ipVersion: IpVersion
 
@@ -2162,8 +2162,8 @@ class MusicService :
         codec ?: return
         val rate = sampleRate?.takeIf { it > 0 }
         val text = when {
-            !com.mochyy.mochymusic.modules.DeviceDecoders.canPlay(codec) -> "No $codec decoder available on this phone"
-            rate != null && !com.mochyy.mochymusic.modules.DeviceDecoders.canPlay(codec, rate) ->
+            !com.manikdev.spotify.modules.DeviceDecoders.canPlay(codec) -> "No $codec decoder available on this phone"
+            rate != null && !com.manikdev.spotify.modules.DeviceDecoders.canPlay(codec, rate) ->
                 "No $codec decoder for ${if (rate % 1000 == 0) "${rate / 1000}" else "%.1f".format(rate / 1000f)} kHz on this phone"
             else -> "This phone can't decode this $codec"
         }
@@ -2253,7 +2253,7 @@ class MusicService :
     // the module the failed song streamed from, when it refused it with its license or a 401/403, which a stale sign in does
     private fun refusingProvider(e: PlaybackException): String? {
         val id = player.currentMediaItem?.mediaId?.let { resolvedSourceIds[it] } ?: return null
-        if (id == com.mochyy.mochymusic.modules.SourceModules.YouTubeId) return null
+        if (id == com.manikdev.spotify.modules.SourceModules.YouTubeId) return null
         val code = getHttpResponseCode(e)
         val refused = e.errorCode == PlaybackException.ERROR_CODE_DRM_LICENSE_ACQUISITION_FAILED ||
             e.errorCode == PlaybackException.ERROR_CODE_DRM_DISALLOWED_OPERATION ||
@@ -2581,7 +2581,7 @@ class MusicService :
     private fun isInfiniteQueueEnabled(): Boolean {
         // its songs come from the app graph's queue stack, which is empty when it's unplugged
         if (com.manikdev.spotify.utils.OfflineMode.isOn) return false
-        if (!com.mochyy.mochymusic.modules.graph.AppRoutes.isLive(com.mochyy.mochymusic.modules.graph.Slot.Queue)) return false
+        if (!com.manikdev.spotify.modules.graph.AppRoutes.isLive(com.manikdev.spotify.modules.graph.Slot.Queue)) return false
         val stored = dataStore.get(InfiniteQueueKey, true)
         val pending = pendingInfiniteQueue ?: return stored
         if (pending == stored) pendingInfiniteQueue = null
@@ -3258,7 +3258,7 @@ class MusicService :
 
                 // youtube's loudness numbers are for youtube's stream, a module song is another master and uses its own replaygain
                 val fromModule = currentMediaId != null &&
-                    resolvedSourceIds[currentMediaId].let { it != null && it != com.mochyy.mochymusic.modules.SourceModules.YouTubeId }
+                    resolvedSourceIds[currentMediaId].let { it != null && it != com.manikdev.spotify.modules.SourceModules.YouTubeId }
                 // multichannel dolby tracks keep their own mastering gain
                 val multichannel = withContext(Dispatchers.Main) { (target.audioFormat?.channelCount ?: 2) > 2 }
                 if (normalizeAudio && currentMediaId != null && !fromModule && !multichannel) {
@@ -4622,7 +4622,7 @@ class MusicService :
     // a song that failed from one provider starts again from the next one where it left off, youtube's own failures only come here after their recoveries are spent
     private fun forceFallBack(mediaId: String, includeYouTube: Boolean = false, announce: Boolean = true): Boolean {
         val failed = resolvedSourceIds[mediaId] ?: return false
-        if (failed == com.mochyy.mochymusic.modules.SourceModules.YouTubeId &&
+        if (failed == com.manikdev.spotify.modules.SourceModules.YouTubeId &&
             (!includeYouTube || !dataStore.get(ForcePlaybackKey, false))
         ) {
             return false
@@ -5503,7 +5503,7 @@ class MusicService :
     // only songs youtube plays get their start fetched ahead: a source module's stream is found and cached its own way
     private fun canFetchAhead(): Boolean =
         !com.manikdev.spotify.utils.OfflineMode.isOn &&
-            sourceModules.order.value.firstOrNull { sourceModules.isUsable(it) } == com.mochyy.mochymusic.modules.SourceModules.YouTubeId
+            sourceModules.order.value.firstOrNull { sourceModules.isUsable(it) } == com.manikdev.spotify.modules.SourceModules.YouTubeId
 
     // an imported file, a download or a song on the linked phone: it starts at once with nothing to fetch
     private fun onThePhone(mediaId: String): Boolean =
@@ -5871,12 +5871,12 @@ class MusicService :
         // offline no provider is asked, the song plays if cached and is skipped if not
         if (com.manikdev.spotify.utils.OfflineMode.isOn) return null
         // streaming unplugged in app manager: a song kept on the phone still plays from its copy, anything else is skipped with the reason
-        if (!mediaId.startsWith("LOCAL_") && !com.mochyy.mochymusic.modules.graph.AppRoutes.isLive(com.mochyy.mochymusic.modules.graph.Slot.Stream)) {
+        if (!mediaId.startsWith("LOCAL_") && !com.manikdev.spotify.modules.graph.AppRoutes.isLive(com.manikdev.spotify.modules.graph.Slot.Stream)) {
             if (isFullyDownloaded(mediaId) || isFullyCached(mediaId)) return null
             throw com.manikdev.spotify.playback.custom.NoProviderException("streaming is unplugged in App Manager")
         }
         forcedRoutes[mediaId]?.let { forced ->
-            if (forced.providerId == com.mochyy.mochymusic.modules.SourceModules.YouTubeId) {
+            if (forced.providerId == com.manikdev.spotify.modules.SourceModules.YouTubeId) {
                 return if (forced.forcedVideoId != null) {
                     forcedYouTubeStream(mediaId, forced) ?: run {
                         forcedRoutes.remove(mediaId)
@@ -5897,16 +5897,16 @@ class MusicService :
         if (skip.isEmpty()) decoderNotices.remove(mediaId)
         // songs that only YouTube has (and the common case of YouTube first) need no lookup
         val first = sourceModules.order.value.firstOrNull { it !in skip && sourceModules.isUsableForStream(it) }
-        if (first == com.mochyy.mochymusic.modules.SourceModules.YouTubeId) return youTubeRoute(mediaId)
+        if (first == com.manikdev.spotify.modules.SourceModules.YouTubeId) return youTubeRoute(mediaId)
         val track = trackQueryOf(mediaId)
         val route = sourceModules.route(track, skip) { id, passed ->
             if (!decoderNotices.containsKey(mediaId)) noteMissingDecoder(mediaId, passed.codec?.uppercase(), passed.sampleRateHz, from = id)
         }
         return when (route) {
-            is com.mochyy.mochymusic.modules.SourceModules.Route.Module -> moduleStream(mediaId, route.module, route.stream)
-            com.mochyy.mochymusic.modules.SourceModules.Route.YouTube -> youTubeRoute(mediaId)
-            com.mochyy.mochymusic.modules.SourceModules.Route.Exhausted -> {
-                val youTube = com.mochyy.mochymusic.modules.SourceModules.YouTubeId
+            is com.manikdev.spotify.modules.SourceModules.Route.Module -> moduleStream(mediaId, route.module, route.stream)
+            com.manikdev.spotify.modules.SourceModules.Route.YouTube -> youTubeRoute(mediaId)
+            com.manikdev.spotify.modules.SourceModules.Route.Exhausted -> {
+                val youTube = com.manikdev.spotify.modules.SourceModules.YouTubeId
                 when {
                     // YouTube is in the order after providers that don't have it: it plays there
                     youTube !in skip && sourceModules.isUsableForStream(youTube) -> youTubeRoute(mediaId)
@@ -5921,7 +5921,7 @@ class MusicService :
 
     /** null hands the song to YouTube, which is all YouTube needs */
     private fun youTubeRoute(mediaId: String): com.manikdev.spotify.playback.custom.CustomStreamResult? {
-        val youTube = com.mochyy.mochymusic.modules.SourceModules.YouTubeId
+        val youTube = com.manikdev.spotify.modules.SourceModules.YouTubeId
         resolvedSourceIds[mediaId] = youTube
         forgetModuleFacts(mediaId)
         notePlayingFrom(mediaId, PlayingFrom(youTube, "YouTube Music"))
@@ -5985,8 +5985,8 @@ class MusicService :
         val track = overrideQuery ?: trackQueryOf(mediaId) ?: return null
         val result = module.resolve(track, sourceModules.picks(module.info.id))
         return (result as? com.mochyy.mochymusic.module.ResolveResult.Found)?.stream
-            ?.let { com.mochyy.mochymusic.modules.security.ModuleUrlGuard.sanitizeStream(it, sourceModules.reachOf(module.info.id)) }
-            ?.takeIf { com.mochyy.mochymusic.modules.DeviceDecoders.canPlay(it) }
+            ?.let { com.manikdev.spotify.modules.security.ModuleUrlGuard.sanitizeStream(it, sourceModules.reachOf(module.info.id)) }
+            ?.takeIf { com.manikdev.spotify.modules.DeviceDecoders.canPlay(it) }
     }
 
     // the stream the switch already found is used once; a later replay asks the provider again (keeping any custom matched query)
@@ -6000,7 +6000,7 @@ class MusicService :
 
     private suspend fun forcedYouTubeStream(mediaId: String, forced: ForcedRoute): com.manikdev.spotify.playback.custom.CustomStreamResult? {
         val targetId = forced.forcedVideoId ?: return youTubeRoute(mediaId)
-        val youTube = com.mochyy.mochymusic.modules.SourceModules.YouTubeId
+        val youTube = com.manikdev.spotify.modules.SourceModules.YouTubeId
         var qualityLabel = forced.freshYouTubeQuality
         val url = forced.freshYouTubeUrl?.also { forced.freshYouTubeUrl = null }
             ?: CatalogBackend.resolveAudioStream(
@@ -6044,7 +6044,7 @@ class MusicService :
         override fun resumePlayback() = player.play()
 
         override suspend fun resolve(providerId: String, mediaId: String): ForcedRoute? = withContext(Dispatchers.IO) {
-            if (providerId == com.mochyy.mochymusic.modules.SourceModules.YouTubeId) {
+            if (providerId == com.manikdev.spotify.modules.SourceModules.YouTubeId) {
                 val ytId = com.manikdev.spotify.utils.youtubeIdOrNull(mediaId) ?: return@withContext null
                 CatalogBackend.resolveAudioStream(
                     videoId = ytId,
@@ -6063,7 +6063,7 @@ class MusicService :
             query: com.mochyy.mochymusic.module.TrackQuery,
             videoId: String?,
         ): ForcedRoute? = withContext(Dispatchers.IO) {
-            if (providerId == com.mochyy.mochymusic.modules.SourceModules.YouTubeId) {
+            if (providerId == com.manikdev.spotify.modules.SourceModules.YouTubeId) {
                 val targetId = videoId ?: query.videoId ?: com.manikdev.spotify.utils.youtubeIdOrNull(mediaId) ?: return@withContext null
                 val stream = CatalogBackend.resolveAudioStream(
                     videoId = targetId,

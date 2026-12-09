@@ -1,10 +1,10 @@
 // a zip module's pictures and fonts, unpacked into the app's own files so its look works offline
 
-package com.mochyy.mochymusic.modules.skin
+package com.manikdev.spotify.modules.skin
 
 import android.content.Context
 import android.net.Uri
-import com.mochyy.mochymusic.modules.security.ModuleSanitizer
+import com.manikdev.spotify.modules.security.ModuleSanitizer
 import java.io.File
 import java.util.zip.ZipInputStream
 

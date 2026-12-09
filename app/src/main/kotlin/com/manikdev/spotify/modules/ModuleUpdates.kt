@@ -1,12 +1,12 @@
 // where each module was added from on the web, and whether a newer copy waits there; looked at now and then so github's limits are never hit
 
-package com.mochyy.mochymusic.modules
+package com.manikdev.spotify.modules
 
 import android.content.SharedPreferences
 import androidx.core.content.edit
-import com.mochyy.mochymusic.modules.security.ModuleNetworkAccess
-import com.mochyy.mochymusic.modules.security.ModuleUrlGuard
-import com.mochyy.mochymusic.modules.web.WebModuleManifest
+import com.manikdev.spotify.modules.security.ModuleNetworkAccess
+import com.manikdev.spotify.modules.security.ModuleUrlGuard
+import com.manikdev.spotify.modules.web.WebModuleManifest
 import okhttp3.OkHttpClient
 import org.json.JSONObject
 import java.security.MessageDigest

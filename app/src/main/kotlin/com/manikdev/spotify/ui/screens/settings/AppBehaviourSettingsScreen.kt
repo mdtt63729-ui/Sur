@@ -294,7 +294,7 @@ private fun lyricsItems(navController: NavController): List<SettingsItem> {
     val appManager: com.manikdev.spotify.viewmodels.AppManagerViewModel = androidx.hilt.navigation.compose.hiltViewModel()
     val slots by appManager.slots.collectAsState()
     val overlay = LocalZoomOutOverlayState.current
-    val lyrics = slots[com.mochyy.mochymusic.modules.graph.Slot.Lyrics]
+    val lyrics = slots[com.manikdev.spotify.modules.graph.Slot.Lyrics]
     val title = stringResource(R.string.settings_lyrics_sources)
     return listOf(
         SettingsItem(
@@ -306,10 +306,10 @@ private fun lyricsItems(navController: NavController): List<SettingsItem> {
             iconShape = CircleShape,
             onClick = {
                 overlay.showSlotSheet(
-                    com.mochyy.mochymusic.modules.graph.Slot.Lyrics,
+                    com.manikdev.spotify.modules.graph.Slot.Lyrics,
                     appManager,
                     onOpenModule = { id -> navController.navigate(com.manikdev.spotify.ui.screens.settings.modules.moduleRoute(id)) },
-                    onOpenGraph = { navController.navigate(com.manikdev.spotify.ui.screens.settings.appmanager.appManagerRoute(com.mochyy.mochymusic.modules.graph.Slot.Lyrics)) },
+                    onOpenGraph = { navController.navigate(com.manikdev.spotify.ui.screens.settings.appmanager.appManagerRoute(com.manikdev.spotify.modules.graph.Slot.Lyrics)) },
                 )
             },
         ),

@@ -42,9 +42,9 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import com.manikdev.spotify.R
-import com.mochyy.mochymusic.modules.EssentialList
-import com.mochyy.mochymusic.modules.EssentialPack
-import com.mochyy.mochymusic.modules.pack.InstalledPackInfo
+import com.manikdev.spotify.modules.EssentialList
+import com.manikdev.spotify.modules.EssentialPack
+import com.manikdev.spotify.modules.pack.InstalledPackInfo
 import com.manikdev.spotify.ui.component.rememberRevealSeenState
 import com.manikdev.spotify.ui.component.revealOnAppear
 import com.manikdev.spotify.ui.theme.CircleShape

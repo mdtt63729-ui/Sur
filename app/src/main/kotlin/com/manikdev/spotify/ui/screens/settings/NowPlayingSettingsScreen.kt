@@ -252,7 +252,7 @@ private fun canvasItems(navController: NavController): List<SettingsItem> {
     val appManager: com.manikdev.spotify.viewmodels.AppManagerViewModel = androidx.hilt.navigation.compose.hiltViewModel()
     val slots by appManager.slots.collectAsState()
     val overlay = LocalZoomOutOverlayState.current
-    val canvasRows = slots[com.mochyy.mochymusic.modules.graph.Slot.Canvas]?.rows.orEmpty()
+    val canvasRows = slots[com.manikdev.spotify.modules.graph.Slot.Canvas]?.rows.orEmpty()
     return listOf(
         switchItem(
             key = "Enable animated canvas",
@@ -268,10 +268,10 @@ private fun canvasItems(navController: NavController): List<SettingsItem> {
             icon = painterResource(R.drawable.sparks),
             onClick = {
                 overlay.showSlotSheet(
-                    com.mochyy.mochymusic.modules.graph.Slot.Canvas,
+                    com.manikdev.spotify.modules.graph.Slot.Canvas,
                     appManager,
                     onOpenModule = { id -> navController.navigate(com.manikdev.spotify.ui.screens.settings.modules.moduleRoute(id)) },
-                    onOpenGraph = { navController.navigate(com.manikdev.spotify.ui.screens.settings.appmanager.appManagerRoute(com.mochyy.mochymusic.modules.graph.Slot.Canvas)) },
+                    onOpenGraph = { navController.navigate(com.manikdev.spotify.ui.screens.settings.appmanager.appManagerRoute(com.manikdev.spotify.modules.graph.Slot.Canvas)) },
                 )
             },
             visible = canvasEnabled,

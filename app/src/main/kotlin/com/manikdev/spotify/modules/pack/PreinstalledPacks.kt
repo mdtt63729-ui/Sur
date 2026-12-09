@@ -1,6 +1,6 @@
 // the packs that come inside Sur's own apk: they go in on the first start and again when an update brings a newer copy
 
-package com.mochyy.mochymusic.modules.pack
+package com.manikdev.spotify.modules.pack
 
 import android.content.Context
 import android.content.SharedPreferences

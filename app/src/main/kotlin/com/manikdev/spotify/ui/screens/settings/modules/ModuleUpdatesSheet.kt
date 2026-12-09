@@ -39,11 +39,11 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.manikdev.spotify.R
-import com.mochyy.mochymusic.modules.ModuleEntry
-import com.mochyy.mochymusic.modules.ModuleRegistry.LinkCheck
-import com.mochyy.mochymusic.modules.browser.FeedInstall
-import com.mochyy.mochymusic.modules.browser.FeedModule
-import com.mochyy.mochymusic.modules.browser.FeedResult
+import com.manikdev.spotify.modules.ModuleEntry
+import com.manikdev.spotify.modules.ModuleRegistry.LinkCheck
+import com.manikdev.spotify.modules.browser.FeedInstall
+import com.manikdev.spotify.modules.browser.FeedModule
+import com.manikdev.spotify.modules.browser.FeedResult
 import com.manikdev.spotify.ui.component.LocalZoomOutOverlayState
 import com.manikdev.spotify.ui.component.PopupSheetRowSurface
 import com.manikdev.spotify.ui.component.PopupSheetState

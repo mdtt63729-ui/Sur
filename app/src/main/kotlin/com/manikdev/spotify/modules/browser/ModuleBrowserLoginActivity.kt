@@ -1,6 +1,6 @@
 // where the module feed's sign-in sends the browser back to: it keeps the session and brings Sur back to the front, on the module browser
 
-package com.mochyy.mochymusic.modules.browser
+package com.manikdev.spotify.modules.browser
 
 import android.app.Activity
 import android.content.Intent

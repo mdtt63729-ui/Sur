@@ -1,6 +1,6 @@
 // the looks that are on right now: every player they bring as a style to pick, the app's font, the glass, the nav bar, the mini player and the theme from the highest one that brings them, and the pages that take Sur's over
 
-package com.mochyy.mochymusic.modules.skin
+package com.manikdev.spotify.modules.skin
 
 import android.os.Build
 import androidx.compose.runtime.Immutable
@@ -13,7 +13,7 @@ import androidx.compose.ui.text.font.FontWeight
 import com.manikdev.spotify.constants.ChromeGlassStyle
 import com.manikdev.spotify.constants.PlayerStyle
 import com.mochyy.mochymusic.module.LookSetting
-import com.mochyy.mochymusic.modules.security.ShaderSecurityGuard
+import com.manikdev.spotify.modules.security.ShaderSecurityGuard
 import com.manikdev.spotify.ui.component.AgslTranspiler
 import com.manikdev.spotify.ui.component.GlFallbackEngine
 import com.manikdev.spotify.ui.component.createAgslShader

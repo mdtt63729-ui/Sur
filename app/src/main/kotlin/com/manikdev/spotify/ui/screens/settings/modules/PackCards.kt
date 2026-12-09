@@ -28,7 +28,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.manikdev.spotify.R
-import com.mochyy.mochymusic.modules.pack.InstalledPackInfo
+import com.manikdev.spotify.modules.pack.InstalledPackInfo
 import com.manikdev.spotify.ui.component.AppSwitch
 import com.manikdev.spotify.ui.screens.audiolab.LabColors
 import com.manikdev.spotify.ui.theme.InterFontFamily

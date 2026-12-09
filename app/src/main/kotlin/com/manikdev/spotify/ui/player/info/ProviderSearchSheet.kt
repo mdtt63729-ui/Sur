@@ -67,7 +67,7 @@ import com.manikdev.spotify.models.MediaMetadata
 import com.mochyy.mochymusic.module.TrackQuery
 import com.mochyy.mochymusic.module.catalog.SearchFilter
 import com.mochyy.mochymusic.module.catalog.SongItem
-import com.mochyy.mochymusic.modules.SourceModules
+import com.manikdev.spotify.modules.SourceModules
 import com.manikdev.spotify.playback.ProviderSwitch
 import com.manikdev.spotify.playback.ProviderSwitchState
 import com.manikdev.spotify.ui.component.RemoteFocus

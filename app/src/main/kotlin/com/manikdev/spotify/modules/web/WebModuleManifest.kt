@@ -1,12 +1,12 @@
 // what a web module says about itself in its manifest.json, see docs/notes/modules.md for the whole format
 
-package com.mochyy.mochymusic.modules.web
+package com.manikdev.spotify.modules.web
 
 import com.mochyy.mochymusic.module.FieldKind
 import com.mochyy.mochymusic.module.ModuleField
 import com.mochyy.mochymusic.module.StreamOption
-import com.mochyy.mochymusic.modules.skin.GlassChange
-import com.mochyy.mochymusic.modules.skin.SkinParser
+import com.manikdev.spotify.modules.skin.GlassChange
+import com.manikdev.spotify.modules.skin.SkinParser
 import kotlinx.serialization.Serializable
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonElement

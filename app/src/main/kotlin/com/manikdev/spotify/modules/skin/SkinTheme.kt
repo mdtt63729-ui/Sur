@@ -1,6 +1,6 @@
 // a look that restyles the rest of Sur too, not only its own player: corners, colours, outlines, taps, motion, covers, the whole screen and the startup (docs/wiki, a whole-app theme)
 
-package com.mochyy.mochymusic.modules.skin
+package com.manikdev.spotify.modules.skin
 
 import androidx.compose.runtime.Immutable
 import androidx.compose.ui.unit.Dp

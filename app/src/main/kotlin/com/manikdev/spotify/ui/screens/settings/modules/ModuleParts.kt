@@ -40,10 +40,10 @@ import com.mochyy.mochymusic.module.AccountState
 import com.mochyy.mochymusic.module.ModuleFeature
 import com.mochyy.mochymusic.module.ServiceIds
 import com.mochyy.mochymusic.module.monochrome.MonochromeModule
-import com.mochyy.mochymusic.modules.ModuleEntry
-import com.mochyy.mochymusic.modules.ModuleOrigin
-import com.mochyy.mochymusic.modules.browser.ModuleFeed
-import com.mochyy.mochymusic.modules.security.ModuleUrlGuard
+import com.manikdev.spotify.modules.ModuleEntry
+import com.manikdev.spotify.modules.ModuleOrigin
+import com.manikdev.spotify.modules.browser.ModuleFeed
+import com.manikdev.spotify.modules.security.ModuleUrlGuard
 import com.manikdev.spotify.ui.screens.audiolab.LabColors
 import com.manikdev.spotify.ui.theme.CircleShape
 import com.manikdev.spotify.ui.theme.InterFontFamily

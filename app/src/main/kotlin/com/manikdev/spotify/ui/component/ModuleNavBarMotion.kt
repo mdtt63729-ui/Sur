@@ -31,10 +31,10 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.compose.LocalLifecycleOwner
 import androidx.lifecycle.repeatOnLifecycle
-import com.mochyy.mochymusic.modules.skin.ActiveBar
-import com.mochyy.mochymusic.modules.skin.SkinProgram
-import com.mochyy.mochymusic.modules.skin.SkinShaderSource
-import com.mochyy.mochymusic.modules.skin.SkinTimeline
+import com.manikdev.spotify.modules.skin.ActiveBar
+import com.manikdev.spotify.modules.skin.SkinProgram
+import com.manikdev.spotify.modules.skin.SkinShaderSource
+import com.manikdev.spotify.modules.skin.SkinTimeline
 import com.manikdev.spotify.ui.player.styles.PoseSum
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.launch

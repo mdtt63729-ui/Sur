@@ -136,14 +136,14 @@ fun SearchScreen(
     val offlineMode by rememberPreference(com.manikdev.spotify.constants.OfflineModeKey, defaultValue = false)
     val catalogAvailable by com.manikdev.spotify.backend.CatalogBackend.isAvailable.collectAsState()
     // the app graph's search stack decides who search opens on; a sign in or out can change it too
-    val routePlan by com.mochyy.mochymusic.modules.graph.AppRoutes.plan.collectAsState()
+    val routePlan by com.manikdev.spotify.modules.graph.AppRoutes.plan.collectAsState()
     val svcVersion by com.manikdev.spotify.backend.ServiceIntegrationBackend.stateVersion.collectAsState()
     val activeServiceName = remember(routePlan, svcVersion) {
         com.manikdev.spotify.viewmodels.ServiceHomeProvider.activeSearchModule()?.info?.name
     }
     // nothing in the search stack can answer (unplugged, emptied, or no catalog and no service): search stays on your library
     val localOnlySearch = remember(offlineMode, routePlan, svcVersion, catalogAvailable) {
-        offlineMode || com.mochyy.mochymusic.modules.graph.AppRoutes.searchSources().isEmpty()
+        offlineMode || com.manikdev.spotify.modules.graph.AppRoutes.searchSources().isEmpty()
     }
     val profilePicStr by rememberPreference(ProfilePicUriKey, defaultValue = "")
 

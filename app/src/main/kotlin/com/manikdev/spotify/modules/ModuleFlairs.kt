@@ -1,6 +1,6 @@
 // the small tags under a module's name: what it says about itself plus what Sur knows (update waiting, who signed it, account), three at most
 
-package com.mochyy.mochymusic.modules
+package com.manikdev.spotify.modules
 
 import com.mochyy.mochymusic.module.AccountState
 import com.mochyy.mochymusic.module.ModuleIdentity

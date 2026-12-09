@@ -286,7 +286,7 @@ class MainActivity : ComponentActivity() {
     lateinit var syncUtils: SyncUtils
 
     @Inject
-    lateinit var essentialPacks: com.mochyy.mochymusic.modules.EssentialPacks
+    lateinit var essentialPacks: com.manikdev.spotify.modules.EssentialPacks
 
     // made only when first used, so a phone with nothing paired never builds it on the way in
     @Inject
@@ -642,7 +642,7 @@ class MainActivity : ComponentActivity() {
             pureBlack = pureBlack,
         ) {
             // a look theme's paper goes behind everything, and its screen shader over everything
-            val lookPaper = com.mochyy.mochymusic.modules.skin.ActiveSkin.theme?.color { background }
+            val lookPaper = com.manikdev.spotify.modules.skin.ActiveSkin.theme?.color { background }
             BoxWithConstraints(
                 modifier = Modifier
                     .fillMaxSize()
@@ -965,7 +965,7 @@ class MainActivity : ComponentActivity() {
 
                 CompositionLocalProvider(
                     LocalDatabase provides database,
-                    LocalContentColor provides (com.mochyy.mochymusic.modules.skin.ActiveSkin.theme?.color { ink }
+                    LocalContentColor provides (com.manikdev.spotify.modules.skin.ActiveSkin.theme?.color { ink }
                         ?: if (pureBlack) Color.White else contentColorFor(MaterialTheme.colorScheme.surface)),
                     com.manikdev.spotify.ui.component.LocalPlayerBottomSheetState provides playerBottomSheetState,
 

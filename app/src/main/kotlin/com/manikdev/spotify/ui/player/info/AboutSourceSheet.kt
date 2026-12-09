@@ -61,7 +61,7 @@ fun AboutSourceSheet(
             InfoColumn(modifier = Modifier.widthIn(max = 600.dp)) {
                 InfoSheetTitle(stringResource(R.string.pc_about_from))
                 Spacer(Modifier.height(16.dp))
-                AboutSource.entries.filter { it != AboutSource.Modules || com.mochyy.mochymusic.modules.ModuleMetadata.sources.isNotEmpty() }.forEach { source ->
+                AboutSource.entries.filter { it != AboutSource.Modules || com.manikdev.spotify.modules.ModuleMetadata.sources.isNotEmpty() }.forEach { source ->
                     SourceRow(
                         source = source,
                         preview = previewOf(about, source),

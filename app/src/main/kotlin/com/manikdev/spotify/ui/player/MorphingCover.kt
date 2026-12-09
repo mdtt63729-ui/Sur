@@ -690,7 +690,7 @@ fun MorphingCover(
         )
 
         // a look's own mini player draws in the pill in place of Sur's words and buttons; the cover stays Sur's, so it still grows into the player
-        val moduleMini = com.mochyy.mochymusic.modules.skin.ActiveSkin.mini?.takeIf { !pillFrame.merged }
+        val moduleMini = com.manikdev.spotify.modules.skin.ActiveSkin.mini?.takeIf { !pillFrame.merged }
         if (moduleMini != null) {
             com.manikdev.spotify.ui.player.styles.ModuleMiniPlayer(
                 mini = moduleMini,

@@ -12,10 +12,10 @@ import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.PathEffect
 import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.Stroke
-import com.mochyy.mochymusic.modules.graph.GraphRules
-import com.mochyy.mochymusic.modules.graph.GraphWire
-import com.mochyy.mochymusic.modules.graph.Slot
-import com.mochyy.mochymusic.modules.graph.SplitNodes
+import com.manikdev.spotify.modules.graph.GraphRules
+import com.manikdev.spotify.modules.graph.GraphWire
+import com.manikdev.spotify.modules.graph.Slot
+import com.manikdev.spotify.modules.graph.SplitNodes
 import kotlin.math.abs
 
 internal object GraphColors {

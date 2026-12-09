@@ -11,7 +11,7 @@ import com.manikdev.spotify.importer.transfer.TransferArchive
 import com.manikdev.spotify.link.LinkAuth
 import com.manikdev.spotify.link.LinkCredentials
 import com.manikdev.spotify.link.LinkRequest
-import com.mochyy.mochymusic.modules.security.SecretGuard
+import com.manikdev.spotify.modules.security.SecretGuard
 import com.manikdev.spotify.ui.screens.settings.importsync.isYouTubeMusicOrigin
 import com.manikdev.spotify.utils.CrashHandler
 import com.manikdev.spotify.utils.LanHttpClient

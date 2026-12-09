@@ -2,7 +2,7 @@
 
 package com.manikdev.spotify.viewmodels
 
-import com.mochyy.mochymusic.modules.graph.AppRoutes
+import com.manikdev.spotify.modules.graph.AppRoutes
 
 import android.content.Context
 import com.manikdev.spotify.backend.CatalogBackend

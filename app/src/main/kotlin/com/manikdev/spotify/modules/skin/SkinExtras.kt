@@ -1,6 +1,6 @@
 // extra immutable skin models: custom bubble menus, floating lyrics overlay skins, custom sheet styling, app-wide backgrounds, progressive blur config and media list modes
 
-package com.mochyy.mochymusic.modules.skin
+package com.manikdev.spotify.modules.skin
 
 import androidx.compose.runtime.Immutable
 import androidx.compose.ui.text.font.FontWeight

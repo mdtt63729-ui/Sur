@@ -1,6 +1,6 @@
 // keeps the app graph, where people moved its nodes and their saved templates, in the module prefs so profiles and backups carry them
 
-package com.mochyy.mochymusic.modules.graph
+package com.manikdev.spotify.modules.graph
 
 import android.content.Context
 import androidx.core.content.edit

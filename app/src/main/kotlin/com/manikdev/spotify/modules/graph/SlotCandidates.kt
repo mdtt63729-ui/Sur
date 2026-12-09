@@ -1,6 +1,6 @@
 // which installed modules could sit in each slot, read off what each one says it can do
 
-package com.mochyy.mochymusic.modules.graph
+package com.manikdev.spotify.modules.graph
 
 import com.mochyy.mochymusic.module.CanvasModule
 import com.mochyy.mochymusic.module.CatalogModule
@@ -11,8 +11,8 @@ import com.mochyy.mochymusic.module.SurModule
 import com.mochyy.mochymusic.module.ModuleFeature
 import com.mochyy.mochymusic.module.ServiceIntegrationModule
 import com.mochyy.mochymusic.module.bridge.BridgedModule
-import com.mochyy.mochymusic.modules.AudioModule
-import com.mochyy.mochymusic.modules.ModuleEntry
+import com.manikdev.spotify.modules.AudioModule
+import com.manikdev.spotify.modules.ModuleEntry
 
 object SlotCandidates {
 

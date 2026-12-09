@@ -6,8 +6,8 @@ import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
 import com.manikdev.spotify.models.MediaMetadata
-import com.mochyy.mochymusic.modules.graph.AppRoutes
-import com.mochyy.mochymusic.modules.graph.SlotItems
+import com.manikdev.spotify.modules.graph.AppRoutes
+import com.manikdev.spotify.modules.graph.SlotItems
 import java.util.concurrent.ConcurrentHashMap
 
 /** song links for spotify, apple music and youtube music, in the order the app graph's share stack sets, cached per song */

@@ -10,9 +10,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
 import com.manikdev.spotify.lyrics.LyricsEntry
 import com.manikdev.spotify.lyrics.LyricsUtils
-import com.mochyy.mochymusic.modules.skin.SkinLyricField
-import com.mochyy.mochymusic.modules.skin.SkinPlayerField
-import com.mochyy.mochymusic.modules.skin.SkinQueueField
+import com.manikdev.spotify.modules.skin.SkinLyricField
+import com.manikdev.spotify.modules.skin.SkinPlayerField
+import com.manikdev.spotify.modules.skin.SkinQueueField
 import com.manikdev.spotify.utils.makeTimeString
 import kotlinx.coroutines.flow.MutableStateFlow
 

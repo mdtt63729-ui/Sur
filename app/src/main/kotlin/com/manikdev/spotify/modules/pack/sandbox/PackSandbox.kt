@@ -1,6 +1,6 @@
 // Sur's line to the pack sandbox: binds the isolated service once, waits for it off the main thread, and counts restarts so providers know to load again
 
-package com.mochyy.mochymusic.modules.pack.sandbox
+package com.manikdev.spotify.modules.pack.sandbox
 
 import android.content.ComponentName
 import android.content.Context

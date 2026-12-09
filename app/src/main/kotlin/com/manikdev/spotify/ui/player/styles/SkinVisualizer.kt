@@ -18,8 +18,8 @@ import androidx.compose.ui.graphics.StrokeCap
 import androidx.compose.ui.graphics.drawscope.DrawScope
 import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.unit.dp
-import com.mochyy.mochymusic.modules.skin.SkinBlock
-import com.mochyy.mochymusic.modules.skin.VisualizerStyle
+import com.manikdev.spotify.modules.skin.SkinBlock
+import com.manikdev.spotify.modules.skin.VisualizerStyle
 import com.manikdev.spotify.ui.component.damageBoundary
 import kotlin.math.PI
 import kotlin.math.cos

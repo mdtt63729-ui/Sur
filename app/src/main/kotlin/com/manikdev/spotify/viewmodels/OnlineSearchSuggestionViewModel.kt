@@ -103,7 +103,7 @@ constructor(
                                         isFromLink = false,
                                     )
                                 }
-                        } else if (com.manikdev.spotify.utils.OfflineMode.isOn || !CatalogBackend.isAvailable.value || com.mochyy.mochymusic.modules.graph.AppRoutes.searchSources().isEmpty()) {
+                        } else if (com.manikdev.spotify.utils.OfflineMode.isOn || !CatalogBackend.isAvailable.value || com.manikdev.spotify.modules.graph.AppRoutes.searchSources().isEmpty()) {
                             // local-only mode: search only the device library with zero network requests
                             combine(
                                 database.searchHistory(query).map { it.take(3) },

@@ -1,6 +1,6 @@
 // runtime manager for .surpck binary packs: sha-256 verification, official vs community trust checks, read-only extraction, and hosting their code (community code only ever in the sandbox)
 
-package com.mochyy.mochymusic.modules.pack
+package com.manikdev.spotify.modules.pack
 
 import android.content.Context
 import android.content.SharedPreferences
@@ -11,10 +11,10 @@ import com.mochyy.mochymusic.module.MODULE_API_VERSION
 import com.mochyy.mochymusic.module.bridge.BridgeOnlyParent
 import com.mochyy.mochymusic.module.bridge.BridgedModule
 import com.mochyy.mochymusic.module.bridge.shared.ModuleBridge
-import com.mochyy.mochymusic.modules.code.CodeModules
-import com.mochyy.mochymusic.modules.pack.sandbox.PackSandbox
-import com.mochyy.mochymusic.modules.pack.sandbox.SandboxBridge
-import com.mochyy.mochymusic.modules.security.ModuleSanitizer
+import com.manikdev.spotify.modules.code.CodeModules
+import com.manikdev.spotify.modules.pack.sandbox.PackSandbox
+import com.manikdev.spotify.modules.pack.sandbox.SandboxBridge
+import com.manikdev.spotify.modules.security.ModuleSanitizer
 import com.manikdev.spotify.pack.BundledModuleRules
 import com.manikdev.spotify.pack.BundledZipCheck
 import com.manikdev.spotify.pack.SurPackConstants

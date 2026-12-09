@@ -26,11 +26,11 @@ import com.manikdev.spotify.LocalArtworkColor
 import com.manikdev.spotify.LocalPlayerConnection
 import com.manikdev.spotify.constants.DisableBlurKey
 import com.manikdev.spotify.models.MediaMetadata
-import com.mochyy.mochymusic.modules.security.SafeModuleRoutes
-import com.mochyy.mochymusic.modules.skin.ActiveSkin
-import com.mochyy.mochymusic.modules.skin.GradientKind
-import com.mochyy.mochymusic.modules.skin.ModuleSkin
-import com.mochyy.mochymusic.modules.skin.PageBackground
+import com.manikdev.spotify.modules.security.SafeModuleRoutes
+import com.manikdev.spotify.modules.skin.ActiveSkin
+import com.manikdev.spotify.modules.skin.GradientKind
+import com.manikdev.spotify.modules.skin.ModuleSkin
+import com.manikdev.spotify.modules.skin.PageBackground
 import com.manikdev.spotify.ui.component.onChrome
 import com.manikdev.spotify.ui.player.rememberFallbackBlurredImage
 import com.manikdev.spotify.ui.utils.resize

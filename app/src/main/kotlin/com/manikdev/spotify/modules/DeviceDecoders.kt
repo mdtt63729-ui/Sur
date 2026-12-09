@@ -1,6 +1,6 @@
 // DeviceDecoders.kt
 
-package com.mochyy.mochymusic.modules
+package com.manikdev.spotify.modules
 
 import android.media.MediaCodecList
 import androidx.annotation.OptIn

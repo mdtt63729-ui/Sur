@@ -1,9 +1,9 @@
-package com.mochyy.mochymusic.modules.security
+package com.manikdev.spotify.modules.security
 
 import com.mochyy.mochymusic.module.MatchedTrack
 import com.mochyy.mochymusic.module.SourceStream
 import com.mochyy.mochymusic.module.StreamFormat
-import com.mochyy.mochymusic.modules.security.ModuleUrlGuard.Reach
+import com.manikdev.spotify.modules.security.ModuleUrlGuard.Reach
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertNull

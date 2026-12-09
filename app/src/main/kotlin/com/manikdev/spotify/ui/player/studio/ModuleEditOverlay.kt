@@ -52,9 +52,9 @@ import androidx.compose.ui.unit.dp
 import com.manikdev.spotify.R
 import com.manikdev.spotify.di.ModulesEntryPoint
 import com.mochyy.mochymusic.module.FieldKind
-import com.mochyy.mochymusic.modules.ModuleEntry
-import com.mochyy.mochymusic.modules.skin.ActiveSkin
-import com.mochyy.mochymusic.modules.skin.SkinEditPart
+import com.manikdev.spotify.modules.ModuleEntry
+import com.manikdev.spotify.modules.skin.ActiveSkin
+import com.manikdev.spotify.modules.skin.SkinEditPart
 import com.manikdev.spotify.ui.component.GlassState
 import com.manikdev.spotify.ui.player.styles.ModuleEditorState
 import com.manikdev.spotify.ui.screens.settings.modules.ModuleOptions

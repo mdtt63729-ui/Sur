@@ -2,13 +2,13 @@
 
 package com.manikdev.spotify.ui.screens.settings.appmanager
 
-import com.mochyy.mochymusic.modules.graph.AppGraph
-import com.mochyy.mochymusic.modules.graph.GraphNode
-import com.mochyy.mochymusic.modules.graph.GraphWire
-import com.mochyy.mochymusic.modules.graph.NodeKind
-import com.mochyy.mochymusic.modules.graph.Slot
-import com.mochyy.mochymusic.modules.graph.SlotView
-import com.mochyy.mochymusic.modules.graph.SplitNodes
+import com.manikdev.spotify.modules.graph.AppGraph
+import com.manikdev.spotify.modules.graph.GraphNode
+import com.manikdev.spotify.modules.graph.GraphWire
+import com.manikdev.spotify.modules.graph.NodeKind
+import com.manikdev.spotify.modules.graph.Slot
+import com.manikdev.spotify.modules.graph.SlotView
+import com.manikdev.spotify.modules.graph.SplitNodes
 
 internal object GraphScene {
 

@@ -142,7 +142,7 @@ object TvProfiles {
 
     private fun save(context: Context, list: List<TvProfile>) {
         _profiles.value = list
-        com.mochyy.mochymusic.modules.security.SecretGuard.register(
+        com.manikdev.spotify.modules.security.SecretGuard.register(
             "tv_profiles",
             *list.mapNotNull { it.phone?.key }.toTypedArray(),
         )
@@ -182,7 +182,7 @@ object TvProfiles {
                 phoneAvatar = json.opt("phoneAvatar") as? String,
             )
         }
-        com.mochyy.mochymusic.modules.security.SecretGuard.register(
+        com.manikdev.spotify.modules.security.SecretGuard.register(
             "tv_profiles",
             *parsed.mapNotNull { it.phone?.key }.toTypedArray(),
         )

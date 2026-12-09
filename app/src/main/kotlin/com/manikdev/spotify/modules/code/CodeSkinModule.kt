@@ -1,6 +1,6 @@
 // pairs a signed code module with its manifest's look, player, settings and art so a code zip can ship a custom player and live surface
 
-package com.mochyy.mochymusic.modules.code
+package com.manikdev.spotify.modules.code
 
 import com.mochyy.mochymusic.module.AccountState
 import com.mochyy.mochymusic.module.DiagnosticStep
@@ -22,18 +22,18 @@ import com.mochyy.mochymusic.module.SourceModule
 import com.mochyy.mochymusic.module.TrackMetadata
 import com.mochyy.mochymusic.module.TrackQuery
 import com.mochyy.mochymusic.module.bridge.BridgedModule
-import com.mochyy.mochymusic.modules.AudioModule
-import com.mochyy.mochymusic.modules.ModuleAudio
-import com.mochyy.mochymusic.modules.skin.ModuleSkin
-import com.mochyy.mochymusic.modules.skin.SkinGlass
-import com.mochyy.mochymusic.modules.skin.SkinParser
-import com.mochyy.mochymusic.modules.skin.SkinSource
-import com.mochyy.mochymusic.modules.skin.appliedLook
-import com.mochyy.mochymusic.modules.web.FieldRange
-import com.mochyy.mochymusic.modules.web.FieldRanges
-import com.mochyy.mochymusic.modules.web.ManifestSettings
-import com.mochyy.mochymusic.modules.web.WebModuleManifest
-import com.mochyy.mochymusic.modules.web.resolveModuleArt
+import com.manikdev.spotify.modules.AudioModule
+import com.manikdev.spotify.modules.ModuleAudio
+import com.manikdev.spotify.modules.skin.ModuleSkin
+import com.manikdev.spotify.modules.skin.SkinGlass
+import com.manikdev.spotify.modules.skin.SkinParser
+import com.manikdev.spotify.modules.skin.SkinSource
+import com.manikdev.spotify.modules.skin.appliedLook
+import com.manikdev.spotify.modules.web.FieldRange
+import com.manikdev.spotify.modules.web.FieldRanges
+import com.manikdev.spotify.modules.web.ManifestSettings
+import com.manikdev.spotify.modules.web.WebModuleManifest
+import com.manikdev.spotify.modules.web.resolveModuleArt
 import com.manikdev.spotify.ui.player.styles.SurfaceSession
 import java.io.File
 

@@ -1,6 +1,6 @@
 // the locked room community packs run in: an isolated process with no files, no keys and no network, holding only what Sur hands across the binder
 
-package com.mochyy.mochymusic.modules.pack.sandbox
+package com.manikdev.spotify.modules.pack.sandbox
 
 import android.app.Service
 import android.content.Intent
